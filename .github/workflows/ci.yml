@@ -142,6 +142,78 @@ jobs:
             exit "$code"
           fi
 
+  live-diagnostics:
+    name: Live site diagnostics (FTP)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    continue-on-error: true
+    if: github.event_name == 'push' && !contains(github.event.head_commit.message || '', '[skip ci]')
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Reveal configuration key names (values never printed)
+        env:
+          VARS_JSON: ${{ toJSON(vars) }}
+          SECRETS_JSON: ${{ toJSON(secrets) }}
+        run: |
+          python3 - <<'PY' > /tmp/cfg.txt
+          import json, os
+          for label, raw in (("VARS", os.environ.get("VARS_JSON") or "{}"),
+                             ("SECRETS", os.environ.get("SECRETS_JSON") or "{}")):
+              try:
+                  keys = sorted(json.loads(raw).keys())
+              except Exception:
+                  keys = ["<parse-error>"]
+              print(f"{label} keys: {', '.join(keys) if keys else '(none)'}")
+          PY
+          cat /tmp/cfg.txt
+          python3 - <<'PY'
+          txt = open('/tmp/cfg.txt', errors='replace').read().replace('\n', '%0A')
+          print(f'::notice::CFG_OUTPUT%0A{txt}')
+          PY
+
+      - name: Resolve credentials (accept common naming variants) and mask them
+        env:
+          H1: ${{ vars.FTP_HOST || secrets.FTP_HOST }}
+          H2: ${{ vars.FTP_SERVER || secrets.FTP_SERVER }}
+          H3: ${{ vars.FTP_ADDRESS || secrets.FTP_ADDRESS }}
+          H4: ${{ vars.HOSTINGER_FTP_HOST || secrets.HOSTINGER_FTP_HOST }}
+          U1: ${{ vars.FTP_USER || secrets.FTP_USER }}
+          U2: ${{ vars.FTP_USERNAME || secrets.FTP_USERNAME }}
+          U3: ${{ vars.FTP_LOGIN || secrets.FTP_LOGIN }}
+          U4: ${{ vars.HOSTINGER_FTP_USER || secrets.HOSTINGER_FTP_USER }}
+          P1: ${{ vars.FTP_PASSWORD || secrets.FTP_PASSWORD }}
+          P2: ${{ vars.FTP_PASS || secrets.FTP_PASS }}
+          P3: ${{ vars.HOSTINGER_FTP_PASSWORD || secrets.HOSTINGER_FTP_PASSWORD }}
+          PORT: ${{ vars.FTP_PORT || secrets.FTP_PORT }}
+          ROOT: ${{ vars.FTP_ROOT || secrets.FTP_ROOT }}
+        run: |
+          for v in "$H1" "$H2" "$H3" "$H4" "$U1" "$U2" "$U3" "$U4" "$P1" "$P2" "$P3" "$PORT" "$ROOT"; do
+            [ -n "$v" ] && echo "::add-mask::$v"
+          done
+          {
+            echo "FTP_HOST=${H1:-${H2:-${H3:-$H4}}}"
+            echo "FTP_USER=${U1:-${U2:-${U3:-$U4}}}"
+            echo "FTP_PASSWORD=${P1:-${P2:-$P3}}"
+            echo "FTP_PORT=${PORT:-21}"
+            echo "FTP_ROOT=$ROOT"
+          } >> "$GITHUB_ENV"
+
+      - name: Fetch live diagnostics
+        run: |
+          set +e
+          python3 .github/scripts/live_diag.py > /tmp/diag.txt 2>&1
+          code=$?
+          cat /tmp/diag.txt
+          python3 - <<'PY'
+          txt = open('/tmp/diag.txt', errors='replace').read().replace('\n', '%0A')
+          chunk = 30000
+          parts = max(1, (len(txt) + chunk - 1) // chunk)
+          for i in range(parts):
+              print(f'::notice::DIAG_OUTPUT part {i+1}/{parts}%0A{txt[i*chunk:(i+1)*chunk]}')
+          PY
+          exit $code
+
   vendor-package:
     name: Package + ship vendor/ (self-contained deploys)
     runs-on: ubuntu-latest
