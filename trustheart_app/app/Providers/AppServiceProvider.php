@@ -36,6 +36,13 @@ class AppServiceProvider extends ServiceProvider
     {
         $this->applyPreInstallOverrides();
 
+        // Split-webroot safety: if .env requests the reverb broadcaster but no Reverb
+        // server is configured (typical cPanel install), fall back to the log driver so
+        // broadcast events (chat/presence) can never fatal on a missing connection.
+        if (config('broadcasting.default') === 'reverb' && ! env('REVERB_HOST') && ! env('REVERB_SERVER_HOST')) {
+            config(['broadcasting.default' => 'log']);
+        }
+
         // Sensitive-surface rate limiters (config/security.php → DB overrides later).
         $limiters = [
             'login' => 'login',
