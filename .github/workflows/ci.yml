@@ -167,6 +167,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f trustheart_app/vendor trustheart_app/composer.lock
+          # Composer stamps the root package's HEAD sha into installed.php —
+          # that alone is VCS-reference noise, not a dependency change.
+          if [ "$(git diff --cached --name-only)" = "trustheart_app/vendor/composer/installed.php" ]; then
+            git reset -q -- trustheart_app/vendor/composer/installed.php
+            echo "Only the root-package VCS reference changed — vendor/ is up to date."
+            exit 0
+          fi
           if git status --porcelain -- trustheart_app/vendor trustheart_app/composer.lock | grep -q .; then
             git commit -m "chore(vendor): ship pruned production dependencies [skip ci]"
             git push origin "HEAD:${GITHUB_REF_NAME}"
