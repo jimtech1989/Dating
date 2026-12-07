@@ -301,7 +301,19 @@ class InstallController extends Controller
             'DB_DATABASE' => $data['db_database'] ?? '',
             'DB_USERNAME' => $data['db_username'] ?? '',
             'DB_PASSWORD' => $data['db_password'] ?? '',
+            // Shared hosting runs no queue workers — execute jobs inline so
+            // notifications/webhooks/story expiry actually work on cPanel.
+            'QUEUE_CONNECTION' => 'sync',
         ];
+
+        // Mail settings collected by the installer (only override the
+        // template when the user actually filled the field).
+        foreach (['mail_host' => 'MAIL_HOST', 'mail_port' => 'MAIL_PORT',
+                  'mail_username' => 'MAIL_USERNAME', 'mail_password' => 'MAIL_PASSWORD'] as $field => $envKey) {
+            if (filled($data[$field] ?? null)) {
+                $values[$envKey] = (string) $data[$field];
+            }
+        }
 
         $content = $template !== '' ? $template : "APP_NAME=\"LoveConnect\"\nAPP_ENV=production\nAPP_KEY=\nAPP_DEBUG=false\nAPP_URL=\n";
 
