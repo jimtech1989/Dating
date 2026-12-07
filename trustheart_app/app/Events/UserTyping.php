@@ -1,0 +1,33 @@
+<?php
+
+namespace App\Events;
+
+use Illuminate\Broadcasting\InteractsWithSockets;
+use Illuminate\Broadcasting\PrivateChannel;
+use Illuminate\Contracts\Broadcasting\ShouldBroadcast;
+use Illuminate\Foundation\Events\Dispatchable;
+use Illuminate\Queue\SerializesModels;
+
+class UserTyping implements ShouldBroadcast
+{
+    use Dispatchable;
+    use InteractsWithSockets;
+    use SerializesModels;
+
+    public function __construct(
+        public int $conversationId,
+        public int $userId,
+    ) {}
+
+    /** @return array<int, \Illuminate\Broadcasting\Channel> */
+    public function broadcastOn(): array
+    {
+        return [new PrivateChannel('conversation.'.$this->conversationId)];
+    }
+
+    /** @return array<string, mixed> */
+    public function broadcastWith(): array
+    {
+        return ['user_id' => $this->userId, 'typing' => true];
+    }
+}
