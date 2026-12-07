@@ -89,9 +89,11 @@ jobs:
           if [ "$code" -ne 0 ]; then
             echo "::error::composer install failed with exit code $code"
             python3 -c "
-          import re, sys
+          import re
           log = open('/tmp/composer-out.txt', errors='replace').read()
-          log = re.sub(r'\x1b\[[0-9;]*m', '', log).replace('\n', '%0A')[:60000]
+          log = re.sub(r'\x1b\[[0-9;]*m', '', log)
+          keep = [l for l in log.split('\n') if not re.match(r'\s*[-+] (Locking|Installing|Downloading|Extracting)', l)]
+          log = '\n'.join(keep).replace('\n', '%0A')[:30000]
           print('::error::FULL_OUTPUT%0A' + log)
           "
             exit "$code"
