@@ -1,0 +1,50 @@
+# Live site diagnostics over FTP — pulls the REAL error state off the
+# production server (laravel.log message, deployed commit, .env health,
+# migration state) so fixes are driven by live reality. Credentials come
+# from repository variables/secrets and are masked in logs. Prefer storing
+# them as SECRETS (encrypted), not variables.
+name: Live site diagnostics (FTP)
+
+on:
+  workflow_dispatch:
+  push:
+
+concurrency:
+  group: live-diag
+  cancel-in-progress: true
+
+jobs:
+  diagnose:
+    name: Fetch live error state via FTP
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    if: ${{ !contains(github.event.head_commit.message || '', '[skip ci]') }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Resolve credentials (accept common naming variants) and mask them
+        env:
+          H1: ${{ vars.FTP_HOST || secrets.FTP_HOST }}
+          H2: ${{ vars.FTP_SERVER || secrets.FTP_SERVER }}
+          H3: ${{ vars.FTP_ADDRESS || secrets.FTP_ADDRESS }}
+          U1: ${{ vars.FTP_USER || secrets.FTP_USER }}
+          U2: ${{ vars.FTP_USERNAME || secrets.FTP_USERNAME }}
+          U3: ${{ vars.FTP_LOGIN || secrets.FTP_LOGIN }}
+          P1: ${{ vars.FTP_PASSWORD || secrets.FTP_PASSWORD }}
+          P2: ${{ vars.FTP_PASS || secrets.FTP_PASS }}
+          PORT: ${{ vars.FTP_PORT || secrets.FTP_PORT }}
+          ROOT: ${{ vars.FTP_ROOT || secrets.FTP_ROOT }}
+        run: |
+          for v in "$H1" "$H2" "$H3" "$U1" "$U2" "$U3" "$P1" "$P2" "$PORT" "$ROOT"; do
+            [ -n "$v" ] && echo "::add-mask::$v"
+          done
+          {
+            echo "FTP_HOST=${H1:-${H2:-$H3}}"
+            echo "FTP_USER=${U1:-${U2:-$U3}}"
+            echo "FTP_PASSWORD=${P1:-$P2}"
+            echo "FTP_PORT=${PORT:-21}"
+            echo "FTP_ROOT=$ROOT"
+          } >> "$GITHUB_ENV"
+
+      - name: Fetch live diagnostics
+        run: python3 .github/scripts/live_diag.py
