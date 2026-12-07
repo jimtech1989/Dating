@@ -30,6 +30,21 @@ use Illuminate\Http\Request;
 define('LARAVEL_START', microtime(true));
 
 // ---------------------------------------------------------------------------
+// Pre-flight: Laravel 12 needs PHP 8.2+. A syntax-level fatal on an older PHP
+// can never reach the boot diagnostics, so gate it here with a readable page.
+// ---------------------------------------------------------------------------
+if (version_compare(PHP_VERSION, '8.2', '<')) {
+    http_response_code(500);
+    $bootError = new \RuntimeException(
+        'PHP 8.2+ is required — this server runs PHP '.PHP_VERSION.'.'."\n"
+        .'Set the PHP version for this domain to 8.2+ in hPanel/cPanel '
+        .'(PHP Configuration / MultiPHP Manager) and reload this page.'
+    );
+    require __DIR__.'/install-check.php';
+    exit(1);
+}
+
+// ---------------------------------------------------------------------------
 // Resolve the application base path (split-install first, full-install fallback)
 // ---------------------------------------------------------------------------
 $trustheartBase = dirname(__DIR__).'/trustheart_app';
@@ -65,7 +80,23 @@ require $autoload;
 // ---------------------------------------------------------------------------
 // Bootstrap Laravel and handle the request
 // ---------------------------------------------------------------------------
-/** @var Application $app */
-$app = require_once TRUSTHEART_BASE_PATH.'/bootstrap/app.php';
+try {
+    /** @var Application $app */
+    $app = require_once TRUSTHEART_BASE_PATH.'/bootstrap/app.php';
 
-$app->handleRequest(Request::capture());
+    $app->handleRequest(Request::capture());
+} catch (\Throwable $bootError) {
+    // While the installer has not finished, surface the failure with full
+    // diagnostics (remote debugging without SSH). After install: generic 500.
+    if (! is_file(TRUSTHEART_BASE_PATH.'/storage/app/install.lock')) {
+        require __DIR__.'/install-check.php';
+        exit(1);
+    }
+
+    error_log('LoveConnect boot failure: '.$bootError->getMessage()
+        .' @ '.$bootError->getFile().':'.$bootError->getLine());
+    http_response_code(500);
+    header('Content-Type: text/plain; charset=UTF-8');
+    echo "Server error. Details in trustheart_app/storage/logs/laravel.log\n";
+    exit(1);
+}

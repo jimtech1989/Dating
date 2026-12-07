@@ -94,6 +94,25 @@ npm install && npx tailwindcss -c tools/tailwind.config.js \
 
 Deployment to cPanel: **[docs/DEPLOYMENT_CPANEL.md](docs/DEPLOYMENT_CPANEL.md)**.
 
+## Part 19 — Pre-install boot mode + 500 diagnostics ✅ (2026-12-07)
+
+With `vendor/` present, a virgin server (no .env) 500ed before the installer
+could run: `SESSION_DRIVER`/`CACHE_STORE` default to `database` and `APP_KEY`
+is empty — the web stack died in cookie encryption/session bootstrapping.
+
+- `bootstrap/app.php` **pre-install mode**: while `install.lock` is absent and
+  `.env` is missing (or APP_KEY empty), force self-contained runtime settings —
+  throwaway bootstrap APP_KEY (replaced by the installer's real key at finish),
+  file sessions, array cache, sync queue, array mail, null broadcasting, and
+  `app.debug=true` so any failure renders a full error page instead of a bare
+  500. Skipped under `APP_ENV=testing`.
+- `public_html/index.php` catches boot throwables pre-install and renders the
+  diagnostics page with the **exception, file:line and trace**; post-install it
+  logs and shows a generic 500. A pre-flight gate renders a readable page when
+  PHP < 8.2 (syntax-level fatals can never reach the catch).
+- `public_html/install-check.php` now renders for any pre-install failure
+  (not just missing vendor): boot-exception card + full environment table.
+
 ## Part 18 — Pre-install check page + no-SSH vendor/ packaging ✅ (2026-12-07)
 
 After the 403 fix, the front controller correctly reached PHP but reported

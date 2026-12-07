@@ -17,6 +17,9 @@
 
 declare(strict_types=1);
 
+/** @var \Throwable|null $bootError Captured by the front controller when boot failed. */
+$bootError = isset($bootError) && $bootError instanceof \Throwable ? $bootError : null;
+
 http_response_code(503);
 header('Content-Type: text/html; charset=UTF-8');
 header('Cache-Control: no-store');
@@ -69,10 +72,11 @@ $checks[] = [
     'label' => 'Full-install app root',
     'detail' => $fullCandidate.'/bootstrap — '.(is_dir($fullCandidate.'/bootstrap') ? 'found' : 'not found'),
 ];
+$vendorMissing = ! is_file($base.'/vendor/autoload.php');
 $checks[] = [
-    'ok' => false,
+    'ok' => ! $vendorMissing,
     'label' => 'Composer dependencies (vendor/autoload.php)',
-    'detail' => $base.'/vendor/autoload.php — MISSING (this is why the site cannot boot)',
+    'detail' => $base.'/vendor/autoload.php — '.($vendorMissing ? 'MISSING (this is why the site cannot boot)' : 'present'),
 ];
 $checks[] = [
     'ok' => is_file($base.'/.env'),
@@ -98,6 +102,54 @@ $rows = implode('', array_map($renderRow, $checks));
 $serverRoot = htmlspecialchars((string) ($_SERVER['DOCUMENT_ROOT'] ?? '(unknown)'), ENT_QUOTES);
 $selfDir = htmlspecialchars(rtrim(__DIR__, '/'), ENT_QUOTES);
 $baseShown = htmlspecialchars(rtrim($base, '/'), ENT_QUOTES);
+
+$intro = $bootError !== null
+    ? '<p class="sub">The dependencies are installed, but the application failed to boot. The exception is below, together with the full environment check.</p>'
+    : ($vendorMissing
+        ? '<p class="sub">The site is reachable and the webserver is serving the front controller correctly. The application itself cannot boot yet because Composer dependencies (<code>vendor/</code>) have not been installed on the server. This page checks everything else up front.</p>'
+        : '<p class="sub">Environment check for the LoveConnect installer.</p>');
+
+$errorCard = '';
+if ($bootError !== null) {
+    $trace = substr($bootError->getTraceAsString(), 0, 3000);
+    $msg = get_class($bootError).': '.$bootError->getMessage()."\n"
+        .$bootError->getFile().':'.$bootError->getLine()."\n\n".$trace;
+    $errorCard = '<div class="card"><h2>Application boot exception</h2>'
+        .'<pre>'.htmlspecialchars($msg, ENT_QUOTES).'</pre>'
+        .'<div class="note">Full log: <code>'.$baseShown.'/storage/logs/laravel.log</code>.</div></div>';
+}
+
+$fixSection = '';
+if ($vendorMissing) {
+    $fixSection = <<<HTML
+  <div class="card">
+    <h2>Fix &mdash; install <code>vendor/</code> (pick one)</h2>
+    <ol>
+      <li><strong>No SSH, no local PHP &mdash; easiest:</strong>
+        download the ready-made dependencies archive from this repository
+        (<strong>GitHub &rarr; Releases &rarr; <code>vendor-latest</code> &rarr;
+        <code>vendor-no-dev.zip</code></strong>, also attached to every green
+        CI run under Artifacts). Then in <strong>cPanel &rarr; File Manager</strong>
+        open the <em>App root in use</em> folder shown above, click <em>Upload</em>,
+        upload the zip, right-click it and choose <em>Extract</em> so that
+        <code>{$baseShown}/vendor/autoload.php</code> exists.</li>
+      <li><strong>cPanel &rarr; Terminal:</strong>
+        <pre>cd {$baseShown}
+composer install --no-dev --optimize-autoloader</pre></li>
+      <li><strong>On your own computer (PHP 8.2+):</strong>
+        run <code>composer install --no-dev --optimize-autoloader</code> inside
+        <code>trustheart_app/</code>, then upload the generated
+        <code>vendor/</code> folder into <code>{$baseShown}/</code> on the server.</li>
+    </ol>
+    <div class="note">After <code>vendor/</code> is in place, open
+      <a href="/install">/install</a> to run the 8-step installer (database,
+      admin account, payments). It locks itself when finished. Full guide:
+      <code>docs/DEPLOYMENT_CPANEL.md</code>.</div>
+  </div>
+HTML;
+} elseif ($bootError === null) {
+    $fixSection = '<div class="card"><h2>Next</h2><div class="note">Everything looks ready &mdash; open <a href="/install">/install</a> to run the 8-step installer (database, admin account, payments). It locks itself when finished.</div></div>';
+}
 
 echo <<<HTML
 <!doctype html>
@@ -138,9 +190,9 @@ echo <<<HTML
 <body>
 <div class="wrap">
   <div class="brand"><div class="dot"></div><h1>LoveConnect &mdash; installation check</h1></div>
-  <p class="sub">The site is reachable and the webserver is serving the front controller correctly.
-  The application itself cannot boot yet because Composer dependencies (<code>vendor/</code>)
-  have not been installed on the server. This page checks everything else up front.</p>
+  {$intro}
+
+  {$errorCard}
 
   <div class="card">
     <h2>Environment &amp; layout</h2>
@@ -153,30 +205,7 @@ echo <<<HTML
       App root in use: <code>{$baseShown}</code></div>
   </div>
 
-  <div class="card">
-    <h2>Fix &mdash; install <code>vendor/</code> (pick one)</h2>
-    <ol>
-      <li><strong>No SSH, no local PHP &mdash; easiest:</strong>
-        download the ready-made dependencies archive from this repository
-        (<strong>GitHub &rarr; Releases &rarr; <code>vendor-latest</code> &rarr;
-        <code>vendor-no-dev.zip</code></strong>, also attached to every green
-        CI run under Artifacts). Then in <strong>cPanel &rarr; File Manager</strong>
-        open the <em>App root in use</em> folder shown above, click <em>Upload</em>,
-        upload the zip, right-click it and choose <em>Extract</em> so that
-        <code>{$baseShown}/vendor/autoload.php</code> exists.</li>
-      <li><strong>cPanel &rarr; Terminal:</strong>
-        <pre>cd {$baseShown}
-composer install --no-dev --optimize-autoloader</pre></li>
-      <li><strong>On your own computer (PHP 8.2+):</strong>
-        run <code>composer install --no-dev --optimize-autoloader</code> inside
-        <code>trustheart_app/</code>, then upload the generated
-        <code>vendor/</code> folder into <code>{$baseShown}/</code> on the server.</li>
-    </ol>
-    <div class="note">After <code>vendor/</code> is in place, open
-      <a href="/install">/install</a> to run the 8-step installer (database,
-      admin account, payments). It locks itself when finished. Full guide:
-      <code>docs/DEPLOYMENT_CPANEL.md</code>.</div>
-  </div>
+  {$fixSection}
 </div>
 </body>
 </html>

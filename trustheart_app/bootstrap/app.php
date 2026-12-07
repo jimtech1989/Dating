@@ -69,4 +69,28 @@ if (is_dir($splitWebroot)) {
     $app->usePublicPath($splitWebroot);
 }
 
+// ---------------------------------------------------------------------------
+// Pre-install mode: with no .env, the database-backed session/cache defaults
+// and the missing APP_KEY would 500 every request — including the /install
+// wizard itself. Until storage/app/install.lock exists, force self-contained
+// runtime settings so the installer can boot on a virgin server. The
+// installer writes the real .env + APP_KEY at finish; those take over from
+// the next request. (This bootstrap key protects nothing — there is no user
+// data yet — it only keeps cookie encryption functional during setup.)
+// ---------------------------------------------------------------------------
+$installLock = config('trustheart.install.lock_file') ?: dirname(__DIR__).'/storage/app/install.lock';
+if (config('app.env') !== 'testing'
+    && ! file_exists($installLock)
+    && (! is_file(dirname(__DIR__).'/.env') || ! config('app.key'))) {
+    config([
+        'app.key' => config('app.key') ?: 'base64:'.base64_encode('trustheart-pre-install-bootstrap-2026'),
+        'app.debug' => true,
+        'session.driver' => 'file',
+        'cache.default' => 'array',
+        'queue.default' => 'sync',
+        'mail.default' => 'array',
+        'broadcasting.default' => 'null',
+    ]);
+}
+
 return $app;
