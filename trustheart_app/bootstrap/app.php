@@ -80,6 +80,20 @@ if (trustheart_storage_root() !== $app->storagePath()) {
 }
 $app->useEnvironmentPath(dirname(trustheart_env_path()));
 
+// Pre-install hygiene: stale bootstrap caches (packages.php / services.php /
+// config.php / routes) generated against a DIFFERENT vendor tree break
+// provider registration ("Target class [view] does not exist" while rendering
+// the real error). Until the installer finishes, drop them every request —
+// they are regenerated on the next composer run.
+if (! file_exists(trustheart_install_lock()) && ! is_file(trustheart_env_path())) {
+    foreach (['packages.php', 'services.php', 'config.php', 'routes-v7.php', 'routes.php'] as $stale) {
+        $stalePath = __DIR__.'/cache/'.$stale;
+        if (is_file($stalePath)) {
+            @unlink($stalePath);
+        }
+    }
+}
+
 // NOTE: pre-install runtime overrides (no .env / no APP_KEY yet) live in
 // AppServiceProvider::applyPreInstallOverrides() — config() is not bound yet
 // at this point in the bootstrap (artisan package:discover proved it).

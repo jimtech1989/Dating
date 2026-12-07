@@ -165,6 +165,17 @@ if ($bootError !== null) {
         .'<div class="note">Full log: <code>'.htmlspecialchars($storageRoot, ENT_QUOTES).'/logs/laravel.log</code>.</div></div>';
 }
 
+$logCard = '';
+$logFile = $storageRoot.'/logs/laravel.log';
+if (is_file($logFile)) {
+    $logTail = substr((string) @file_get_contents($logFile), -3000);
+    if (trim($logTail) !== '') {
+        $logCard = '<div class="card"><h2>Latest application log (tail)</h2>'
+            .'<pre>'.htmlspecialchars($logTail, ENT_QUOTES).'</pre>'
+            .'<div class="note">This log contains the ROOT error even when error rendering itself fails.</div></div>';
+    }
+}
+
 $fixSection = '';
 if ($vendorAutoload === null) {
     $fixSection = <<<HTML
@@ -242,6 +253,7 @@ echo <<<HTML
 
   {$provisionNote}
   {$errorCard}
+  {$logCard}
 
   <div class="card">
     <h2>Environment &amp; layout</h2>

@@ -88,7 +88,8 @@ class AppServiceProvider extends ServiceProvider
         }
 
         config([
-            'app.key' => config('app.key') ?: 'base64:'.base64_encode('trustheart-pre-install-bootstrap-2026'),
+            // aes-256-cbc requires a key of EXACTLY 32 bytes — pad precisely.
+            'app.key' => config('app.key') ?: 'base64:'.base64_encode(str_pad('trustheart-pre-install', 32, '#')),
             'app.debug' => true,
             'session.driver' => 'file',
             'cache.default' => 'array',

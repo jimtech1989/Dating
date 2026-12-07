@@ -120,7 +120,7 @@ jobs:
           fi
 
   vendor-package:
-    name: Package deployable vendor/ (no SSH install)
+    name: Package + ship vendor/ (self-contained deploys)
     runs-on: ubuntu-latest
     needs: [platform-tests]
     permissions:
@@ -136,10 +136,13 @@ jobs:
       - name: Build production vendor/ (no dev packages)
         working-directory: trustheart_app
         run: composer install --no-dev --no-interaction --prefer-dist --no-progress --optimize-autoloader
-      - name: Strip development artifacts from vendor/
+      - name: Prune non-runtime files (tests, docs, changelogs)
         run: |
-          rm -rf trustheart_app/vendor/composer/installed.json.bak
-          cd trustheart_app && zip -qr ../vendor-no-dev.zip vendor
+          find trustheart_app/vendor -type d \( -name tests -o -name Tests -o -name test -o -name docs -o -name doc -o -name examples -o -name .github \) -prune -exec rm -rf {} + 2>/dev/null || true
+          find trustheart_app/vendor -type f -name '*.md' ! -name 'LICENSE*' -delete
+          find trustheart_app/vendor -type f \( -name '.gitignore' -o -name '.gitattributes' -o -name 'phpunit.xml*' -o -name '.travis.yml' -o -name 'CHANGELOG*' -o -name 'CONTRIBUTING*' \) -delete
+      - name: Package zip (release asset + artifact)
+        run: cd trustheart_app && zip -qr ../vendor-no-dev.zip vendor
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
@@ -150,5 +153,24 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release view vendor-latest >/dev/null 2>&1 || gh release create vendor-latest --title "vendor-latest (production dependencies)" --notes "Ready-made trustheart_app/vendor/ for cPanel deployment (composer install --no-dev). Upload vendor-no-dev.zip into trustheart_app/ and extract. Regenerated on every green CI run." || true
+          gh release view vendor-latest >/dev/null 2>&1 || gh release create vendor-latest --title "vendor-latest (production dependencies)" --notes "Ready-made trustheart_app/vendor/ for cPanel deployment (composer install --no-dev, pruned). Regenerated on every green CI run." || true
           gh release upload vendor-latest vendor-no-dev.zip --clobber
+      - name: Commit vendor/ + composer.lock so a deploy ships the complete app
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git log -1 --pretty=%s | grep -q '^chore(vendor)'; then
+            echo "HEAD is already a vendor commit — nothing to do."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f trustheart_app/vendor trustheart_app/composer.lock
+          if git status --porcelain -- trustheart_app/vendor trustheart_app/composer.lock | grep -q .; then
+            git commit -m "chore(vendor): ship pruned production dependencies [skip ci]"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+            echo "vendor/ + composer.lock committed to ${GITHUB_REF_NAME} — deploys are now self-contained."
+          else
+            echo "vendor/ already up to date."
+          fi

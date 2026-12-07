@@ -94,6 +94,26 @@ npm install && npx tailwindcss -c tools/tailwind.config.js \
 
 Deployment to cPanel: **[docs/DEPLOYMENT_CPANEL.md](docs/DEPLOYMENT_CPANEL.md)**.
 
+## Part 21 — Complete-app deploys (vendor ships in repo) + boot fixes ✅ (2026-12-07)
+
+"Add the vendor on the app — don't give a half-complete application": the CI
+`vendor-package` job now commits the pruned production `vendor/` **and**
+`composer.lock` into `trustheart_app/` (`chore(vendor)` commits, `[skip ci]`,
+deterministic via the lock — no churn). A git deploy of any commit now contains
+the complete, runnable Laravel application; the shared-dir/self-provision flow
+remains as a fallback.
+
+Boot bugs fixed from the field reports:
+- **Pre-install APP_KEY was 37 bytes** — aes-256-cbc requires exactly 32 →
+  "Unsupported cipher or incorrect key length" killed session bootstrapping.
+  Now an exactly-32-byte padded key.
+- **Stale `bootstrap/cache/*.php`** (packages/services/config/routes generated
+  against a different vendor tree) broke provider registration, masking the
+  real error ("Target class [view] does not exist" during error rendering).
+  Cleared on every pre-install request.
+- The install-check page now also shows the **tail of laravel.log** so the ROOT
+  error is visible even when error rendering itself fails.
+
 ## Part 20 — Durable deployment state + dependency self-provision ✅ (2026-12-07)
 
 Hostinger's Git redeploy wiped the manually uploaded `vendor/` — and would
