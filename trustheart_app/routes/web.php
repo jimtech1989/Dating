@@ -2,15 +2,22 @@
 
 use App\Http\Controllers\Admin\ChartAdminController;
 use App\Http\Controllers\Admin\DashboardController as AdminDashboardController;
+use App\Http\Controllers\Admin\EventAdminController;
 use App\Http\Controllers\Admin\FraudConsoleController;
+use App\Http\Controllers\Admin\GiftAdminController;
 use App\Http\Controllers\Admin\HardeningController;
+use App\Http\Controllers\Admin\LoyaltyAdminController;
 use App\Http\Controllers\Admin\MediaAdminController;
+use App\Http\Controllers\Admin\ModerationQueueController;
 use App\Http\Controllers\Admin\PaymentsController as AdminPaymentsController;
+use App\Http\Controllers\Admin\ReferralAdminController;
 use App\Http\Controllers\Admin\SeoAdminController;
 use App\Http\Controllers\Admin\SettingsController as AdminSettingsController;
+use App\Http\Controllers\Admin\SupportDeskController;
 use App\Http\Controllers\Admin\TenantAdminController;
 use App\Http\Controllers\Admin\TriggerAdminController;
 use App\Http\Controllers\Admin\UsersController as AdminUsersController;
+use App\Http\Controllers\Admin\WalletOpsController;
 use App\Http\Controllers\Admin\VerificationReviewController;
 use App\Http\Controllers\ChatController;
 use App\Http\Controllers\DiscoveryController;
@@ -208,4 +215,25 @@ Route::prefix('admin')->name('admin.')->middleware(['installed', 'auth', 'admin'
     Route::get('/hardening', [HardeningController::class, 'index'])->name('hardening');
     Route::post('/hardening/block', [HardeningController::class, 'blockIp'])->name('hardening.block');
     Route::post('/hardening/unblock/{block}', [HardeningController::class, 'unblockIp'])->name('hardening.unblock');
+
+    // Part 14 — F-WC family consoles
+    Route::get('/support', [SupportDeskController::class, 'index'])->name('support');
+    Route::post('/support/{ticket}/reply', [SupportDeskController::class, 'reply'])->name('support.reply');
+    Route::post('/support/{ticket}/resolve', [SupportDeskController::class, 'resolve'])->name('support.resolve');
+
+    Route::get('/moderation', [ModerationQueueController::class, 'index'])->name('moderation');
+    Route::post('/moderation/{case}/claim', [ModerationQueueController::class, 'claim'])->name('moderation.claim');
+    Route::post('/moderation/{case}/act', [ModerationQueueController::class, 'act'])->name('moderation.act');
+
+    Route::get('/wallets', [WalletOpsController::class, 'index'])->name('wallets');
+    Route::post('/wallets/{wallet}/adjust', [WalletOpsController::class, 'adjust'])->name('wallets.adjust');
+
+    Route::get('/referrals', [ReferralAdminController::class, 'index'])->name('referrals');
+
+    Route::get('/events', [EventAdminController::class, 'index'])->name('events');
+    Route::post('/events/{event}/publish', [EventAdminController::class, 'publish'])->name('events.publish');
+
+    Route::get('/gifts', [GiftAdminController::class, 'index'])->name('gifts');
+
+    Route::get('/loyalty', [LoyaltyAdminController::class, 'index'])->name('loyalty');
 });

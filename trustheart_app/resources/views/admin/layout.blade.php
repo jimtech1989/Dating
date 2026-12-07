@@ -28,6 +28,15 @@
         {{-- Engagement engine --}}
         <a href="{{ route('admin.triggers') }}" @class(['active' => request()->routeIs('admin.triggers*')])>{{ __('Triggers') }}</a>
 
+        {{-- F-WC family consoles --}}
+        <a href="{{ route('admin.support') }}" @class(['active' => request()->routeIs('admin.support*')])>{{ __('Support Desk') }}</a>
+        <a href="{{ route('admin.moderation') }}" @class(['active' => request()->routeIs('admin.moderation*')])>{{ __('Moderation Queue') }}</a>
+        <a href="{{ route('admin.wallets') }}" @class(['active' => request()->routeIs('admin.wallets*')])>{{ __('Wallet Ops') }}</a>
+        <a href="{{ route('admin.referrals') }}" @class(['active' => request()->routeIs('admin.referrals*')])>{{ __('Referrals') }}</a>
+        <a href="{{ route('admin.events') }}" @class(['active' => request()->routeIs('admin.events*')])>{{ __('Events') }}</a>
+        <a href="{{ route('admin.gifts') }}" @class(['active' => request()->routeIs('admin.gifts*')])>{{ __('Gift Catalogue') }}</a>
+        <a href="{{ route('admin.loyalty') }}" @class(['active' => request()->routeIs('admin.loyalty*')])>{{ __('Loyalty & Rewards') }}</a>
+
         {{-- Content & SEO --}}
         <a href="{{ route('admin.seo') }}" @class(['active' => request()->routeIs('admin.seo*')])>{{ __('SEO') }}</a>
         <a href="{{ route('admin.media') }}" @class(['active' => request()->routeIs('admin.media*')])>{{ __('Media Library') }}</a>
