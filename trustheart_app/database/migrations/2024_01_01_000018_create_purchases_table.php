@@ -21,6 +21,7 @@ return new class extends Migration
             $table->string('status', 32)->default('pending')->index();
             $table->string('idempotency_key', 128)->nullable()->unique();
             $table->decimal('coupon_discount_kes', 12, 2)->default(0);
+            $table->string('receipt_number', 32)->nullable()->unique();
             $table->string('notes')->nullable();
             $table->timestamps();
         });

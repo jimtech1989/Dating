@@ -23,7 +23,7 @@ class TransactionFactory extends Factory
             'gateway' => 'stripe',
             'gateway_reference' => 'ch_'.Str::lower(Str::random(16)),
             'gateway_response' => ['status' => 'succeeded'],
-            'status' => 'succeeded',
+            'status' => 'completed',
             'amount' => 1900,
             'currency' => 'USD',
             'canonical_amount_kes' => 220000,

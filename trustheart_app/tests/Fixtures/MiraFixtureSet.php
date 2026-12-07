@@ -2,6 +2,7 @@
 
 namespace Tests\Fixtures;
 
+use App\Enums\PackageType;
 use App\Models\Appeal;
 use App\Models\Conversation;
 use App\Models\Event;
@@ -56,12 +57,12 @@ class MiraFixtureSet
 
         // --- Packages (transparent pricing, KES base) ----------------------
         $bag->package = Package::factory()->create([
-            'code' => 'mira-monthly',
             'name' => 'Monthly (Mira fixture)',
-            'billing_interval' => 'month',
+            'slug' => 'mira-monthly',
+            'type' => PackageType::MonthPass,
             'duration_days' => 30,
             'price_kes' => 2200,
-            'free_daily_messages' => 50,
+            'credits' => 100,
         ]);
 
         // --- Personas (fixed identities) ----------------------------------
