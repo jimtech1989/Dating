@@ -50,7 +50,7 @@ class AppServiceProvider extends ServiceProvider
 
         foreach ($limiters as $name => $key) {
             \Illuminate\Support\Facades\RateLimiter::for($name, function (\Illuminate\Http\Request $request) use ($key) {
-                return \Illuminate\Support\Facades\RateLimiter::perMinute(
+                return \Illuminate\Cache\RateLimiting\Limit::perMinute(
                     (int) config('security.rate_limits.'.$key, 10)
                 );
             });
