@@ -88,7 +88,7 @@
                         <td>{{ $t->id }}</td>
                         <td>{{ $t->user_id }}</td>
                         <td>{{ number_format((float) $t->canonical_amount_kes, 0) }}</td>
-                        <td>{{ $t->status }}</td>
+                        <td>{{ $t->getRawOriginal('status') }}</td>
                         <td>{{ $t->created_at?->format('M j, g:i A') }}</td>
                     </tr>
                 @empty
