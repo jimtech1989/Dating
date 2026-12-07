@@ -308,6 +308,9 @@ class InstallController extends Controller
             // Shared hosting runs no queue workers — execute jobs inline so
             // notifications/webhooks/story expiry actually work on cPanel.
             'QUEUE_CONNECTION' => 'sync',
+            // No Reverb/WebSocket server on shared hosting — log broadcasts
+            // instead of failing inline connection attempts.
+            'BROADCAST_CONNECTION' => 'log',
         ];
 
         // Mail settings collected by the installer (only override the
