@@ -1,44 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>@yield('title', 'Admin') — LoveConnect Admin</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="robots" content="noindex, nofollow">
+    <title>@yield('title', 'Admin Console') — {{ config('app.name', 'AMOUR.COM') }}</title>
     <link rel="stylesheet" href="{{ asset('css/app.css') }}">
-    <style>
-        .admin-shell { display: grid; grid-template-columns: 230px 1fr; min-height: 100vh; }
-        .admin-side { background: #22293A; color: #fff; padding: 22px 16px; }
-        .admin-side a { display: block; color: rgba(255,255,255,.85); text-decoration: none; padding: 10px 12px; border-radius: 9px; font-size: 13.5px; }
-        .admin-side a:hover, .admin-side a.active { background: #E4293F; color: #fff; }
-        .admin-main { padding: 28px 32px; background: #F8FAFC; }
-        .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 18px 0; }
-        .kpi { background: #fff; border-radius: 12px; padding: 18px; box-shadow: 0 6px 18px rgba(34,41,58,.07); }
-        .kpi small { color: #6B7280; font-size: 12px; }
-        .kpi strong { display: block; font-size: 24px; color: #22293A; margin-top: 4px; }
-        table.admin-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; }
-        .admin-table th, .admin-table td { padding: 11px 14px; border-bottom: 1px solid #EEF1F5; font-size: 13px; text-align: left; }
-        .admin-table th { background: #FBE3E7; color: #22293A; }
-    </style>
 </head>
-<body>
-<div class="admin-shell">
-    <nav class="admin-side">
-        <p style="font-family:'Playfair Display',serif; font-size:20px; font-weight:800; margin:4px 12px 18px;">💕 LoveConnect</p>
-        <a href="{{ route('admin.dashboard') }}">📊 Dashboard</a>
-        <a href="{{ route('admin.users') }}">👥 Users</a>
-        <a href="{{ route('admin.verification.queue') }}">✅ Verification Queue</a>
-        <a href="{{ route('admin.fraud') }}">🚨 Fraud Console</a>
-        <a href="{{ route('admin.payments') }}">💳 Payments</a>
-        <a href="{{ route('admin.reports') }}">📈 Reconciliation</a>
-        <a href="{{ route('home') }}">← Back to site</a>
+<body class="admin-body">
+<aside class="admin-sidebar">
+    <div class="admin-brand">AMOUR<span>.COM</span></div>
+
+    <nav class="admin-nav">
+        {{-- Core operations --}}
+        <a href="{{ route('admin.dashboard') }}" @class(['active' => request()->routeIs('admin.dashboard')])>{{ __('Dashboard') }}</a>
+        <a href="{{ route('admin.users') }}" @class(['active' => request()->routeIs('admin.users*')])>{{ __('Users') }}</a>
+        <a href="{{ route('admin.verification.queue') }}" @class(['active' => request()->routeIs('admin.verification*')])>{{ __('Verification Queue') }}</a>
+        <a href="{{ route('admin.fraud') }}" @class(['active' => request()->routeIs('admin.fraud*')])>{{ __('Fraud & Safety') }}</a>
+
+        {{-- Commerce --}}
+        <a href="{{ route('admin.payments') }}" @class(['active' => request()->routeIs('admin.payments*')])>{{ __('Payments') }}</a>
+        <a href="{{ route('admin.reports') }}" @class(['active' => request()->routeIs('admin.reports')])>{{ __('Reconciliation') }}</a>
+
+        {{-- Multi-tenancy --}}
+        <a href="{{ route('admin.tenants') }}" @class(['active' => request()->routeIs('admin.tenants*')])>{{ __('Tenants') }}</a>
+
+        {{-- Engagement engine --}}
+        <a href="{{ route('admin.triggers') }}" @class(['active' => request()->routeIs('admin.triggers*')])>{{ __('Triggers') }}</a>
+
+        {{-- Content & SEO --}}
+        <a href="{{ route('admin.seo') }}" @class(['active' => request()->routeIs('admin.seo*')])>{{ __('SEO') }}</a>
+        <a href="{{ route('admin.media') }}" @class(['active' => request()->routeIs('admin.media*')])>{{ __('Media Library') }}</a>
+
+        {{-- Analytics --}}
+        <a href="{{ route('admin.charts') }}" @class(['active' => request()->routeIs('admin.charts*')])>{{ __('Charts & Reports') }}</a>
+
+        {{-- Settings mega-menu (§154 — 60+ config surfaces, one hub) --}}
+        <details class="admin-mega" @open(request()->routeIs('admin.settings*') ? 'open' : null)>
+            <summary @class(['active' => request()->routeIs('admin.settings*')])>{{ __('Settings') }}</summary>
+            <div class="admin-mega-grid">
+                <a href="{{ route('admin.settings', ['group' => 'general']) }}">{{ __('General & Branding') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'smtp']) }}">{{ __('Email & SMTP') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'payments']) }}">{{ __('Payments & Gateways') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'security']) }}">{{ __('Security') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'spam']) }}">{{ __('Anti-Spam') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'profiles']) }}">{{ __('Profile & Photos') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'messaging']) }}">{{ __('Messaging') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'notifications']) }}">{{ __('Notifications') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'currency']) }}">{{ __('Currency & Payments') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'packages']) }}">{{ __('Packages') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'coupons']) }}">{{ __('Coupons & Offers') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'membership']) }}">{{ __('Membership Rules') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'seo']) }}">{{ __('SEO Settings') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'social']) }}">{{ __('Social Media') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'appearance']) }}">{{ __('Theme & Appearance') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'menus']) }}">{{ __('Menus & Navigation') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'cms']) }}">{{ __('CMS Pages') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'languages']) }}">{{ __('Languages') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'cache']) }}">{{ __('Cache & Maintenance') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'whatsapp']) }}">{{ __('WhatsApp API') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'backup']) }}">{{ __('Backups') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'legal']) }}">{{ __('Legal') }}</a>
+                <a href="{{ route('admin.settings', ['group' => 'logs']) }}">{{ __('Logs & Audit') }}</a>
+            </div>
+        </details>
     </nav>
-    <main class="admin-main">
-        @if (session('status'))
-            <div class="alert alert-success">{{ session('status') }}</div>
-        @endif
+</aside>
+
+<main class="admin-main">
+    <header class="admin-topbar">
+        <div>
+            <h1>@yield('title', 'Admin Console')</h1>
+            <p class="admin-subtitle">@yield('subtitle', 'Platform operations')</p>
+        </div>
+        <div class="admin-actions">
+            <span class="admin-badge">{{ auth()->user()?->name }}</span>
+            <form method="POST" action="{{ route('logout') }}">
+                @csrf
+                <button type="submit" class="admin-logout">{{ __('Logout') }}</button>
+            </form>
+        </div>
+    </header>
+
+    @if (session('status'))
+        <div class="admin-alert">{{ session('status') }}</div>
+    @endif
+
+    <section class="admin-content">
         @yield('content')
-    </main>
-</div>
+    </section>
+
+    <footer class="admin-footer">© {{ date('Y') }} AMOUR.COM</footer>
+</main>
 </body>
 </html>

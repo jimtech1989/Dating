@@ -153,8 +153,34 @@
 - `F-DIFF7` — Safety-First Positioning (§149) (20 items)
 - `F-DIFF8` — Competitive Monitoring (§150) (20 items)
 - `F-DIFF9` — Final Launch Playbook (§151) (30 items)
+- `F-HARD` — Admin Controls Everything — Zero Hardcode (§152) (40 items)
+- `F-TEN2` — Multi-Tenancy (§153) (60 items)
+- `F-SET` — Dedicated Settings Menu Tab (§154) (60 items)
+- `F-SEO8` — SEO Settings — Fully Admin-Editable (§155) (50 items)
+- `F-IMG` — Image Upload Policy (§156) (20 items)
+- `F-CAP` — CAPTCHA Providers — 10+ (§157) (20 items)
+- `F-CUR2` — Currency Switch + Gateway Filtering (§158) (25 items)
+- `F-PKG` — Packages — 5+ Plus Free Trial (§159) (20 items)
+- `F-TRG` — Triggers — 100+ Event-Driven Messages (§160) (160 items)
+- `F-WA` — WhatsApp Integration (§161) (20 items)
+- `F-GEO` — Geolocation + Auto-Redirect (§162) (20 items)
+- `F-AUTH3` — Auth Pages (§163) (30 items)
+- `F-CHAT5` — Chat — Forever Retention, No Delete (§164) (30 items)
+- `F-CHART` — Admin Portals — Charts & Analytics (§165) (80 items)
+- `F-SEED` — Seed Data — 200+ Countries (§166) (30 items)
+- `F-PAY3` — Payment Gateways — Final List (§167) (15 items)
+- `F-OWN1` — Platform Resilience & Data Integrity (100 items)
+- `F-OWN2` — Security Hardening Depth (100 items)
+- `F-OWN3` — Billing & Payments Edge Cases (100 items)
+- `F-OWN4` — Messaging & Realtime Reliability (100 items)
+- `F-OWN5` — Trust & Safety Operations Depth (100 items)
+- `F-OWN6` — Localisation, RTL & Cultural QA (100 items)
+- `F-OWN7` — Accessibility Depth (100 items)
+- `F-OWN8` — Operations, DR & Release Engineering (100 items)
+- `F-OWN9` — Multi-Tenancy Depth (100 items)
+- `F-OWN10` — Data Lifecycle, Privacy & Quality (100 items)
 
-**Total: 9513 testable features.**
+**Total: 11193 testable features.**
 
 ## F-INS — Installer Wizard
 
@@ -10112,4 +10138,1762 @@
 - [ ] **F-DIFF9-028** — Launch-week review-request push — acceptance: launch playbook step ready with owner, checklist and success metric
 - [ ] **F-DIFF9-029** — Launch-retrospective — acceptance: launch playbook step ready with owner, checklist and success metric
 - [ ] **F-DIFF9-030** — 90-day growth plan — acceptance: launch playbook step ready with owner, checklist and success metric
+
+## F-HARD — Admin Controls Everything — Zero Hardcode (§152)
+
+- [ ] **F-HARD-001** — Every string (UI copy, labels, buttons, placeholders, errors, tooltips) stored in translations table — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-002** — Every email/SMS/push/WhatsApp template stored in DB, editable in admin — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-003** — Every SEO field stored in DB, editable in admin (§155) — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-004** — Every image/logo/favicon uploaded to storage (NOT URL field) — admin uploader only — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-005** — Every image served via signed/storage URL, never hardcoded asset path — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-006** — Every pricing value stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-007** — Every package stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-008** — Every currency, rate, country stored in DB (seeded 200+, editable) — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-009** — Every payment gateway key stored encrypted in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-010** — Every SMS/email/WhatsApp/AI provider key stored encrypted in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-011** — Every feature flag stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-012** — Every CAPTCHA provider stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-013** — Every trigger (100+) stored in DB per tenant, editable content — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-014** — Every legal page (ToS, Privacy, Cookies, Community, Refund) stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-015** — Every blog post, FAQ, testimonial, success story stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-016** — Every menu item, footer link, navigation label stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-017** — Every color, font, brand token stored in DB per tenant (theme editor) — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-018** — Every landing page section stored in DB per tenant (page builder blocks) — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-019** — Every moderation rule/scam phrase stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-020** — Every validation message stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-021** — Every notification channel config stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-022** — Every cron frequency stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-023** — Every verification threshold stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-024** — Every rate limit stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-025** — Every currency→gateway mapping stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-026** — Every country→provider routing stored in DB per tenant — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-027** — No config('x') for business values — DB lookups only — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-028** — No hardcoded strings in Blade — __() from DB translations only — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-029** — No hardcoded URLs — route names only — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-030** — No hardcoded images — MediaService::url($mediaId) only — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-031** — Admin "Settings" mega-menu with all sub-pages (§154) — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-032** — Every admin screen has create/edit/delete/list/reorder — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-033** — Every admin list has search/filter/sort/paginate/export — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-034** — Every admin action audited — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-035** — Every admin form validated server-side — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-036** — Every admin change has revision history (rollback support) — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-037** — Draft/publish workflow for content pages — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-038** — Preview-before-publish for content pages — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-039** — Scheduled publish for content pages — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+- [ ] **F-HARD-040** — Cache-bust on every content save — acceptance: value lives in a DB row (tenant-scoped, revision-tracked) — verified no hardcode remains
+
+## F-TEN2 — Multi-Tenancy (§153)
+
+- [ ] **F-TEN2-001** — Tenant = one country + one domain — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-002** — Main tenant = AMOUR.COM (global) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-003** — Tenant domains: amour.ke, amour.sa, amour.ae, amour.co.uk, amour.ca, amour.com.au, etc. — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-004** — Custom tenant domain support (admin adds any domain) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-005** — Tenant auto-detected by hostname — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-006** — Tenant resolved via middleware before routing — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-007** — Tenant DB scoping (tenant_id on all tenant tables) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-008** — Tenant cache isolation (cache key prefix) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-009** — Tenant storage isolation (folder per tenant) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-010** — Tenant media isolation — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-011** — Tenant provider keys (own Stripe, own M-Pesa, own SMS, etc.) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-012** — Tenant branding (logo, favicon, colors, fonts, copy) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-013** — Tenant SEO (title, meta, OG, sitemap, robots, schema) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-014** — Tenant landing pages — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-015** — Tenant CMS pages — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-016** — Tenant blog — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-017** — Tenant FAQs — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-018** — Tenant testimonials — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-019** — Tenant pricing (per-currency override) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-020** — Tenant packages — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-021** — Tenant payment gateways enabled list — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-022** — Tenant currency default — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-023** — Tenant language default (en/sw/ar for amour.sa) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-024** — Tenant RTL support (ar for amour.sa) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-025** — Tenant SMS/email/WhatsApp providers — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-026** — Tenant AI providers (or inherit main) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-027** — Tenant CAPTCHA provider — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-028** — Tenant moderation rules — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-029** — Tenant scam phrases — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-030** — Tenant verification thresholds — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-031** — Tenant feature flags — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-032** — Tenant admin users scoped — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-033** — Tenant super-admin access to all — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-034** — Tenant reports scoped — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-035** — Tenant moderation queue scoped — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-036** — Tenant revenue dashboard — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-037** — Tenant analytics dashboard — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-038** — Tenant email domain (SPF/DKIM per tenant) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-039** — Tenant legal docs — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-040** — Tenant DPA jurisdiction notes — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-041** — Tenant SSL auto-issue plan (per custom domain) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-042** — Tenant domain DNS verification — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-043** — Tenant cookie domain scoping — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-044** — Tenant user pool (opt: shared or per-tenant) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-045** — Tenant cross-domain SSO (opt) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-046** — Tenant signup routing (country → tenant) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-047** — Tenant currency auto-select (country → currency) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-048** — Tenant default language auto-select — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-049** — Tenant timezone — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-050** — Tenant maintenance mode independent — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-051** — Tenant sub-menu in admin: Sites / Tenants — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-052** — Tenant create wizard (domain, country, language, currency, branding upload) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-053** — Tenant clone-from-main option — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-054** — Tenant suspend/activate — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-055** — Tenant delete with confirmation + archive — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-056** — Tenant usage stats (users, revenue, reports) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-057** — Tenant onboarding checklist — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-058** — Tenant health check (DNS, SSL, cron, queue) — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-059** — Tenant backup per tenant — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+- [ ] **F-TEN2-060** — Tenant restore per tenant — acceptance: tenant behaviour verified with isolation tests (data, cache, storage, keys)
+
+## F-SET — Dedicated Settings Menu Tab (§154)
+
+- [ ] **F-SET-001** — General (site name, tagline, contact email, support email) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-002** — Branding (logo upload, favicon upload, dark logo upload, splash upload, brand colors, fonts, theme tokens) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-003** — SEO (§155) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-004** — Locale & Language (languages list, default, translation editor) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-005** — Currency & FX (currencies, rates, auto-refresh, display format) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-006** — Countries (200+ seeded, editable, per-country tenant mapping) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-007** — Tenants / Sites (§153) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-008** — Payment Gateways (keys per gateway per tenant: Stripe, PayPal, M-Pesa Daraja, Pesapal, Paystack, SnapCashPay) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-009** — Currency ↔ Gateway mapping (§158) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-010** — Packages & Pricing (§159) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-011** — Coupons — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-012** — AI Providers (20, keys, toggles, fallback chain) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-013** — SMS Providers (20, keys, toggles, routes) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-014** — Email Providers (20, keys, toggles, routes) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-015** — WhatsApp Providers (Meta Cloud API, Twilio WhatsApp, 360dialog, Gupshup, Infobip, Vonage, MessageBird, WATI, Karix) — keys + toggles — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-016** — CAPTCHA Providers (10+, §157) — select active — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-017** — Triggers (§160) — 100+ event-driven SMS/email/WhatsApp with editable content — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-018** — Notification channels per trigger — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-019** — Templates (Email, SMS, WhatsApp, Push) — content editor with placeholders — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-020** — Verification (liveness thresholds, ID OCR toggle, re-verify interval) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-021** — Moderation (rules, scam phrases, thresholds, auto-action) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-022** — Safety (message rate limits, new-account limits, verified-only defaults) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-023** — Chat (retention = forever, no-delete lock, media limits) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-024** — Geolocation (§162) — auto-redirect toggle — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-025** — Legal Pages (ToS, Privacy, Cookies, Community, Refund, Chargeback) — rich editor — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-026** — CMS Pages — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-027** — Blog — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-028** — FAQs — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-029** — Testimonials — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-030** — Navigation Menus (header, footer, mobile) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-031** — Pages meta (per-page SEO overrides) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-032** — Redirects (301/302) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-033** — 404 Log — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-034** — Robots.txt editor — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-035** — Sitemap settings — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-036** — Analytics (self-hosted default, GA4/GTM optional keys) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-037** — Pixels (Meta, TikTok, X, LinkedIn, Pinterest, Snap) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-038** — Email SMTP test — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-039** — SMS test — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-040** — WhatsApp test — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-041** — CAPTCHA test — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-042** — AI provider test — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-043** — Queue & Cron status — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-044** — Feature Flags — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-045** — Admin Users & Roles — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-046** — Admin 2FA enforcement — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-047** — Audit Log — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-048** — Data Retention policies per category — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-049** — GDPR/DPA settings (DPO email, processor list, consent versions) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-050** — Backup & Restore — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-051** — Maintenance Mode — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-052** — System Info (PHP, DB, storage) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-053** — Installer status/lock — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-054** — Cron command display (copyable) — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-055** — Media Library — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-056** — Watermarks — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-057** — Email DKIM/SPF/DMARC guidance — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-058** — PWA manifest fields — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-059** — App install prompt copy — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+- [ ] **F-SET-060** — Dark/light default theme per tenant — acceptance: settings surface exists in the admin Settings mega-menu, tenant-scoped and revision-tracked
+
+## F-SEO8 — SEO Settings — Fully Admin-Editable (§155)
+
+- [ ] **F-SEO8-001** — Global site title template (e.g. {page} | Amour) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-002** — Global meta description template — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-003** — Global meta keywords (optional) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-004** — Global canonical base — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-005** — Global OG title template — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-006** — Global OG description template — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-007** — Global OG image — uploaded file (not URL) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-008** — Default OG image — uploaded — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-009** — Twitter card type — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-010** — Twitter site handle — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-011** — Twitter image — uploaded — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-012** — Robots.txt content (textarea, syntax-highlighted) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-013** — Sitemap enabled toggle — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-014** — Sitemap priority defaults — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-015** — Sitemap change frequency defaults — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-016** — Per-page SEO table (URL slug → title, description, OG image upload, canonical, noindex toggle, hreflang) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-017** — Per-blog-post SEO fields (title, description, OG image upload, canonical, noindex) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-018** — Per-landing-page SEO fields — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-019** — Per-CMS-page SEO fields — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-020** — Programmatic landing SEO template (with placeholders) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-021** — Hreflang map editor (locale → URL) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-022** — Structured-data JSON-LD editor per page type — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-023** — Organization schema fields (name, logo upload, phone, address, sameAs list) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-024** — Breadcrumb schema toggle — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-025** — FAQ schema toggle — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-026** — Article schema toggle — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-027** — Review schema toggle — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-028** — Redirect manager (301/302, per tenant) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-029** — 404 log viewer — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-030** — Broken-link scanner — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-031** — Google Search Console verification code field — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-032** — Bing verification code field — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-033** — Yandex verification code field — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-034** — Analytics ID field (GA4) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-035** — GTM ID field — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-036** — Meta Pixel ID field — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-037** — TikTok Pixel ID field — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-038** — X Pixel ID field — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-039** — LinkedIn Tag ID field — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-040** — Pinterest Tag ID field — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-041** — SEO preview panel (Google SERP mock) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-042** — SEO preview panel (social share mock) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-043** — SEO score per page (rule-based) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-044** — SEO audit dashboard — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-045** — Bulk SEO edit (CSV import/export) — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-046** — Per-language SEO overrides — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-047** — Per-currency meta price snippet — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-048** — Per-country schema Country — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-049** — Per-country landing meta — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+- [ ] **F-SEO8-050** — Sitemap auto-ping on save — acceptance: SEO field lives in seo_pages/seo_globals tables, tenant-scoped, editable from Settings → SEO
+
+## F-IMG — Image Upload Policy (§156)
+
+- [ ] **F-IMG-001** — Every image field in admin = file upload (drag-drop, crop, preview) — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-002** — No URL text inputs for any image anywhere in admin — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-003** — Upload validates MIME, size, dimensions — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-004** — Upload auto-generates variants (thumb/medium/full/webp/avif) — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-005** — Upload stores above webroot in tenant folder — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-006** — Upload served via signed URL — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-007** — Upload replaces old image + purges CDN — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-008** — Upload has crop tool — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-009** — Upload has focal-point picker — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-010** — Upload has alt-text field (required) — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-011** — Upload has caption field (optional) — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-012** — Upload has credit field (optional) — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-013** — Media Library (all uploads, searchable, taggable) — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-014** — Media Library reuse picker — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-015** — Media Library delete with usage check — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-016** — Media Library bulk upload — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-017** — Media Library bulk delete — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-018** — Media Library storage-usage meter — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-019** — Image fields: logo, favicon, apple-touch-icon, maskable-icon, OG-image, twitter-image, splash, login-bg, signup-bg, landing-hero, empty-state, error-state, success-illustration, payment-logos, trust-badges, email-header, email-footer, blog-featured, testimonial-photo, team-photo, payment-gateway logos — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+- [ ] **F-IMG-020** — Every uploaded image revision-tracked — acceptance: image field is a validated upload pipeline with variants, signed URLs and revision tracking
+
+## F-CAP — CAPTCHA Providers — 10+ (§157)
+
+- [ ] **F-CAP-001** — Google reCAPTCHA v2 — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-002** — Google reCAPTCHA v3 — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-003** — Google reCAPTCHA Enterprise — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-004** — Cloudflare Turnstile — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-005** — hCaptcha — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-006** — hCaptcha Enterprise — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-007** — Friendly Captcha — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-008** — Arkose Labs (FunCaptcha) — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-009** — GeeTest v4 — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-010** — ALTCHA (self-hosted, no keys) — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-011** — MTCaptcha — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-012** — Prosopo Procaptcha — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-013** — Admin enters keys per provider (encrypted) — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-014** — Admin toggles active provider — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-015** — Admin tests provider from Settings — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-016** — CAPTCHA applied to: login, register, forgot-password, reset-password, contact, report, checkout, message-first-send, search-anonymous — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-017** — CAPTCHA fail → friendly retry — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-018** — CAPTCHA fail rate logged — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-019** — CAPTCHA bypass for verified trusted users (config) — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+- [ ] **F-CAP-020** — CAPTCHA disabled option (not recommended; admin warning shown) — acceptance: CAPTCHA provider pluggable, key-encrypted, admin-testable with friendly failure UX
+
+## F-CUR2 — Currency Switch + Gateway Filtering (§158)
+
+- [ ] **F-CUR2-001** — Currency switcher in header (always visible) — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-002** — Currency switcher in checkout — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-003** — Currency list admin-editable — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-004** — FX rates admin-editable + auto-refresh — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-005** — FX rate manual override — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-006** — FX snapshot stored per transaction — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-007** — Currency→gateway mapping admin-editable (Settings → Currency ↔ Gateway) — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-008** — On currency switch, only compatible gateways displayed — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-009** — KES → M-Pesa, Paystack, Pesapal, SnapCashPay, Stripe, PayPal (per admin config) — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-010** — USD → Stripe, PayPal, Paystack, Pesapal, SnapCashPay — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-011** — EUR → Stripe, PayPal — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-012** — GBP → Stripe, PayPal — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-013** — CAD → Stripe, PayPal — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-014** — AUD → Stripe, PayPal — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-015** — AED/SAR → Stripe, PayPal — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-016** — NGN/GHS/ZAR → Paystack, Stripe — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-017** — UGX/TZS/RWF → Pesapal — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-018** — Unsupported currency → fallback message — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-019** — Per-tenant currency defaults — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-020** — Per-tenant currency→gateway overrides — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-021** — Currency display format per locale — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-022** — Rounding rule per currency — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-023** — Zero-decimal currency handling (JPY, KES minor units) — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-024** — Checkout shows "You'll be charged in X" — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+- [ ] **F-CUR2-025** — Failed conversion fallback — acceptance: currency→gateway behaviour verified: only compatible gateways shown, FX snapshot stored
+
+## F-PKG — Packages — 5+ Plus Free Trial (§159)
+
+- [ ] **F-PKG-001** — Free / Trial — limited messages, basic search, verified badge after liveness — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-002** — Silver — 500 chat credits, read receipts, standard filters — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-003** — Gold — 2,000 chat credits, advanced filters, who-liked-you, 30-day history — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-004** — Platinum — Unlimited chat, incognito, boosts, priority support — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-005** — Diaspora Elite — Platinum + voice/video calls + translation assist — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-006** — Pay-As-You-Go — 100 credits top-up — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-007** — Day Pass — unlimited chat for 24h — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-008** — Week Pass — unlimited chat for 7d — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-009** — Monthly Subscription per tier — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-010** — Annual Subscription per tier (discount) — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-011** — Package builder in admin (name, price per currency, credits, duration, features JSON) — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-012** — Package feature gating (middleware) — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-013** — Package upgrade/downgrade proration — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-014** — Package pause — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-015** — Package cancel — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-016** — Package renewal — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-017** — Package refund rules — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-018** — Package free trial rules (days, one-per-user, verification-gated) — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-019** — Package coupon compatibility — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+- [ ] **F-PKG-020** — Package A/B test copy — acceptance: package seeded in DB (tenant-scoped), feature-gated in middleware, proration-correct
+
+## F-TRG — Triggers — 100+ Event-Driven Messages (§160)
+
+- [ ] **F-TRG-001** — User registered — welcome — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-002** — Email verification — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-003** — Email verified success — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-004** — Email verification reminder (24h) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-005** — Email verification reminder (72h) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-006** — Phone OTP — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-007** — Phone verified success — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-008** — Password reset — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-009** — Password changed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-010** — Password reset attempt from new device — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-011** — Login from new device — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-012** — Login from new country — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-013** — 2FA enabled — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-014** — 2FA disabled — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-015** — Recovery code used — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-016** — Account locked (failed attempts) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-017** — Account unlocked — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-018** — Email changed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-019** — Phone changed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-020** — Account deletion scheduled — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-021** — Account deletion completed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-022** — Data export ready — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-023** — Data export failed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-024** — Liveness verification started — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-025** — Liveness verification passed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-026** — Liveness verification failed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-027** — Liveness re-verify requested — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-028** — Liveness re-verify overdue — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-029** — ID verification passed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-030** — ID verification failed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-031** — Face-match failed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-032** — Manual review pending — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-033** — Manual review approved — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-034** — Manual review rejected — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-035** — Profile 50% complete — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-036** — Profile 80% complete — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-037** — Profile 100% complete — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-038** — No photo uploaded (24h) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-039** — No verification started (48h) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-040** — Onboarding abandoned (step 2) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-041** — Onboarding abandoned (step 3) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-042** — Onboarding abandoned (step 4) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-043** — Welcome day-1 — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-044** — Welcome day-3 — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-045** — Welcome day-7 — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-046** — New match created — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-047** — Match removed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-048** — Liked you — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-049** — Super-liked you — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-050** — Profile viewed (premium) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-051** — Message received (offline) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-052** — Message received (online) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-053** — Unread message reminder (1h) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-054** — Unread message reminder (24h) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-055** — Conversation started — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-056** — First reply received — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-057** — Chat credit low (20%) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-058** — Chat credit depleted — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-059** — Incoming voice call — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-060** — Missed call — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-061** — Call ended (duration summary) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-062** — Payment initiated — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-063** — Payment succeeded — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-064** — Payment failed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-065** — Payment timeout — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-066** — Payment cancelled — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-067** — Invoice issued — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-068** — Receipt issued — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-069** — Refund issued — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-070** — Refund failed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-071** — Chargeback opened — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-072** — Chargeback resolved (won) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-073** — Chargeback resolved (lost) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-074** — M-Pesa STK sent — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-075** — M-Pesa STK success — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-076** — M-Pesa STK timeout — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-077** — M-Pesa STK cancelled — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-078** — Card declined — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-079** — Card expiring soon — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-080** — Subscription started — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-081** — Subscription renewed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-082** — Subscription renewal reminder (3d) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-083** — Subscription expiring (1d) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-084** — Subscription expired — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-085** — Subscription cancelled — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-086** — Subscription reactivated — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-087** — Subscription paused — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-088** — Subscription upgrade — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-089** — Subscription downgrade — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-090** — Free trial started — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-091** — Free trial ending (1d) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-092** — Free trial ended — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-093** — Payment method expiring — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-094** — Coupon applied — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-095** — Coupon invalid — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-096** — Coupon expired — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-097** — Referral link clicked — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-098** — Referral signed up — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-099** — Referral verified — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-100** — Referral rewarded — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-101** — Referral threshold reached — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-102** — Report received — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-103** — Report reviewed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-104** — Report actioned — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-105** — Report dismissed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-106** — You were reported (policy-aware) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-107** — Strike issued — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-108** — Account shadow-banned — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-109** — Account suspended — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-110** — Account banned — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-111** — Appeal received — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-112** — Appeal decision (upheld) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-113** — Appeal decision (reversed) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-114** — Account reinstated — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-115** — Scam attempt detected on your chat — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-116** — Money-request warning shown — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-117** — Off-platform-move warning shown — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-118** — Suspicious link blocked — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-119** — Safety check-in reminder — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-120** — Trusted-contact date-share — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-121** — Birthday greeting — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-122** — Signup anniversary — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-123** — Re-engagement Day 7 — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-124** — Re-engagement Day 14 — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-125** — Re-engagement Day 30 — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-126** — Win-back Day 60 — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-127** — Win-back Day 90 — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-128** — Upgrade prompt after free limit — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-129** — Seasonal campaign — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-130** — Newsletter welcome — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-131** — Newsletter unsubscribe confirmed — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-132** — Abandoned checkout 1h — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-133** — Abandoned checkout 24h — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-134** — Abandoned onboarding 24h — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-135** — New feature announcement — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-136** — App install prompt — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-137** — Review request — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-138** — NPS survey — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-139** — CSAT survey — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-140** — Provider down — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-141** — Provider recovered — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-142** — Queue backlog alert — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-143** — Cron failure — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-144** — Backup success — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-145** — Backup failure — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-146** — SSL expiring (14d) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-147** — SSL expiring (7d) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-148** — Domain expiring (30d) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-149** — Fraud spike alert — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-150** — New tenant created — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-151** — Each trigger row: event_key, tenant_id, channel (sms/email/whatsapp/push/inapp), enabled, template_id, delay, conditions JSON — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-152** — Admin edits content per channel in one screen — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-153** — Admin previews with sample data — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-154** — Admin sends test — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-155** — Trigger dedupe window (no spam on rapid events) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-156** — Trigger quiet-hours respect — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-157** — Trigger delivery log per user — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-158** — Trigger failure alert — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-159** — Trigger channel fallback (push → email → SMS → WhatsApp) — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+- [ ] **F-TRG-160** — Trigger versioning — acceptance: trigger row (event_key, tenant, channel, enabled, template, delay, conditions) fires with dedupe, quiet-hours and channel fallback
+
+## F-WA — WhatsApp Integration (§161)
+
+- [ ] **F-WA-001** — Meta WhatsApp Cloud API — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-002** — Twilio WhatsApp — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-003** — 360dialog — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-004** — Gupshup — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-005** — Infobip WhatsApp — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-006** — Vonage WhatsApp — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-007** — MessageBird WhatsApp — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-008** — WATI — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-009** — Karix — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-010** — Admin enters keys per provider (encrypted) — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-011** — Admin selects active provider per tenant — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-012** — Templates approved per provider — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-013** — Template variable mapping — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-014** — WhatsApp opt-in capture — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-015** — WhatsApp opt-out — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-016** — WhatsApp delivery log — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-017** — WhatsApp failure log — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-018** — WhatsApp test button — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-019** — WhatsApp click-to-chat link on site — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+- [ ] **F-WA-020** — WhatsApp support number display — acceptance: WhatsApp provider pluggable with encrypted keys, opt-in capture and delivery logs
+
+## F-GEO — Geolocation + Auto-Redirect (§162)
+
+- [ ] **F-GEO-001** — IP → country detection (MaxMind GeoLite2 / IP2Location / Cloudflare CF-IPCountry / ip-api) — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-002** — Detection provider selectable in Settings — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-003** — Detection provider keys in Settings — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-004** — Country → tenant mapping table (admin-editable) — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-005** — Auto-redirect toggle per tenant + global toggle — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-006** — Auto-redirect respects opt-out cookie (1 year) — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-007** — Auto-redirect banner: "It looks like you're in Saudi Arabia. Go to amour.sa?" — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-008** — Manual override dropdown (always available in footer) — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-009** — Redirect only once per session — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-010** — No redirect for logged-in users unless requested — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-011** — No redirect for bots — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-012** — No redirect for crawlers (Googlebot, Bingbot, etc.) — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-013** — No redirect for admin — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-014** — No redirect for known diaspora users (country of residence editable) — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-015** — Country → currency auto-set — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-016** — Country → language auto-set — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-017** — Country → timezone auto-set — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-018** — Country → payment gateways auto-set — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-019** — Fallback to main tenant on unknown country — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+- [ ] **F-GEO-020** — Geo detection logged (anonymized) — acceptance: geo-redirect opt-out friendly, crawler-safe, session-once, and fully admin-toggleable
+
+## F-AUTH3 — Auth Pages (§163)
+
+- [ ] **F-AUTH3-001** — Reset Password page (email → link) — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-002** — Reset Password page (phone OTP option) — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-003** — Forgot Password page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-004** — Login page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-005** — Login page with phone-OTP tab — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-006** — Login page with social-login buttons — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-007** — Register page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-008** — Register page with phone-first flow (Kenya) — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-009** — Verify Email page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-010** — Verify Phone page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-011** — 2FA challenge page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-012** — Recovery-code entry page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-013** — Logout confirmation — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-014** — Account locked page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-015** — Account suspended page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-016** — Session expired page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-017** — Email already registered page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-018** — Phone already registered page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-019** — Invalid reset token page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-020** — Reset token expired page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-021** — Reset success page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-022** — Reset link resent page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-023** — Reset throttled page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-024** — 18+ gate page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-025** — Consent gate page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-026** — Terms gate page — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-027** — All auth pages tenant-branded — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-028** — All auth pages SEO noindex — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-029** — All auth pages CAPTCHA-protected — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+- [ ] **F-AUTH3-030** — All auth pages rate-limited — acceptance: auth page tenant-branded, noindex, CAPTCHA-protected and rate-limited
+
+## F-CHAT5 — Chat — Forever Retention, No Delete (§164)
+
+- [ ] **F-CHAT5-001** — Messages never hard-deleted — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-002** — Messages never soft-deleted from thread — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-003** — Users cannot delete sent messages — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-004** — Users cannot delete received messages — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-005** — Users can hide locally (per-device view only; server retains) — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-006** — Admin can view any thread with audit — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-007** — Admin message-view requires reason + audited — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-008** — Admin view does not notify user (policy per jurisdiction) OR notifies (configurable) — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-009** — Retention = forever (no auto-purge) — admin cannot change — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-010** — Messages encrypted at rest — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-011** — Messages preserved on account deletion (anonymized sender) — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-012** — Messages preserved on ban — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-013** — Messages preserved for legal hold — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-014** — Messages preserved for law-enforcement request (documented SOP) — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-015** — Messages preserved for dispute resolution — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-016** — Export for user includes their own messages only — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-017** — Export for admin scoped + audited — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-018** — Chat-attachment retention = forever — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-019** — Chat-attachment storage above webroot — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-020** — Chat-attachment signed URLs — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-021** — Chat search by admin (audited) — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-022** — Chat search by user (own only) — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-023** — Chat report preserves context snapshot — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-024** — Chat scam flags preserve context snapshot — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-025** — Chat audit log per message (create, read, flag) — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-026** — Message edit stores old version forever — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-027** — Edit window configurable (default 15 min) — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-028** — Edit history visible to admin always — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-029** — Edit history visible to user for own messages — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+- [ ] **F-CHAT5-030** — No-delete notice shown to user in chat — acceptance: retention enforced in code (no hard/soft delete), admin access audited, messages encrypted at rest
+
+## F-CHART — Admin Portals — Charts & Analytics (§165)
+
+- [ ] **F-CHART-001** — Dashboard — signups histogram (daily/weekly/monthly) — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-002** — Dashboard — revenue histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-003** — Dashboard — active users histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-004** — Dashboard — DAU/MAU line — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-005** — Dashboard — country pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-006** — Dashboard — gateway pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-007** — Dashboard — package pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-008** — Dashboard — gender pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-009** — Dashboard — age-range histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-010** — Dashboard — verification-rate gauge — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-011** — Dashboard — conversion funnel — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-012** — Users — signups by country pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-013** — Users — signups by month histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-014** — Users — gender pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-015** — Users — orientation pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-016** — Users — age histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-017** — Users — verification pie (email/phone/face/ID) — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-018** — Users — churn histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-019** — Users — retention line — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-020** — Verification — pass histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-021** — Verification — fail histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-022** — Verification — by-country pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-023** — Verification — by-provider pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-024** — Reports — by-category pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-025** — Reports — by-severity histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-026** — Reports — by-country pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-027** — Reports — SLA histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-028** — Bans — by-reason pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-029** — Bans — by-country pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-030** — Bans — by-month histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-031** — Appeals — outcome pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-032** — Payments — by-gateway pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-033** — Payments — by-currency pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-034** — Payments — by-country pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-035** — Payments — success/fail histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-036** — Payments — M-Pesa vs card pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-037** — Revenue — by-package pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-038** — Revenue — by-tenant pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-039** — Revenue — by-country pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-040** — Revenue — by-month histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-041** — Refunds — by-reason pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-042** — Subscriptions — active histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-043** — Subscriptions — churn line — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-044** — Subscriptions — MRR line — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-045** — Coupons — usage histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-046** — Referrals — by-user pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-047** — Chat — messages/day histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-048** — Chat — by-country pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-049** — Chat — scam-flags histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-050** — Chat — response-time histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-051** — SMS — by-provider pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-052** — SMS — by-country pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-053** — SMS — by-trigger pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-054** — SMS — delivery histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-055** — Email — by-provider pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-056** — Email — by-trigger pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-057** — Email — delivery histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-058** — Email — bounce pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-059** — WhatsApp — delivery histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-060** — WhatsApp — by-trigger pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-061** — AI — by-provider pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-062** — AI — cost histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-063** — AI — latency histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-064** — AI — failure pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-065** — Providers — uptime histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-066** — Providers — latency histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-067** — Queue — backlog histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-068** — Queue — failure pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-069** — Cron — success histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-070** — Audit — events histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-071** — Tenants — revenue pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-072** — Tenants — signups pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-073** — Tenants — country pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-074** — Landing pages — conversion pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-075** — Landing pages — traffic histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-076** — SEO — ranking histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-077** — SEO — clicks histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-078** — SEO — impressions histogram — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-079** — SEO — CTR line — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+- [ ] **F-CHART-080** — SEO — index-coverage pie — acceptance: chart DB-driven with date/country/currency/tenant filters and CSV+PNG export
+
+## F-SEED — Seed Data — 200+ Countries (§166)
+
+- [ ] **F-SEED-001** — 200+ countries seeded (ISO-3166) — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-002** — Country name (EN) — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-003** — Country name (SW where relevant) — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-004** — Country ISO-2 code — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-005** — Country ISO-3 code — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-006** — Country dial code — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-007** — Country currency code — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-008** — Country default locale — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-009** — Country default timezone — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-010** — Country flag (uploaded SVG/PNG asset) — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-011** — Country enabled toggle — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-012** — Country tenant mapping (many-to-one) — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-013** — Country payment gateways (comma list) — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-014** — Country SMS provider — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-015** — Country email provider — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-016** — Country WhatsApp provider — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-017** — Country CAPTCHA override — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-018** — Country risk level — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-019** — Country sanctions block — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-020** — Country maintenance override — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-021** — Region grouping (Africa, Europe, North America, Asia, MENA, Latin America, Oceania) — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-022** — Sub-region grouping — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-023** — Cities seeded (top 10 per country minimum) — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-024** — Cities editable — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-025** — Cities lat/lng — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-026** — Countries seeded via Seeder class (idempotent) — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-027** — Countries importable via CSV — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-028** — Countries exportable via CSV — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-029** — Countries bulk enable/disable — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+- [ ] **F-SEED-030** — Countries admin sub-page under Settings — acceptance: country seeded idempotently via Seeder/CSV with full metadata and admin editability
+
+## F-PAY3 — Payment Gateways — Final List (§167)
+
+- [ ] **F-PAY3-001** — Stripe (cards, SCA, Apple/Google Pay, subscriptions) — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+- [ ] **F-PAY3-002** — PayPal (Checkout, subscriptions) — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+- [ ] **F-PAY3-003** — M-Pesa Daraja (STK, C2B, B2C, status) — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+- [ ] **F-PAY3-004** — Pesapal (hosted checkout, IPN) — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+- [ ] **F-PAY3-005** — Paystack (cards, bank, USSD, subscriptions) — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+- [ ] **F-PAY3-006** — SnapCashPay (redirect, webhook) — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+- [ ] **F-PAY3-007** — Admin sets all keys per gateway per tenant — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+- [ ] **F-PAY3-008** — Admin toggles each gateway — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+- [ ] **F-PAY3-009** — Admin tests each gateway (sandbox) — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+- [ ] **F-PAY3-010** — Admin sets currency↔gateway map — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+- [ ] **F-PAY3-011** — Admin sets country↔gateway map — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+- [ ] **F-PAY3-012** — Admin sets priority order per currency — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+- [ ] **F-PAY3-013** — Gateway logos uploaded (F-IMG) — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+- [ ] **F-PAY3-014** — Gateway failure fallback to next — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+- [ ] **F-PAY3-015** — Gateway reconciliation report — acceptance: gateway configured per tenant via encrypted Settings keys with fallback and reconciliation
+
+## F-OWN1 — Platform Resilience & Data Integrity
+
+- [ ] **F-OWN1-001** — Idempotency keys on every write API — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-002** — Transactional outbox for outbound messages — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-003** — Database unique constraints on natural keys — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-004** — Composite indexes for every hot query path — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-005** — Foreign-key constraints with explicit on-delete policy — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-006** — Optimistic locking on concurrent admin edits — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-007** — Pessimistic locking on credit-ledger writes — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-008** — Pessimistic locking on receipt counters — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-009** — Retry with exponential backoff on all external calls — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-010** — Circuit breaker per external dependency — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-011** — Dead-letter queue with replay UI — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-012** — Exactly-once webhook processing guarantee — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-013** — Webhook replay-protection window — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-014** — Duplicate-event store per gateway — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-015** — Payment state machine (no illegal transitions) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-016** — Subscription state machine — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-017** — Verification state machine — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-018** — Report/ban state machine — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-019** — Clock-skew tolerance on token expiry — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-020** — Server-side time only (client clocks never trusted) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-021** — Timezone-safe date math everywhere — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-022** — UTC storage, local display policy — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-023** — Decimal precision policy (money 2dp, FX 8dp) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-024** — Currency rounding rules per currency — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-025** — Zero-decimal currency handling (JPY/KRW) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-026** — UTF8MB4 collation across all tables — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-027** — Emoji-safe text storage and search — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-028** — Unicode NFC normalisation on input — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-029** — Referential-integrity nightly audit job — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-030** — Orphan-record cleanup job — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-031** — Soft-delete purge policy with grace window — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-032** — Backup restore drill monthly (automated) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-033** — Backup integrity checksum verification — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-034** — Schema-drift detection job — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-035** — Migration dry-run in CI — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-036** — Zero-downtime migration rules doc — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-037** — Backfill job framework (chunked, resumable) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-038** — Seed idempotency guarantee (re-run safe) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-039** — Config-drift detection (env vs settings) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-040** — Settings revision auto-rotation policy — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-041** — Audit-log append-only enforcement — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-042** — Audit-log hash chain (tamper evidence) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-043** — Audit-log export with signature — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-044** — Queue job idempotency keys — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-045** — Queue job payload-size guard — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-046** — Queue worker heartbeat monitor — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-047** — Graceful shutdown on deploy — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-048** — Queue drain before schema change — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-049** — Cron overlap prevention (mutex) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-050** — Cron run log with duration — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-051** — Health endpoint deep dependency checks — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-052** — Readiness vs liveness endpoints — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-053** — Synthetic canary user transactions hourly — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-054** — Canary alert before users notice — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-055** — Load-shedding thresholds config — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-056** — Request timeout budget per layer — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-057** — Slow-endpoint auto-flagging — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-058** — Query-count budget per endpoint (CI) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-059** — N+1 detection in CI — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-060** — Pagination on every collection endpoint — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-061** — Cursor pagination on infinite feeds — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-062** — Bounded IN-clause sizes — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-063** — Bulk insert for seeds/imports — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-064** — Chunked exports (memory-safe) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-065** — Streaming CSV export for large sets — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-066** — Table partitioning plan (messages by month) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-067** — Archive tier for cold data policy — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-068** — Hot-path query-result caching — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-069** — Cache stampede protection (locks) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-070** — Cache key namespacing per tenant — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-071** — Cache invalidation matrix doc — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-072** — Stale-while-revalidate for catalogues — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-073** — Redis persistence config (AOF) doc — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-074** — Redis memory policy doc — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-075** — File-storage lifecycle policy — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-076** — Temp-file cleanup job — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-077** — Upload integrity checksum — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-078** — Storage quota enforcement per tenant — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-079** — Storage usage alert thresholds — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-080** — Disk-space monitor + alert — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-081** — Database size monitor + alert — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-082** — Slow-query log review cadence — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-083** — Explain-plan review for new queries — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-084** — Missing-index suggestion job — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-085** — Connection-pool saturation alert — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-086** — DB failover runbook — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-087** — Read-replica lag monitor — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-088** — Search index rebuild without downtime — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-089** — Event replay tool (outbox re-drive) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-090** — Feature rollback runbook — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-091** — Data-migration rollback plan per release — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-092** — Production parity check (staging schema) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-093** — Staging refresh automation — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-094** — Error budget policy doc — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-095** — SLO per critical journey (signup, pay, chat) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-096** — SLO breach auto-ticket — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-097** — Postmortem culture template — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-098** — Game-day exercises quarterly — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-099** — Capacity headroom alert (70/85/95%) — acceptance: implemented, tested and evidenced in the resilience checklist
+- [ ] **F-OWN1-100** — AI-off chaos test quarterly — acceptance: implemented, tested and evidenced in the resilience checklist
+
+## F-OWN2 — Security Hardening Depth
+
+- [ ] **F-OWN2-001** — Argon2id password hashing config — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-002** — Peppered password hashes (env secret) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-003** — Offline breached-password corpus check — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-004** — Credential-stuffing velocity detection — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-005** — Impossible-travel login detection — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-006** — Session fingerprint binding — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-007** — Concurrent-session limit per user — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-008** — Idle session timeout (config) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-009** — Absolute session lifetime cap — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-010** — Secure cookie flags audit (HttpOnly/Secure/SameSite) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-011** — CSRF token rotation on privilege change — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-012** — Clickjacking protection (frame-ancestors) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-013** — Content-Security-Policy per route class — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-014** — CSP report-only → enforce pipeline — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-015** — Subresource integrity for third-party scripts — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-016** — Strict-Transport-Security with preload — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-017** — Referrer-Policy strict-origin — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-018** — Permissions-Policy minimal camera/mic/geo — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-019** — Cross-Origin-Opener-Policy — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-020** — Cross-Origin-Resource-Policy — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-021** — Server header hardening (X-Powered-By removed) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-022** — Directory listing disabled everywhere — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-023** — Sensitive-file access audit (.env, .git, backups) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-024** — Installer re-run hard-lock verification — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-025** — Debug-mode guard in production boot — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-026** — Error pages leak test (no stack traces) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-027** — SQL-injection fuzz test in CI — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-028** — XSS payload fuzz test in CI — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-029** — CSRF regression suite — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-030** — Mass-assignment regression suite — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-031** — File-upload polyglot test — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-032** — Image-trickery test — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-033** — SVG upload sanitisation — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-034** — Zip-slip protection on imports — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-035** — Path-traversal fuzz on media serving — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-036** — SSRF protection on webhook/config URLs — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-037** — Open-redirect audit (all redirects validated) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-038** — Host-header injection protection — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-039** — Email-header injection protection — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-040** — Regex DoS (ReDoS) review of rule patterns — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-041** — Rate-limit bypass audit (proxy-aware IPs) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-042** — API token scope minimisation policy — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-043** — Personal-access-token expiry defaults — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-044** — Token revocation propagation test — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-045** — 2FA mandatory for admin/finance roles — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-046** — TOTP replay-window hardening — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-047** — Recovery-code hashing at rest — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-048** — Webhook signature rotation runbook — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-049** — Provider key rotation automation (quarterly) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-050** — Secrets scanning in CI (repo + history) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-051** — Dependency vulnerability gate (composer audit) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-052** — License compliance scan — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-053** — SBOM generation per release — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-054** — cPanel host hardening checklist — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-055** — File-permission policy (755/644/600) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-056** — Shared-hosting isolation notes (open_basedir) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-057** — Database user least-privilege setup — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-058** — Separate DB users per environment — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-059** — Backup encryption at rest (AES-256) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-060** — Backup restore key-escrow procedure — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-061** — PII field inventory with classification — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-062** — PII access logging (who read what) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-063** — PII masking in admin lists by default — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-064** — PII redaction in logs (allowlist approach) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-065** — PII redaction in error reports — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-066** — Anonymous analytics pipeline (IP truncation) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-067** — Consent-gated tracking enforcement test — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-068** — Legal-hold flag prevents purge — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-069** — Law-enforcement request SOP (documented) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-070** — Breach response plan with 72h clock — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-071** — Breach simulation tabletop annually — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-072** — security.txt + disclosure policy live — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-073** — Bug bounty scope + rules page — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-074** — Pen-test remediation SLA tracking — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-075** — OWASP ASVS level 2 checklist — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-076** — Threat model per major feature — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-077** — Privacy impact assessment per new data store — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-078** — Data minimisation review quarterly — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-079** — Staff access review quarterly — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-080** — Joiner/mover/leaver admin checklist — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-081** — Admin action re-auth for destructive ops — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-082** — Two-person approval for large refunds — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-083** — Two-person approval for mass export — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-084** — Fraud rules change review workflow — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-085** — Anomaly alert on admin bulk actions — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-086** — Geo-fence option for admin access — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-087** — IP allowlist option for admin — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-088** — Admin device enrolment — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-089** — Audit alert on security-setting changes — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-090** — Tamper-evident settings revision chain — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-091** — Signed URLs with short TTL defaults — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-092** — Signed URL replay protection — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-093** — Private media never in public sitemap — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-094** — Robots noindex on all private surfaces — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-095** — SPF/DKIM/DMARC enforced — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-096** — DMARC report monitoring — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-097** — Brand-impersonation monitoring (typosquats) — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-098** — Phishing response runbook — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-099** — Secure SDLC training annually — acceptance: hardening control implemented and verified by test or scan
+- [ ] **F-OWN2-100** — Security champion per squad — acceptance: hardening control implemented and verified by test or scan
+
+## F-OWN3 — Billing & Payments Edge Cases
+
+- [ ] **F-OWN3-001** — Double-submit prevention on checkout — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-002** — Idempotent checkout intent creation — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-003** — Amount-tampering protection (server-side price) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-004** — Currency mismatch rejection at charge time — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-005** — FX rate expiry window on quotes — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-006** — Stale FX quote re-price UX — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-007** — Partial payment handling — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-008** — Overpayment detection + refund path — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-009** — Underpayment handling policy — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-010** — Payment timeout state machine — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-011** — Manual payment reconciliation queue — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-012** — Auto-reconciliation job (gateway vs ledger) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-013** — Discrepancy alert thresholds — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-014** — Duplicate webhook across gateways test — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-015** — Webhook ordering (out-of-order events) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-016** — Webhook late-arrival (>24h) policy — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-017** — Refund idempotency — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-018** — Partial refund proration math test — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-019** — Refund-to-original-method enforcement — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-020** — Refund window policy (per package) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-021** — Chargeback evidence-pack generator — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-022** — Chargeback deadline tracker — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-023** — Chargeback fee accounting — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-024** — Dispute journal per purchase — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-025** — M-Pesa STK timeout → auto-fail — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-026** — M-Pesa callback spoofing test — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-027** — M-Pesa reversal flow handling — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-028** — Pesapal IPN signature test — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-029** — Paystack event dedupe test — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-030** — Stripe webhook out-of-order test — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-031** — PayPal webhook capture flow test — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-032** — SnapCashPay return-URL tamper test — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-033** — 3DS/SCA challenge flow (Stripe) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-034** — 3DS failure UX — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-035** — Card-expiry reminder job — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-036** — Dunning schedule for failed renewals — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-037** — Dunning escalation (3 attempts) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-038** — Grace period after failed renewal — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-039** — Service downgrade after grace expiry — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-040** — Subscription proration on upgrade — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-041** — Subscription proration on downgrade — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-042** — Mid-cycle cancel → access to period end — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-043** — Pause/resume proration rules — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-044** — Trial-to-paid conversion charge timing — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-045** — Trial-abuse detection (multi-account) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-046** — Coupon stacking rules — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-047** — Coupon minimum-spend enforcement — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-048** — Coupon per-tier restrictions — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-049** — Coupon audit per redemption — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-050** — Referral reward clawback on refund — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-051** — Credit-ledger double-entry invariant — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-052** — Credit balance never negative (DB constraint) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-053** — Credit expiry policy (optional, config) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-054** — Gift-credit flow (send credits) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-055** — Invoice numbering per year per tenant — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-056** — Invoice PDF archival — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-057** — Tax note per jurisdiction (config) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-058** — VAT placeholder for Kenya — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-059** — Withholding tax note (B2B partners) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-060** — Receipt resend request flow — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-061** — Billing email bounce → in-app fallback — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-062** — Payment-method vaulting (tokenised) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-063** — Payment-method delete safety (active-sub check) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-064** — Default payment method management — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-065** — Multi-currency wallet display test — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-066** — Zero-decimal checkout display test — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-067** — Price-display rounding consistency test — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-068** — "You'll be charged in X" disclosure test — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-069** — Checkout abandonment event tracking — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-070** — Checkout recovery email compliance — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-071** — Refund policy acceptance at purchase — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-072** — Chargeback policy link at checkout — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-073** — Payment support reference pre-fill — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-074** — Gateway sandbox-mode badge in admin — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-075** — Live-charge warning in admin — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-076** — Gateway failover ordering per currency — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-077** — Gateway health gate before checkout — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-078** — Maintenance mode blocks checkout — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-079** — Registration-closed blocks checkout — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-080** — Banned-user checkout block — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-081** — Age gate before purchase — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-082** — Refund SLA tracking — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-083** — Finance export (monthly) with ledger tie-out — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-084** — Revenue recognition notes doc — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-085** — MRR/ARR calculation audit — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-086** — Lifetime-value recalculation job — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-087** — Cost-of-goods per transaction (provider fees) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-088** — Provider fee reconciliation — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-089** — Payout tracking per gateway — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-090** — Payout mismatch alert — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-091** — Bank-transfer manual entry workflow — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-092** — Cash-payment receipt workflow (agencies) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-093** — Currency-addition checklist (new market) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-094** — Gateway-addition checklist (new provider) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-095** — Payment load test (burst) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-096** — Payment chaos test (gateway down) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-097** — Checkout accessibility sweep — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-098** — Checkout mobile-money UX test (2G) — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-099** — PCI SAQ-A scope documentation — acceptance: edge case handled correctly with tests around money math
+- [ ] **F-OWN3-100** — Quarterly billing-controls review — acceptance: edge case handled correctly with tests around money math
+
+## F-OWN4 — Messaging & Realtime Reliability
+
+- [ ] **F-OWN4-001** — Message ordering guarantee per conversation — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-002** — Server-assigned monotonic sequence per thread — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-003** — Duplicate-send detection (client message id) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-004** — Outbox → websocket fanout reliability — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-005** — Reverb connection auth token TTL — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-006** — Channel auth re-check on reconnect — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-007** — Message delivery state machine — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-008** — Delivered-ack batching — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-009** — Read-receipt privacy toggle enforcement — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-010** — Typing indicator throttle (2s) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-011** — Presence heartbeat with missed-beat timeout — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-012** — Presence privacy toggle enforcement — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-013** — Large-thread windowed loading — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-014** — Cursor pagination on history scroll — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-015** — Attachment upload resume (chunked) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-016** — Attachment virus-scan hook — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-017** — Attachment MIME sniff (extension never trusted) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-018** — Attachment size limit per tier — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-019** — Voice-note duration cap enforcement — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-020** — Voice-note waveform precompute — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-021** — Media EXIF/GPS strip on upload — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-022** — Media variants generated async — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-023** — Message edit conflict handling — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-024** — Edit-window server enforcement — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-025** — Edit-history retention forever — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-026** — Local-hide semantics (server retains) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-027** — Hide-sync across own devices only — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-028** — Unsend window server enforcement — superseded by retention policy, documented — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-029** — Offline queue flush ordering — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-030** — Offline queue dedupe — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-031** — Reconnect gap-fill protocol — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-032** — Missed-message sync on app open — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-033** — Push-notification collapse keys — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-034** — Push-notification quiet-hours defer — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-035** — Push failure → email fallback chain — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-036** — Notification read-state sync — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-037** — Unread-count consistency across devices — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-038** — Badge-count recompute job (drift fix) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-039** — Conversation-list cache invalidation — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-040** — Pinned conversation ordering stability — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-041** — Archive/restore state machine — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-042** — Mute state per conversation per user — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-043** — Block propagates to websocket disconnect — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-044** — Shadow-ban message invisibility test — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-045** — Scam-flag snapshot immutability — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-046** — Report-context snapshot immutability — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-047** — Admin thread-view audit completeness — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-048** — Admin thread-view reason capture — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-049** — Export scope correctness (own messages only) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-050** — Export includes edit history — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-051** — Search-in-conversation index update — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-052** — Search tokenizer for EN + SW + Sheng — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-053** — Search stop-words maintenance — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-054** — Search-result snippet safety (XSS) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-055** — Emoji rendering consistency test — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-056** — RTL message rendering (Arabic threads) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-057** — Long-word overflow handling — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-058** — Link-preview generation (safe fetch) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-059** — Link-preview SSRF protection — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-060** — Link-preview cache — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-061** — Message max-length enforcement — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-062** — Rate-limit per conversation — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-063** — New-recipient-per-day limit — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-064** — First-message link block — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-065** — Money-phrase warning determinism test — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-066** — Off-platform-phrase warning test — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-067** — Spam-heuristics false-positive review loop — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-068** — Slow-mode cooldown correctness — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-069** — Message retry button idempotency — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-070** — Failed-message state persistence — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-071** — Composer draft autosave — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-072** — Draft sync conflict rules — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-073** — Multi-device composer warning — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-074** — Quote-reply context integrity — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-075** — Forward-message provenance marking — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-076** — Reaction atomicity (toggle race test) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-077** — Reaction notification dedupe — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-078** — Poll/vote integrity (one vote per user) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-079** — Event RSVP capacity limits — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-080** — Retention-forever vs disappearing-messages conflict documented — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-081** — Chat wallpaper per-device only — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-082** — Font size per-device only — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-083** — Chat export secure-link expiry — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-084** — Voice/video call signalling state machine — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-085** — Call ICE-failure fallback UX — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-086** — Call recording consent capture — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-087** — Call quality telemetry (opt-in) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-088** — Missed-call notification correctness — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-089** — Group-chat permission model — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-090** — Group-admin role enforcement — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-091** — Group membership change events — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-092** — Group message fanout efficiency — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-093** — E2E encryption readiness assessment doc — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-094** — Message-at-rest encryption key management — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-095** — Key rotation without message loss — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-096** — Compliance export for legal requests — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-097** — Chat performance budget (send < 200ms p95) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-098** — Chat load test 1k concurrent — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-099** — Chat chaos test (Reverb down → polling fallback) — acceptance: reliability behaviour verified under load or chaos tests
+- [ ] **F-OWN4-100** — Messaging incident runbook — acceptance: reliability behaviour verified under load or chaos tests
+
+## F-OWN5 — Trust & Safety Operations Depth
+
+- [ ] **F-OWN5-001** — Report triage SLA tiers (urgent/normal) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-002** — Auto-priority scoring (rule-based) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-003** — Queue fairness (reviewer load balancing) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-004** — Reviewer productivity dashboard — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-005** — Reviewer quality sampling audit — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-006** — Moderator wellbeing policy (content exposure) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-007** — Moderator content-warning tooling — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-008** — Escalation matrix (L1→L2→legal) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-009** — Legal-hold workflow — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-010** — Law-enforcement request tracker — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-011** — Evidence chain-of-custody log — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-012** — Evidence ZIP export audit — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-013** — Evidence retention vs message-forever policy — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-014** — Strike ladder automation test — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-015** — Strike expiry/decay policy (optional) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-016** — Ban-evasion detection (device/IP/face hash) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-017** — Multi-account cluster detection — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-018** — Shared-device false-positive handling — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-019** — Shadow-ban correctness test (stealth) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-020** — Appeal queue SLA tiers — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-021** — Appeal evidence bundle builder — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-022** — Appeal outcome consistency sampling — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-023** — Reinstatement data-restoration checklist — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-024** — Scam-phrase library change governance — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-025** — Scam-phrase monthly review cadence — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-026** — Scam-phrase false-positive dashboard — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-027** — Scam-phrase false-negative intake loop — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-028** — Pattern-rule (regex) version control — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-029** — Rule sandbox with sample corpus — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-030** — Rule rollout (percent) capability — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-031** — Rule kill switch per rule — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-032** — Safety warning copy A/B (tone) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-033** — Warning effectiveness measurement — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-034** — User safety-education interstitial — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-035** — Safety-check-in reminder scheduling — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-036** — Trusted-contact share privacy model — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-037** — Date-plan safety tips contextual — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-038** — Emergency panic-button integration doc — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-039** — Local helpline data per country — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-040** — Underage-report escalation playbook — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-041** — Non-consensual-image playbook — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-042** — Sextortion playbook + preservation letter — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-043** — Self-harm response playbook (resources) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-044** — Extremism escalation playbook — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-045** — Human-trafficking indicators doc — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-046** — Lawful-basis register per safety process — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-047** — Safety metrics weekly review — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-048** — Trust-sentiment survey cadence — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-049** — Verified-badge revocation triggers — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-050** — Re-verification on anomaly playbook — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-051** — Face-hash false-positive appeal path — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-052** — Photo-reuse takedown workflow — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-053** — Stolen-photo evidence requirements — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-054** — Impersonation-claim verification flow — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-055** — Brand-impersonation (staff) protection — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-056** — Fake-profile detection signals catalogue — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-057** — Bot-behaviour detection signals catalogue — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-058** — Like-velocity anomaly detection — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-059** — Message-velocity anomaly detection — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-060** — Payment-fraud velocity detection — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-061** — Chargeback-abuser flagging — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-062** — Refund-abuse pattern detection — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-063** — Promo-abuse pattern detection — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-064** — Referral-abuse cross-tenant detection — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-065** — Reviewer two-person rule for bans — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-066** — Ban-reason taxonomy maintenance — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-067** — Policy-violation severity matrix — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-068** — Enforcement consistency sampling — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-069** — Cross-tenant offender intelligence sharing (privacy-safe) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-070** — Transparency-report data pipeline — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-071** — Transparency-report publishing workflow — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-072** — Incident-response severity taxonomy — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-073** — Incident-comms template library — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-074** — Post-incident user-notification policy — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-075** — Safety advisory board doc — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-076** — External safety review cadence — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-077** — Annual safety audit — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-078** — Trust Center content freshness job — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-079** — Scam-awareness campaign calendar — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-080** — Seasonal-scam surge playbook — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-081** — Romance-scam script corpus maintenance — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-082** — Kenyan scam-pattern corpus (M-Pesa) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-083** — Diaspora scam-pattern corpus (visa/remittance) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-084** — Sheng/slang moderation glossary — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-085** — Swahili moderation QA pass — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-086** — Translation assist for reviewer (human fallback) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-087** — Report-translation queue (human fallback) — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-088** — Multilingual reviewer staffing plan — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-089** — Reviewer training curriculum — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-090** — Reviewer certification cadence — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-091** — Moderator access least-privilege review — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-092** — Moderator 2FA + device enrolment — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-093** — AI moderation assist acceptance thresholds — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-094** — Human-in-the-loop sampling of AI flags — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-095** — AI-assist false-positive review loop — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-096** — All-AI-off safety posture drill quarterly — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-097** — Safety feature-flag rollback drill — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-098** — Cross-market safety playbook localisation — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-099** — Safety feature-request intake from users — acceptance: safety workflow documented, staffed and tool-supported
+- [ ] **F-OWN5-100** — Trust & safety OKR review quarterly — acceptance: safety workflow documented, staffed and tool-supported
+
+## F-OWN6 — Localisation, RTL & Cultural QA
+
+- [ ] **F-OWN6-001** — Translation coverage gate per release (95%) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-002** — Untranslated-string detection job — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-003** — Translation key naming convention doc — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-004** — Brand-term glossary lock (AMOUR, M-Pesa…) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-005** — Number formatting per locale — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-006** — Currency symbol positioning per locale — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-007** — Date formatting per locale — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-008** — Relative-time strings ("3 days ago") per locale — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-009** — Pluralisation rules per locale (EN/SW/AR) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-010** — RTL layout mirroring (ar) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-011** — RTL email templates — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-012** — RTL admin console support — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-013** — Mixed-direction text handling (LTR brands in RTL) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-014** — Arabic font stack selection — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-015** — Swahili font stack verification — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-016** — Locale-aware validation messages review — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-017** — Locale-aware email subjects review — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-018** — Locale-aware SMS segment counting — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-019** — Locale-aware push copy review — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-020** — Swahili natural-phrasing review pass — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-021** — Sheng microcopy (Kenya youth) optional set — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-022** — Cultural sensitivity review per market — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-023** — Religious sensitivity review (Ramadan/Easter) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-024** — Name-order conventions (given/family) per culture — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-025** — Honorific/title options — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-026** — Calendar-system awareness (Gregorian default) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-027** — Week-start per locale (Sun/Mon) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-028** — Phone-number formatting per locale (E.164 display) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-029** — Address-format expectations per country — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-030** — Country-name localisation (endonym preference) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-031** — Flag-emoji fallback for missing flag assets — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-032** — Locale switcher persistence test — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-033** — Locale-in-URL strategy test (/en, /sw) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-034** — Hreflang correctness sweep — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-035** — Locale-aware sitemap test — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-036** — Locale-aware canonicals test — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-037** — Locale-aware OG locale tags test — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-038** — Per-tenant default-locale test — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-039** — Auto-detect (Accept-Language) accuracy test — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-040** — Geo→locale suggestion UX — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-041** — Mixed-locale user journey test (switch mid-flow) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-042** — Locale-aware error pages review — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-043** — Locale-aware 404 suggestions — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-044** — Locale-aware invoice/receipt text — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-045** — Locale-aware legal pages per tenant — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-046** — Legal translation certification policy (per market) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-047** — Local numbers formatting (support lines) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-048** — Local holiday calendar per market — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-049** — Market-entry copy localisation checklist — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-050** — Ad-copy localisation QA process — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-051** — SEO keyword localisation per market — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-052** — Search diacritics-insensitivity (Swahili) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-053** — Search Arabic normalisation — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-054** — Autocomplete locale-aware — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-055** — Keyboard layout considerations (Arabic input) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-056** — Voice-input language support — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-057** — Screen-reader language announcement correctness — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-058** — Lang attribute correctness audit — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-059** — Font-loading performance for non-Latin — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-060** — Glyph subsetting for Arabic/Swahili — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-061** — Text-expansion layout stress test (SW +40%) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-062** — Button label overflow test per locale — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-063** — Email template width stress (RTL) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-064** — Locale-aware fallback chain test (sw→en) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-065** — Translation memory import/export — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-066** — Glossary export for translators — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-067** — Translator role in admin (limited) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-068** — Translation revision history — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-069** — Staged translation publish — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-070** — Machine-translation draft workflow (assist, human approves) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-071** — Terminology QA checklist — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-072** — In-context translation review tool note — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-073** — Pseudo-localisation test (layout robustness) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-074** — Emoji localisation review (skin tones, families) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-075** — Inclusive-language review per locale — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-076** — Gendered-language avoidance strategy (ES/FR future) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-077** — Swahili gender-neutral phrasing review — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-078** — Arabic formality-level policy (MSA vs dialect) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-079** — Kenyan-English variant review — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-080** — Diaspora-English tone review (US/UK) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-081** — Local imagery cultural review (attire, settings) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-082** — Local testimonial sourcing per market — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-083** — Local success-story consent + translation — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-084** — Locale-aware notification quiet-hours (culture) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-085** — Friday/weekend patterns per market (workweek) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-086** — Prayer-time sensitivity option (MENA) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-087** — Local payment-habit copy (M-Pesa verbs) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-088** — Currency-name conventions (KES vs Shilingi) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-089** — Local scam-vocabulary expansion (per market) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-090** — Moderation term localisation (abuse categories) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-091** — Local legal-request terminology doc — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-092** — Local age-of-consent statement per market — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-093** — Local data-residency statement per market — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-094** — Language-preference analytics report — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-095** — Translation-bug bounty (community) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-096** — Native-speaker QA panel per market — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-097** — Locale coverage dashboard in admin — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-098** — Language-addition checklist (new locale) — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-099** — Locale removal/deprecation policy — acceptance: localisation behaviour verified per locale with native-speaker review
+- [ ] **F-OWN6-100** — Annual localisation audit — acceptance: localisation behaviour verified per locale with native-speaker review
+
+## F-OWN7 — Accessibility Depth
+
+- [ ] **F-OWN7-001** — WCAG 2.2 AA conformance target doc — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-002** — Automated a11y scan in CI (axe) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-003** — Manual a11y test cadence per release — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-004** — Keyboard-only journey test (signup→pay→chat) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-005** — Focus-visible styling consistency audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-006** — Focus-trap correctness in all modals — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-007** — Escape-closes-everything audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-008** — Skip-link functionality test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-009** — Landmark structure audit per template — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-010** — Heading-order audit per template — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-011** — Form-label association audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-012** — Error-identification (aria-invalid) audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-013** — Error-suggestion copy review — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-014** — Live-region announcements (chat, toasts) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-015** — Status-message announcement audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-016** — Color-contrast audit (AA + AAA targets) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-017** — Non-color-indicator requirement (icons+text) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-018** — Text-resize to 200% test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-019** — Reflow at 320px test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-020** — Orientation-lock exemption audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-021** — Pointer-target-size audit (24px min) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-022** — Gesture alternatives (swipe→buttons) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-023** — Motion-reduction honoured everywhere — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-024** — Animation-duration cap under reduced-motion — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-025** — Autoplay prohibition (video/audio) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-026** — Media captions requirement — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-027** — Audio-description note for explainers — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-028** — Transcript provision for audio content — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-029** — Alt-text quality review (not filename) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-030** — Alt-text authoring guide — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-031** — Decorative-image empty-alt audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-032** — Icon-button accessible-name audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-033** — Link-purpose clarity audit ("click here" ban) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-034** — Consistent-navigation audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-035** — Consistent-identification audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-036** — Page-title descriptiveness audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-037** — Language-of-page correctness audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-038** — Language-of-parts markup (mixed content) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-039** — Screen-reader test: NVDA + Firefox matrix — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-040** — Screen-reader test: JAWS + Chrome matrix — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-041** — Screen-reader test: VoiceOver iOS matrix — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-042** — Screen-reader test: VoiceOver macOS matrix — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-043** — Screen-reader test: TalkBack matrix — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-044** — Screen-reader chat experience test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-045** — Screen-reader verification-flow test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-046** — Screen-reader payment-flow test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-047** — Voice-control test (Dragon/Siri) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-048** — Switch-access consideration doc — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-049** — Cognitive-load review (plain language) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-050** — Reading-level target per page type — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-051** — Instruction-clarity review (forms) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-052** — Time-limit extension (checkout, OTP) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-053** — Session-timeout warning + extend — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-054** — CAPTCHA accessibility alternative (audio option) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-055** — Audio-CAPTCHA alternative — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-056** — Dyslexia-friendly font toggle test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-057** — High-contrast mode test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-058** — Large-text mode test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-059** — Dark-mode contrast audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-060** — Forced-colors (Windows HCM) test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-061** — Print-stylesheet usability — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-062** — Zoom-text-only support — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-063** — Browser-matrix test (last 2 versions) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-064** — Legacy-browser graceful degradation — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-065** — Mobile screen-magnifier test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-066** — Mobile large-font test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-067** — Touch-gesture discoverability — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-068** — Haptic-feedback optionality — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-069** — Offline-state announcement (aria) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-070** — Loading-state announcement (aria-busy) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-071** — Skeleton-aria semantics — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-072** — Progress-bar semantics (upload, verification) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-073** — Multi-step-form step announcement — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-074** — Required-field indication (not color alone) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-075** — Placeholder-not-label audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-076** — Autocomplete attribute correctness — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-077** — Password-manager compatibility audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-078** — Paste-permitted everywhere (no paste blocks) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-079** — Undo/confirmation for destructive actions — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-080** — Error-recovery simplicity review — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-081** — Help-text association (aria-describedby) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-082** — Tooltip keyboard accessibility — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-083** — Chart data-table alternatives (admin) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-084** — Chart aria-summary text — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-085** — Map/list alternative for distance UI — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-086** — Accessibility statement page currency — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-087** — Known-issues transparency list — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-088** — Accessibility feedback channel — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-089** — VPAT-style report draft — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-090** — Accessibility acceptance in Definition of Done — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-091** — A11y bug SLA (critical=7d) — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-092** — Accessibility champion rotation — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-093** — Third-party widget a11y audit — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-094** — PWA install flow a11y test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-095** — Push-permission prompt a11y test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-096** — Offline banner a11y test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-097** — Reduced-data mode clarity test — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-098** — Inclusive-design research cadence — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-099** — Disability-community feedback panel — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+- [ ] **F-OWN7-100** — Annual accessibility audit by specialist — acceptance: accessibility behaviour verified with assistive technology and recorded evidence
+
+## F-OWN8 — Operations, DR & Release Engineering
+
+- [ ] **F-OWN8-001** — Environments inventory (dev/stage/prod) doc — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-002** — Environment parity checklist — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-003** — Release branch/tag convention — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-004** — Release notes automation — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-005** — Changelog user-facing page pipeline — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-006** — Semantic versioning policy — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-007** — Database migration review checklist — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-008** — Feature-flagged rollout default — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-009** — Canary release procedure — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-010** — Blue-green deploy doc (VPS) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-011** — Rolling-restart procedure (queue workers) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-012** — Zero-downtime deploy checklist (cPanel) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-013** — Deploy freeze calendar (holidays) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-014** — Post-deploy smoke suite (critical journeys) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-015** — Post-deploy monitoring window — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-016** — Auto-rollback trigger thresholds — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-017** — Manual rollback runbook + drill — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-018** — Config-change deploy procedure — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-019** — Secrets-rotation schedule + drill — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-020** — SSL renewal automation check — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-021** — Domain-expiry monitor — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-022** — DNS change procedure + rollback — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-023** — CDN purge procedure — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-024** — Origin cache-bust procedure — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-025** — Maintenance-mode UX (queue-position note) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-026** — Maintenance-mode allowlist (staff) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-027** — Status page update procedure — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-028** — Incident severity taxonomy (SEV1–4) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-029** — On-call rotation schedule — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-030** — On-call handoff checklist — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-031** — Pager routing matrix — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-032** — Ack-escalation policy — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-033** — Incident commander role card — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-034** — Comms lead role card — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-035** — Customer-comms templates (per severity) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-036** — Internal-status channel protocol — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-037** — Postmortem template (blameless) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-038** — Postmortem action-item tracking — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-039** — Postmortem review meeting cadence — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-040** — Error-budget policy enforcement — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-041** — SLO dashboard review cadence — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-042** — Alert-quality review (fatigue reduction) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-043** — Alert-suppression rules (maintenance) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-044** — Runbook index (all systems) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-045** — Runbook freshness audit — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-046** — Game-day calendar (quarterly) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-047** — DR plan document (RTO/RPO targets) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-048** — DR drill (restore-from-backup) quarterly — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-049** — Region-failure scenario doc — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-050** — Provider-outage playbook (per provider) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-051** — DNS-provider outage playbook — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-052** — Email-deliverability incident playbook — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-053** — Payment-outage incident playbook — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-054** — Data-corruption response playbook — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-055** — Ransomware response playbook — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-056** — Legal-request response procedure — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-057** — Capacity review monthly — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-058** — Traffic-growth forecast quarterly — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-059** — Cost review monthly (infra + providers) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-060** — Cost-alert thresholds — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-061** — Budget-vs-actual report (finance) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-062** — Vendor-management calendar (renewals) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-063** — Contract-renewal notice periods — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-064** — Uptime-report generation monthly — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-065** — SLA-credit tracking (vendors) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-066** — Knowledge base for support macros — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-067** — Support-escalation matrix — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-068** — Support-tool access review — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-069** — Ticket-tagging taxonomy — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-070** — First-response-time SLA tracking — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-071** — Resolution-time SLA tracking — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-072** — CSAT survey cadence — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-073** — NPS survey cadence — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-074** — Churn-reason taxonomy — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-075** — Voice-of-customer report monthly — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-076** — Roadmap-prioritisation framework (RICE) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-077** — Roadmap transparency policy — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-078** — Beta-programme management — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-079** — Feature-flag lifecycle policy (cleanup) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-080** — Dead-code cleanup cadence — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-081** — Dependency-update cadence (monthly) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-082** — PHP minor-version upgrade policy — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-083** — Laravel major-upgrade planning doc — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-084** — MariaDB upgrade policy — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-085** — Redis upgrade policy — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-086** — Node/build-toolchain pinning — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-087** — Lint/format enforcement (Pint) in CI — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-088** — Static analysis (PHPStan) adoption plan — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-089** — Type-coverage improvement plan — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-090** — Test-coverage floor per module (70%) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-091** — Flaky-test quarantine process — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-092** — Test-data management policy — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-093** — Seed-data refresh for staging — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-094** — Production-data anonymisation for staging — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-095** — Load-test cadence (pre-launch, quarterly) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-096** — Performance-budget regression gate — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-097** — Security-scan cadence (weekly) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-098** — License-audit cadence (quarterly) — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-099** — Ops-documentation review quarterly — acceptance: ops artefact produced, scheduled and rehearsed
+- [ ] **F-OWN8-100** — Annual ops maturity assessment — acceptance: ops artefact produced, scheduled and rehearsed
+
+## F-OWN9 — Multi-Tenancy Depth
+
+- [ ] **F-OWN9-001** — Tenant resolution correctness test (hostname matrix) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-002** — Unknown-host fallback to main tenant test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-003** — Tenant cache-prefix isolation test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-004** — Tenant storage-path isolation test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-005** — Tenant media isolation test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-006** — Cross-tenant data-leak regression suite — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-007** — Tenant-scoped query builder macro — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-008** — Tenant-scoped global scope (models) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-009** — Tenant-scoped validation (unique rules) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-010** — Tenant-scoped rate limiting — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-011** — Tenant-scoped queue jobs (context propagation) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-012** — Tenant-scoped scheduled tasks — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-013** — Tenant-scoped logs (channel per tenant) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-014** — Tenant-scoped audit streams — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-015** — Super-admin cross-tenant switcher — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-016** — Super-admin action double-audit — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-017** — Tenant admin role boundaries test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-018** — Tenant user-pool model (shared) documentation — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-019** — Cross-tenant user dedupe policy — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-020** — Tenant SSO (SAML/OIDC) readiness doc — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-021** — Session sharing policy across domains — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-022** — Cookie domain scoping test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-023** — CSRF domain scoping test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-024** — Signed-URL tenant scoping test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-025** — Webhook URL per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-026** — Webhook secret per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-027** — Gateway key isolation test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-028** — SMS sender-ID per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-029** — Email from-domain per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-030** — SPF/DKIM per tenant verification — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-031** — WhatsApp number per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-032** — CAPTCHA key per tenant (or shared) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-033** — Feature-flag inheritance model (main→tenant) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-034** — Setting inheritance model (override cascade) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-035** — Branding-inheritance cascade test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-036** — Theme token cascade test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-037** — Translation cascade (tenant overrides main) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-038** — Legal-page cascade (tenant overrides) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-039** — SEO cascade test (tenant overrides) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-040** — Pricing cascade test (per-currency overrides) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-041** — Package cascade test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-042** — Trigger cascade test (tenant template overrides) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-043** — Moderation-rule cascade test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-044** — Scam-phrase cascade test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-045** — Verification-threshold cascade test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-046** — Tenant provisioning automation (wizard) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-047** — Tenant DNS-verification flow — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-048** — Tenant SSL-issuance automation (ACME) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-049** — Tenant health-check dashboard — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-050** — Tenant cron/queue status panel — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-051** — Tenant usage metering (users, msgs, storage) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-052** — Tenant billing (platform fee) model doc — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-053** — Tenant invoice generation (B2B) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-054** — Tenant suspension flow (graceful) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-055** — Tenant reactivation flow — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-056** — Tenant archive flow (data export) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-057** — Tenant deletion flow (legal-hold check) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-058** — Tenant clone-from-main (content) flow — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-059** — Tenant import (CSV content) flow — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-060** — Tenant export (full archive) flow — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-061** — Per-tenant backup scheduling — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-062** — Per-tenant restore (isolated) test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-063** — Per-tenant disaster isolation doc — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-064** — Tenant-level SLO reporting — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-065** — Tenant-level error budgets — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-066** — Tenant comparison analytics — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-067** — Tenant onboarding checklist automation — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-068** — Tenant welcome content pack — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-069** — Tenant go-live checklist — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-070** — Tenant training materials — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-071** — Tenant support scoping (per-tenant queue) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-072** — Tenant escalation contacts — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-073** — Tenant contract metadata (renewal dates) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-074** — Tenant compliance docs per jurisdiction — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-075** — Tenant data-residency option — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-076** — Tenant DPA per jurisdiction notes — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-077** — Cross-border transfer controls per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-078** — Tenant sanctions screening (signup) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-079** — Tenant country-availability matrix — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-080** — Tenant geo-restriction option — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-081** — Tenant language-pack management — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-082** — Tenant RTL toggle verification (ar tenant) — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-083** — Tenant PWA manifest per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-084** — Tenant app-store presence policy — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-085** — Tenant social accounts per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-086** — Tenant analytics property per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-087** — Tenant pixel IDs per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-088** — Tenant consent-banner copy per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-089** — Tenant cookie policy per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-090** — Tenant robots.txt per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-091** — Tenant sitemap per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-092** — Tenant 404 page per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-093** — Tenant maintenance page per tenant — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-094** — Tenant favicon/OG defaults fallback — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-095** — Tenant load-test isolation — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-096** — Tenant abuse-isolation (noisy neighbour) test — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-097** — Tenant rate-limit budget fairness — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-098** — Tenant cost attribution report — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-099** — Tenant profitability dashboard — acceptance: tenancy behaviour verified with isolation tests
+- [ ] **F-OWN9-100** — Multi-tenancy review board quarterly — acceptance: tenancy behaviour verified with isolation tests
+
+## F-OWN10 — Data Lifecycle, Privacy & Quality
+
+- [ ] **F-OWN10-001** — Data inventory (all stores) maintained — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-002** — Data-classification tags (public/internal/PII/sensitive) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-003** — Purpose-limitation register — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-004** — Lawful-basis register per processing activity — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-005** — Consent-version management — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-006** — Consent re-prompt on material change — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-007** — Consent-withdrawal propagation test — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-008** — Preference-centre completeness — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-009** — Data-export completeness test (all stores) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-010** — Data-export human-readable bundle — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-011** — Data-export secure delivery (expiring link) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-012** — Data-export SLA tracking — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-013** — Deletion-request SLA tracking — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-014** — Deletion propagation test (all stores + backups) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-015** — Deletion certificate generation — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-016** — Soft-delete grace-period UX (undo) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-017** — Anonymisation vs deletion policy per case — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-018** — Pseudonymisation in analytics pipeline — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-019** — Log-retention schedule per category — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-020** — Audit-log retention (7y policy) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-021** — Message-retention forever + legal hold interplay doc — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-022** — Backup-retention schedule enforcement — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-023** — Backup-prune job correctness test — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-024** — Restore-point integrity checks — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-025** — Data-quality dashboard (completeness) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-026** — Profile-completeness metric definition — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-027** — Duplicate-account detection job — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-028** — Duplicate-photo detection job — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-029** — Duplicate-face detection job — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-030** — Data-staleness flags (inactive users) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-031** — Bot-account detection job — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-032** — Test-account segregation (prod hygiene) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-033** — Seed-data realism standards — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-034** — Data-entry validation standards (admin) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-035** — CSV-import validation framework — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-036** — CSV-import error report UX — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-037** — CSV-import rollback capability — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-038** — Bulk-edit safeguards (confirm + audit) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-039** — Bulk-delete safeguards (two-person) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-040** — Data-migration checksum verification — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-041** — ETL pipeline monitoring (analytics warehouse) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-042** — Analytics-event schema registry — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-043** — Analytics-event validation in CI — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-044** — Event-naming convention doc — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-045** — Funnel-definition consistency doc — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-046** — Metric-definition registry (single source of truth) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-047** — Revenue-metric reconciliation (analytics vs ledger) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-048** — User-count reconciliation (analytics vs DB) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-049** — Timezone-correct cohort definitions — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-050** — Attribution-window standards — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-051** — Cookie-consent enforcement test — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-052** — Do-Not-Track / Global Privacy Control respect — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-053** — Opt-out link in every marketing email — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-054** — Suppression-list integrity test — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-055** — Bounce/complaint handling test — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-056** — Email-list hygiene job — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-057** — Phone-list hygiene job (invalid numbers) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-058** — Address-validation standards (future) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-059** — Data-residency option implementation plan — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-060** — Cross-border transfer register — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-061** — Third-party processor register maintenance — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-062** — Processor DPA tracking (expiry dates) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-063** — Sub-processor change-notification flow — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-064** — Vendor security review cadence — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-065** — Data-breach notification templates ready — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-066** — Breach-detection signals catalogue — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-067** — Anomaly detection on data exfiltration (bulk export) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-068** — Export rate limiting per user — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-069** — Admin export approval workflow (large) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-070** — Data-sampling policy for analytics — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-071** — Differential-privacy note (future aggregates) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-072** — k-anonymity check for public stats — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-073** — Public-statistics suppression rules (small n) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-074** — Photo-consent records — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-075** — Testimonial-consent records + revocation — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-076** — Story-publication consent workflow — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-077** — Biometric-data policy (liveness frames purge) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-078** — Biometric-retention minimisation test — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-079** — Age-assurance records retention — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-080** — Verification-evidence retention policy — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-081** — Financial-records retention (7y) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-082** — Tax-record retention per jurisdiction — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-083** — Legal-hold register + audit — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-084** — Data-quality SLAs per domain — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-085** — Stewardship ownership per data domain — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-086** — Schema-documentation freshness — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-087** — Data-dictionary page (internal) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-088** — Onboarding-data checklist (new engineer) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-089** — Access-provisioning workflow (data stores) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-090** — Access-review cadence (quarterly) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-091** — Privileged-query logging — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-092** — Production-data-access policy (no direct selects) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-093** — Anonymised-dataset process (research/ML assist) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-094** — Model-training data policy (AI assist, opt-in only) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-095** — AI-training opt-out honoured end-to-end — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-096** — Data-ethics review cadence — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-097** — Inclusive-data audit (representation) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-098** — Public data-request log (transparency) — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-099** — Annual privacy-audit report — acceptance: data practice implemented with audit evidence
+- [ ] **F-OWN10-100** — Data-retention board review quarterly — acceptance: data practice implemented with audit evidence
 

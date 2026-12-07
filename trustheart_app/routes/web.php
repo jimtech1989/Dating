@@ -1,8 +1,14 @@
 <?php
 
+use App\Http\Controllers\Admin\ChartAdminController;
 use App\Http\Controllers\Admin\DashboardController as AdminDashboardController;
 use App\Http\Controllers\Admin\FraudConsoleController;
+use App\Http\Controllers\Admin\MediaAdminController;
 use App\Http\Controllers\Admin\PaymentsController as AdminPaymentsController;
+use App\Http\Controllers\Admin\SeoAdminController;
+use App\Http\Controllers\Admin\SettingsController as AdminSettingsController;
+use App\Http\Controllers\Admin\TenantAdminController;
+use App\Http\Controllers\Admin\TriggerAdminController;
 use App\Http\Controllers\Admin\UsersController as AdminUsersController;
 use App\Http\Controllers\Admin\VerificationReviewController;
 use App\Http\Controllers\ChatController;
@@ -169,4 +175,32 @@ Route::prefix('admin')->name('admin.')->middleware(['installed', 'auth', 'admin'
     Route::get('/payments', [AdminPaymentsController::class, 'index'])->name('payments');
     Route::post('/transactions/{transaction}/refund', [AdminPaymentsController::class, 'refund'])->name('payments.refund');
     Route::get('/reports', [AdminPaymentsController::class, 'reports'])->name('reports');
+
+    // Part 12 — AMOUR.COM console (§154 menu surfaces)
+    Route::get('/settings', [AdminSettingsController::class, 'index'])->name('settings');
+    Route::put('/settings/{setting}', [AdminSettingsController::class, 'update'])->name('settings.update');
+    Route::post('/settings/translations', [AdminSettingsController::class, 'storeTranslation'])->name('settings.translations');
+
+    Route::get('/tenants', [TenantAdminController::class, 'index'])->name('tenants');
+    Route::post('/tenants', [TenantAdminController::class, 'store'])->name('tenants.store');
+    Route::put('/tenants/{tenant}', [TenantAdminController::class, 'update'])->name('tenants.update');
+    Route::get('/tenants/{tenant}/audit', [TenantAdminController::class, 'auditLog'])->name('tenants.audit');
+
+    Route::get('/triggers', [TriggerAdminController::class, 'index'])->name('triggers');
+    Route::put('/triggers/{trigger}', [TriggerAdminController::class, 'update'])->name('triggers.update');
+    Route::post('/triggers/bulk', [TriggerAdminController::class, 'bulkToggle'])->name('triggers.bulk');
+
+    Route::get('/seo', [SeoAdminController::class, 'index'])->name('seo');
+    Route::put('/seo/global/{seoGlobal}', [SeoAdminController::class, 'updateGlobal'])->name('seo.global.update');
+    Route::post('/seo/pages', [SeoAdminController::class, 'storePage'])->name('seo.pages.store');
+    Route::put('/seo/pages/{page}', [SeoAdminController::class, 'updatePage'])->name('seo.pages.update');
+
+    Route::get('/media', [MediaAdminController::class, 'index'])->name('media');
+    Route::post('/media', [MediaAdminController::class, 'store'])->name('media.store');
+    Route::put('/media/{media}', [MediaAdminController::class, 'update'])->name('media.update');
+    Route::delete('/media/{media}', [MediaAdminController::class, 'destroy'])->name('media.destroy');
+    Route::get('/media/audit', [MediaAdminController::class, 'audit'])->name('media.audit');
+
+    Route::get('/charts', [ChartAdminController::class, 'index'])->name('charts');
+    Route::get('/charts/export/{metric}', [ChartAdminController::class, 'export'])->name('charts.export');
 });

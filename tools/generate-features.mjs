@@ -866,6 +866,9 @@ import { part5Modules } from './features-part5.mjs';
 import { perfSeoModules } from './features-part6-7.mjs';
 import { growthMarketingModules } from './features-part8-9.mjs';
 import { pwaDiffModules } from './features-part10-11.mjs';
+import { part12Modules } from './features-part12.mjs';
+import { ownModulesA } from './features-own-a.mjs';
+import { ownModulesB } from './features-own-b.mjs';
 
 const allModules = [
     ...modules,
@@ -876,6 +879,9 @@ const allModules = [
     ...perfSeoModules,      // Parts 6–7 (§95–§113)
     ...growthMarketingModules, // Parts 8–9 (§114–§132)
     ...pwaDiffModules,      // Parts 10–11 (§133–§151)
+    ...part12Modules,       // Part 12 (§152–§167) — AMOUR.COM addendum
+    ...ownModulesA,         // Builder-added F-OWN1…5
+    ...ownModulesB,         // Builder-added F-OWN6…10
 ];
 let total = 0;
 const lines = [];

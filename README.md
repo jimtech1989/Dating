@@ -94,6 +94,22 @@ npm install && npx tailwindcss -c tools/tailwind.config.js \
 
 Deployment to cPanel: **[docs/DEPLOYMENT_CPANEL.md](docs/DEPLOYMENT_CPANEL.md)**.
 
+## Part 12 — AMOUR.COM (multi-tenancy, zero-hardcode, hardening)
+
+- **Brand**: AMOUR.COM (main) + tenant domains (amour.sa/.ke/.ae/.co.uk/.ca/.com.au + custom) — hostname-based multi-tenancy (`ResolveTenant`, `Tenant`, `TenantContext`) with full data/branding/keys isolation and super-admin access to all tenants.
+- **Zero-hardcode (F-HARD)**: `settings` + `translations` DB rows for every value/string, revision-tracked; Media Library (`MediaService::url`) for all images — upload-only, stored above webroot, signed URLs; `composer.json` rebranded to `amourcom/amour-platform` + `predis/predis`.
+- **Settings mega-menu (F-SET)**: 23 admin surfaces (general, SMTP, payments, security, anti-spam, profiles, messaging, notifications, currency, packages, coupons, membership, SEO, social, theme, menus, CMS, languages, cache, WhatsApp, backups, legal, logs).
+- **Triggers (F-TRG)**: 150 seeded events × SMS/Email/WhatsApp (450 rows), `TriggerService` with delay/conditions/quiet-hours/dedupe/channel-fallback; admin console edits content + toggles per event.
+- **WhatsApp (F-WA)**: 9 drivers (Meta Cloud, Twilio, Dialog360, Gupshup, Infobip, Vonage, MessageBird, Wati, Karix) via encrypted `integration_providers`, delivery logs, click-to-chat.
+- **CAPTCHA (F-CAP)**: 12 providers (reCAPTCHA v2/v3/Enterprise, Turnstile, hCaptcha/Enterprise, Friendly, Arkose, Geetest v4, ALTCHA, MTCaptcha, Prosopo) — one active per tenant, verify-on-auth.
+- **SEO (F-SEO8)**: per-page + global SEO rows with OG media upload, schema JSON, noindex — fully admin-editable.
+- **Media (F-IMG)**: upload-only intake (JPEG/PNG/WebP ≤ 8MB, required alt text), soft-delete revisions, audit log.
+- **Charts (F-CHART)**: `ChartService` histograms/distributions/sums with date/country/currency/tenant filters + CSV export; admin Charts & Reports hub.
+- **Countries (F-SEED)**: `CountrySeeder` idempotent 204 countries (ISO2/3, dial, currency, locale, timezone, region).
+- **Packages (F-PKG)**: `PackageCatalogSeeder` 8 subscriptions + 7-day trial + pay-as-you-go day/week passes + credit bundles, transparent pricing.
+- **Chat forever-retention (F-CHAT5)**: `Message::deleting` guard — messages are never deletable; hide flags are display-only; admin access = reason + audit.
+- **FEATURES.md**: 11,193 items (incl. 1,000 self-chosen F-OWN1…10: resilience, security depth, billing edge cases, messaging reliability, trust ops, localisation/RTL, accessibility, DR/release engineering, multi-tenancy depth, data lifecycle).
+
 ## Design
 
 The UI follows the LoveConnect reference design exactly: crimson (#E4293F)

@@ -70,6 +70,15 @@ class Message extends Model
         static::creating(function (Message $message) {
             $message->ulid ??= (string) \Illuminate\Support\Str::ulid();
         });
+
+        // F-CHAT5-001/002/007/025 — forever retention: messages are NEVER
+        // deleted, by users OR admins. Hide flags affect display only; admin
+        // access requires a reason + audit and cannot change retention.
+        static::deleting(function (Message $message) {
+            if (! config('app.message_purge_allowed', false)) {
+                return false;
+            }
+        });
     }
 
     public function sender(): BelongsTo

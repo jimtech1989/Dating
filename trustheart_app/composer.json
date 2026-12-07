@@ -1,8 +1,14 @@
 {
-    "name": "trustheart/loveconnect",
+    "name": "amourcom/amour-platform",
     "type": "project",
-    "description": "TrustHeart (LoveConnect) - verified-first dating platform for the global African diaspora and Kenya.",
-    "keywords": ["dating", "laravel", "trustheart", "loveconnect", "verification"],
+    "description": "AMOUR.COM \u2014 production multi-tenant dating platform (Laravel 11, cPanel split-install).",
+    "keywords": [
+        "dating",
+        "laravel",
+        "trustheart",
+        "loveconnect",
+        "verification"
+    ],
     "license": "proprietary",
     "require": {
         "php": "^8.2",
@@ -27,7 +33,8 @@
         "livewire/livewire": "^3.5",
         "pragmarx/google2fa": "^9.0",
         "spatie/laravel-medialibrary": "^11.0",
-        "spatie/laravel-permission": "^6.0"
+        "spatie/laravel-permission": "^6.0",
+        "predis/predis": "^2.2"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
