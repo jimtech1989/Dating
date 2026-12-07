@@ -16,13 +16,14 @@ use App\Http\Middleware\EnsureTwoFactorPassed;
 use App\Http\Middleware\EnsureUserIsAdmin;
 use App\Http\Middleware\InputSanitizer;
 use App\Http\Middleware\Localization;
+use App\Http\Middleware\ResolveTenant;
 use App\Http\Middleware\SecurityHeaders;
 use App\Http\Middleware\TrackLoginDevice;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
 
-return Application::configure(basePath: dirname(__DIR__))
+$app = Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
         web: __DIR__.'/../routes/web.php',
         commands: __DIR__.'/../routes/console.php',
@@ -39,6 +40,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->append(InputSanitizer::class);
 
         $middleware->web(append: [
+            ResolveTenant::class,
             Localization::class,
             TrackLoginDevice::class,
         ]);
@@ -55,3 +57,16 @@ return Application::configure(basePath: dirname(__DIR__))
             \App\Services\Payment\Exceptions\GatewayException::class,
         ]);
     })->create();
+
+// ---------------------------------------------------------------------------
+// Split-install: the webroot is ../public_html (sibling of the app root).
+// Without this, public_path() points at trustheart_app/public — a directory
+// that does not exist in the cPanel layout — breaking the installer's
+// layout check and any public_path()-based asset resolution.
+// ---------------------------------------------------------------------------
+$splitWebroot = dirname(__DIR__).'/public_html';
+if (is_dir($splitWebroot)) {
+    $app->usePublicPath($splitWebroot);
+}
+
+return $app;

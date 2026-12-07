@@ -94,6 +94,32 @@ npm install && npx tailwindcss -c tools/tailwind.config.js \
 
 Deployment to cPanel: **[docs/DEPLOYMENT_CPANEL.md](docs/DEPLOYMENT_CPANEL.md)**.
 
+## Part 17 — 403 root-cause fix: deploy paths, .htaccess & rewrites ✅ (2026-12-07)
+
+Audited every deploy-surface file (5 .htaccess layers, front controller,
+rewrites, installer path checks) after `pal.2bd.net` began returning 403 on
+`GET /`. Findings + fixes:
+
+- **Wrong-output-directory deploys now work instead of 403** — new repo-root
+  `.htaccess` + `index.php` shim route every request into `public_html/` when
+  the Git deployment clones the repo root into the document root (the classic
+  Hostinger mis-deploy). `public_html/.htaccess` then governs; `.git`,
+  `trustheart_app/`, `.env` stay unreachable (rewrite + `RedirectMatch 403`
+  fallback when mod_rewrite is off). With the documented split-install these
+  files sit above the webroot and are never processed.
+- `public_html/.htaccess`: explicit `DirectoryIndex index.php` (root must never
+  403 from missing directory index), and the promised **ACME exception** for
+  `/.well-known/acme-challenge/` now actually precedes the dotfile `[F]` rule
+  (AutoSSL renewals were being 403'd).
+- `bootstrap/app.php`: `public_path()` now resolves to `../public_html` in
+  split-install (was `trustheart_app/public`, which does not exist — the
+  installer's layout check and asset resolution depended on it).
+- `ResolveTenant` (F-TEN2-005/006) was defined but **never registered** — now
+  in the web stack, hardened to survive pre-install requests (no DB yet).
+- `docs/DEPLOYMENT_CPANEL.md` §11: 403 troubleshooting decision tree (curl
+  probes → diagnosis table), exact Hostinger paths for main/addon domains,
+  permission repair commands.
+
 ## Part 16 — Repository Check Configuration (CI) ✅ (2026-12-07)
 
 Root cause of "failed check configurations": the repository had **zero** CI

@@ -106,3 +106,51 @@ bulk-email provider picker to send through SMTP/SES/Mailgun/etc.
 - [ ] Test purchase on a gateway in test mode clears
 - [ ] Cron entries visible in `storage/logs/laravel.log` (`schedule:run` heartbeat)
 - [ ] Backups appearing daily
+
+## 11. Troubleshooting: 403 Forbidden on `/`
+
+A 403 on the site root (while the host, domain and WAF are fine) is always one
+of four things: **wrong deploy directory**, **missing entry file**,
+**permissions**, or **an access rule**. Run these probes in order:
+
+```bash
+curl -sI https://pal.2bd.net/robots.txt      # 1. static file in webroot
+curl -sI https://pal.2bd.net/index.php       # 2. front controller directly
+curl -sI https://pal.2bd.net/public_html/    # 3. wrong-dir probe
+curl -sI https://pal.2bd.net/                # 4. the failing request
+```
+
+| robots.txt | index.php | /public_html/ | Diagnosis | Fix |
+|---|---|---|---|---|
+| 200 | 200 | 404 | `index.php` missing/unreadable at webroot | `chmod 644 ~/public_html/index.php`; re-upload it |
+| 404 | 404 | **200** | Repo root is the webroot (Git cloned into `~/public_html`) | Either let the shipped root shim absorb it (pull latest — `/.htaccess` + `/index.php` at repo root route into `public_html/`), or re-point the Git deploy one level up |
+| 404 | 404 | 404 | Deploy landed in a nested folder (e.g. `~/public_html/Dating/`) | Re-point the Git **installation directory** to the folder whose contents must become the webroot, or move files up |
+| 403 | 403 | 403 | Directory permissions or a host-level deny | `chmod 755 ~/public_html` (dirs) / `644` (files); check cPanel → Directory Privacy is off for `/` |
+| 200 | **500** | 404 | Webserver fine, app boot failing | `tail ~/trustheart_app/storage/logs/laravel.log`; verify `../trustheart_app` sits next to `public_html` and `vendor/` exists |
+
+Expected Hostinger paths (Business hosting, primary domain):
+
+```
+/home/CPANELUSER/                ← parent of the webroot
+├── public_html/                 ← document root (fixed by cPanel)
+│   ├── index.php  .htaccess  robots.txt  css/ js/ images/
+└── trustheart_app/              ← Laravel app (sibling of public_html)
+```
+
+For **addon/subdomains** the document root is usually
+`/home/CPANELUSER/domains/<domain>/public_html` — the same rule applies:
+`trustheart_app/` sits *beside* that `public_html`, and the repo root is the
+folder that contains both.
+
+Quick permission repair (cPanel → Terminal):
+
+```bash
+find ~/public_html -type d -exec chmod 755 {} \;
+find ~/public_html -type f -exec chmod 644 {} \;
+chmod 644 ~/public_html/index.php
+chmod -R 775 ~/trustheart_app/storage ~/trustheart_app/bootstrap/cache
+```
+
+Note: `public_html/.htaccess` deliberately allows `/.well-known/acme-challenge/`
+through the dotfile block so AutoSSL renewals succeed. If you trimmed rules,
+never drop that exception — an expired cert turns the whole site into errors.

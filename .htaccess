@@ -1,0 +1,29 @@
+# ---------------------------------------------------------------------------
+# AMOUR.COM — deployment compatibility layer (repository root)
+# ---------------------------------------------------------------------------
+# If the repository root is (mis)configured as the document root — e.g. the
+# Git deployment cloned the repository straight into ~/public_html — route
+# every request into public_html/ so the hardened webroot rules govern it and
+# nothing else in the repository (.git, trustheart_app/, tools/, docs/, .env)
+# is ever exposed.
+#
+# When the documented split-install is used (public_html/ IS the document
+# root), this file sits above the webroot and is never processed.
+
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Already inside the webroot — stop (prevents rewrite loops).
+    RewriteRule ^public_html/ - [L]
+
+    # Everything else is served from public_html/ (its .htaccess then applies).
+    RewriteRule ^(.*)$ public_html/$1 [L]
+</IfModule>
+
+# If mod_rewrite is unavailable, at least serve the front controller for "/".
+# DirectoryIndex above picks up /index.php, which forwards into public_html/.
+
+# Belt-and-braces: never expose the repo internals even if mod_rewrite is off.
+RedirectMatch 403 ^/?(\.git|\.env|trustheart_app)(/|$)

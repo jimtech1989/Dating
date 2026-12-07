@@ -5,6 +5,9 @@
 # SecurityHeaders for non-Apache stacks.
 # ---------------------------------------------------------------------------
 
+# Serve index.php for directory requests (site root MUST NOT 403).
+DirectoryIndex index.php
+
 <IfModule mod_rewrite.c>
     <IfModule mod_negotiation.c>
         Options -MultiViews -Indexes
@@ -25,7 +28,10 @@
     RewriteCond %{HTTP:x-xsrf-token} .
     RewriteRule .* - [E=HTTP_X_XSRF_TOKEN:%{HTTP:X-XSRF-Token}]
 
-    # Block hidden/dotfiles (except ACME challenges)
+    # ACME / AutoSSL certificate challenges must pass the dotfile block below.
+    RewriteRule ^\.well-known/acme-challenge/ - [L]
+
+    # Block hidden/dotfiles
     RewriteRule (^\.|/\.) - [F,L]
 
     # Block exploit scanner probes (phpMyAdmin, wp-admin, vendor dumps, etc.)

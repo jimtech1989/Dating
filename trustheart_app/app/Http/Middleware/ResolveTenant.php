@@ -16,8 +16,19 @@ class ResolveTenant
 {
     public function handle(Request $request, Closure $next): Response
     {
-        $tenant = Tenant::fromHost($request->getHost())
-            ?? Tenant::main();
+        // Pre-install / missing DB must never break a request (the installer
+        // itself runs through this middleware before migrations exist).
+        $tenant = null;
+        try {
+            $tenant = Tenant::fromHost($request->getHost())
+                ?? Tenant::main();
+        } catch (\Throwable) {
+            $tenant = null;
+        }
+
+        if ($tenant === null) {
+            return $next($request);
+        }
 
         TenantContext::set($tenant);
 
