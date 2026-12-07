@@ -73,12 +73,34 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.2'
-          extensions: bcmath, curl, exif, fileinfo, gd, intl, mbstring, openssl, pdo_sqlite, zip
+          extensions: bcmath, curl, dom, exif, fileinfo, gd, intl, mbstring, openssl, pdo_sqlite, tokenizer, xml, xmlwriter, zip
           tools: composer:v2
           coverage: none
       - name: Install application dependencies
         working-directory: trustheart_app
-        run: composer install --no-interaction --prefer-dist --no-progress
+        shell: bash
+        run: |
+          echo "::notice::$(php -v | head -1)"
+          echo "::notice::$(composer --version)"
+          set +e
+          composer install --no-interaction --prefer-dist --no-progress --no-ansi 2>&1 | tee /tmp/composer-out.txt
+          code=${PIPESTATUS[0]}
+          set -e
+          if [ "$code" -ne 0 ]; then
+            echo "::error::composer install failed with exit code $code"
+            tail -8 /tmp/composer-out.txt | while IFS= read -r line; do echo "::error::${line}"; done
+            exit "$code"
+          fi
       - name: Run Mira fixture + security hardening suites
         working-directory: trustheart_app
-        run: php artisan test --compact tests/Feature/MiraFixturesTest.php tests/Feature/SecurityHardeningTest.php
+        shell: bash
+        run: |
+          set +e
+          php artisan test --compact tests/Feature/MiraFixturesTest.php tests/Feature/SecurityHardeningTest.php 2>&1 | tee /tmp/test-out.txt
+          code=${PIPESTATUS[0]}
+          set -e
+          if [ "$code" -ne 0 ]; then
+            echo "::error::Pest test run failed with exit code $code"
+            tail -8 /tmp/test-out.txt | while IFS= read -r line; do echo "::error::${line}"; done
+            exit "$code"
+          fi
