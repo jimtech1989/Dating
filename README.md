@@ -94,6 +94,17 @@ npm install && npx tailwindcss -c tools/tailwind.config.js \
 
 Deployment to cPanel: **[docs/DEPLOYMENT_CPANEL.md](docs/DEPLOYMENT_CPANEL.md)**.
 
+## Part 25 — CI parity: tests run on MariaDB like production ✅ (2026-12-07)
+
+The catalog seeder parsed `credits-100` as `-100` (substr off-by-one) — and CI
+never caught it because tests ran on SQLite, which does not enforce unsigned
+columns. Production MariaDB does. Fixes:
+
+- PackageCatalogSeeder credit parsing corrected (and clamped at 0).
+- The Pest job now runs against a real **MariaDB 10.11** service (same engine
+  family as Hostinger): unsigned ranges, strict mode, charset/collation and
+  SQL-mode quirks now break CI before they can break an install.
+
 ## Part 24 — One-and-for-all schema completeness ✅ (2026-12-07)
 
 "Check the codes and ensure all tables and columns needed are in the migrations

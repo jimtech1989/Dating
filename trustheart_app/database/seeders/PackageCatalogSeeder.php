@@ -85,7 +85,7 @@ class PackageCatalogSeeder extends Seeder
                     'price_usd' => $prices[1],
                     'price_gbp' => $prices[2],
                     'price_eur' => $prices[3],
-                    'credits' => $type === 'credits' ? (int) substr($code, 7) : 0,
+                    'credits' => $type === 'credits' ? max(0, (int) substr($code, strrpos($code, '-') + 1)) : 0,
                     'free_daily_messages' => $messages,
                     'features' => ['Pay once, no renewal', 'Transparent pricing'],
                     'trial_days' => 0,
