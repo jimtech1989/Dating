@@ -23,6 +23,9 @@ use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
 
+// Durable deployment path helpers (shared dir outside the deploy tree).
+require __DIR__.'/deploy_paths.php';
+
 $app = Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
         web: __DIR__.'/../routes/web.php',
@@ -68,6 +71,14 @@ $splitWebroot = dirname(__DIR__).'/public_html';
 if (is_dir($splitWebroot)) {
     $app->usePublicPath($splitWebroot);
 }
+
+// Durable storage/ + .env live in the shared directory outside the deployment
+// tree when it exists, so git redeploys cannot wipe logs, sessions, uploads,
+// install.lock or the installer-written configuration.
+if (trustheart_storage_root() !== $app->storagePath()) {
+    $app->useStoragePath(trustheart_storage_root());
+}
+$app->useEnvironmentPath(dirname(trustheart_env_path()));
 
 // NOTE: pre-install runtime overrides (no .env / no APP_KEY yet) live in
 // AppServiceProvider::applyPreInstallOverrides() — config() is not bound yet

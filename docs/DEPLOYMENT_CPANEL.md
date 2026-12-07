@@ -25,13 +25,36 @@ cpanel-home/
 
 ## 2. Install dependencies (no SSH?)
 
-**Easiest — ready-made `vendor/` from this repository (no SSH, no local PHP):**
-download **`vendor-no-dev.zip`** from **GitHub → Releases → `vendor-latest`**
-(also attached to every green CI run under *Artifacts → vendor-no-dev*).
-In **cPanel → File Manager** open `trustheart_app/`, upload the zip, right-click
-→ **Extract**. Done — `trustheart_app/vendor/autoload.php` now exists.
+**Easiest — the site installs them itself.** While the app is not yet
+installed, visiting the site runs an automatic *self-provision* step: the
+front controller downloads the ready-made **`vendor-no-dev.zip`** from
+**GitHub → Releases → `vendor-latest`** and installs it into a durable
+`trustheart_shared/` directory **outside the Git deployment tree**, so
+redeploys can never delete it. Reload the page when it says to.
+
+**Durable state (important for Git deployments):** `vendor/`, `storage/` and
+`.env` live in `trustheart_shared/` next to (not inside) the deployment
+directory whenever that directory exists — e.g. for a repo deployed at
+`~/domains/<domain>/public_html`, the shared root is
+`~/domains/<domain>/trustheart_shared/`. A `git reset`/deploy that wipes
+untracked files therefore never touches dependencies, logs, sessions, uploads,
+`install.lock` or the installer-written configuration.
+
+**Manual fallbacks:**
+- Upload **`vendor-no-dev.zip`** (GitHub → Releases → `vendor-latest`) into the
+  `trustheart_shared/` folder shown on the installation-check page and
+  **Extract** it there (create the folder first if needed).
+- **cPanel → Terminal:**
+  ```bash
+  cd ~/domains/<domain>/public_html/trustheart_app   # your app root
+  composer install --no-dev --optimize-autoloader
+  mkdir -p ../trustheart_shared && mv vendor ../trustheart_shared/
+  ```
+- Run `composer install --no-dev` locally (PHP 8.2+) and upload the generated
+  `vendor/` folder into `trustheart_shared/`.
+
 If anything is still missing, `public_html/install-check.php` renders a live
-environment check (it appears automatically while `vendor/` is absent).
+environment check (it appears automatically while `vendor/` is unresolvable).
 
 - **With Terminal (cPanel → Terminal):**
   ```bash

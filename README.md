@@ -94,6 +94,29 @@ npm install && npx tailwindcss -c tools/tailwind.config.js \
 
 Deployment to cPanel: **[docs/DEPLOYMENT_CPANEL.md](docs/DEPLOYMENT_CPANEL.md)**.
 
+## Part 20 — Durable deployment state + dependency self-provision ✅ (2026-12-07)
+
+Hostinger's Git redeploy wiped the manually uploaded `vendor/` — and would
+wipe `.env`, `install.lock`, sessions and uploads on every future push.
+Deployment state is now durable by construction:
+
+- **`trustheart_shared/` outside the deploy tree** — `bootstrap/deploy_paths.php`
+  (plain PHP, shared by `public_html/index.php`, `artisan`, `bootstrap/app.php`)
+  resolves vendor/, storage/ and `.env` from a shared directory that sits next
+  to (never inside) the Git deployment tree — e.g. `~/domains/<domain>/
+  trustheart_shared/`. Redeploys cannot touch it. In-tree paths remain the
+  fallback for local dev and CI (testing is untouched).
+- **Dependency self-provisioning** — while the app is un-installed and vendor/
+  is unresolvable, the front controller downloads the CI-built
+  `vendor-no-dev.zip` from the `vendor-latest` GitHub Release into the shared
+  directory (lock-guarded, idempotent, curl + ZipArchive). Manual upload and
+  Terminal paths documented as fallbacks.
+- Storage (logs, sessions, uploads, `install.lock`) and the installer-written
+  `.env`/APP_KEY now live in the shared directory — `useStoragePath` +
+  `useEnvironmentPath` follow the resolver; `InstallController` writes `.env`
+  there. The install-check page shows every resolved path and which state is
+  redeploy-safe.
+
 ## Part 19 — Pre-install boot mode + 500 diagnostics ✅ (2026-12-07)
 
 With `vendor/` present, a virgin server (no .env) 500ed before the installer

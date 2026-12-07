@@ -37,3 +37,7 @@ preview/
 trustheart_app/.phpunit.result.cache
 trustheart_app/.phpunit.cache
 coverage/
+
+# Durable deployment state (created outside the deploy tree on servers;
+# ignored so a local run never commits it)
+trustheart_shared/

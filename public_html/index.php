@@ -1,9 +1,9 @@
 <?php
 
 /*
-|--------------------------------------------------------------------------
+|---------------------------------------------------------------------------
 | TrustHeart (LoveConnect) — Split-Install Front Controller
-|--------------------------------------------------------------------------
+|---------------------------------------------------------------------------
 |
 | This file lives inside public_html/ on cPanel shared hosting. The Laravel
 | application itself lives ABOVE the webroot in ../trustheart_app/ so that
@@ -21,6 +21,12 @@
 | A hardened full-install fallback (app at docroot) is also supported: if
 | ../trustheart_app/bootstrap is missing, the controller falls back to the
 | parent of this directory being the application root.
+|
+| Dependencies, storage and .env are resolved via bootstrap/deploy_paths.php:
+| a durable trustheart_shared/ directory outside the deployment tree wins over
+| in-tree copies, so git redeploys cannot wipe the installation. While the
+| app is not yet installed and vendor/ is missing anywhere, the controller
+| self-provisions it from the CI-built release archive.
 |
 */
 
@@ -58,16 +64,35 @@ if (! is_dir($trustheartBase.DIRECTORY_SEPARATOR.'bootstrap')) {
 define('TRUSTHEART_BASE_PATH', realpath($trustheartBase) ?: $trustheartBase);
 
 // ---------------------------------------------------------------------------
+// Durable deployment paths (shared directory outside the deploy tree) —
+// required before anything touches vendor/, storage/ or .env.
+// ---------------------------------------------------------------------------
+require TRUSTHEART_BASE_PATH.'/bootstrap/deploy_paths.php';
+
+$installLock = trustheart_install_lock();
+
+// ---------------------------------------------------------------------------
 // Maintenance mode
 // ---------------------------------------------------------------------------
-if (file_exists($maintenance = TRUSTHEART_BASE_PATH.'/storage/framework/maintenance.php')) {
+if (file_exists($maintenance = trustheart_storage_root().'/framework/maintenance.php')) {
     require $maintenance;
 }
 
 // ---------------------------------------------------------------------------
-// Composer autoloader (outside the webroot in split-install mode)
+// Composer autoloader (shared/durable first, in-tree second)
 // ---------------------------------------------------------------------------
-if (! file_exists($autoload = TRUSTHEART_BASE_PATH.'/vendor/autoload.php')) {
+$autoload = trustheart_vendor_autoload();
+
+if ($autoload === null && ! file_exists($installLock) && php_sapi_name() !== 'cli') {
+    // Pre-install self-heal: pull the CI-built production vendor/ archive into
+    // the durable shared directory (survives every future redeploy).
+    $provisionStatus = trustheart_try_self_provision();
+    $autoload = trustheart_vendor_autoload();
+} else {
+    $provisionStatus = '';
+}
+
+if ($autoload === null) {
     // Dependencies are not installed yet — render a self-diagnosing check page
     // (plain PHP, no framework) so the layout/requirements can be verified
     // before `composer install` has ever run. See docs/DEPLOYMENT_CPANEL.md.
@@ -88,7 +113,7 @@ try {
 } catch (\Throwable $bootError) {
     // While the installer has not finished, surface the failure with full
     // diagnostics (remote debugging without SSH). After install: generic 500.
-    if (! is_file(TRUSTHEART_BASE_PATH.'/storage/app/install.lock')) {
+    if (! file_exists($installLock)) {
         require __DIR__.'/install-check.php';
         exit(1);
     }
@@ -97,6 +122,6 @@ try {
         .' @ '.$bootError->getFile().':'.$bootError->getLine());
     http_response_code(500);
     header('Content-Type: text/plain; charset=UTF-8');
-    echo "Server error. Details in trustheart_app/storage/logs/laravel.log\n";
+    echo "Server error. Details in storage/logs/laravel.log\n";
     exit(1);
 }

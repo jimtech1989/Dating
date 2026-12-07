@@ -285,7 +285,7 @@ class InstallController extends Controller
     /** @param  array<string, mixed>  $data */
     protected function writeEnv(array $data): void
     {
-        $envPath = base_path('.env');
+        $envPath = trustheart_env_path();
 
         $template = is_file(base_path('.env.example'))
             ? file_get_contents(base_path('.env.example'))
@@ -314,7 +314,7 @@ class InstallController extends Controller
 
     protected function updateEnvValue(string $key, string $value): void
     {
-        $envPath = base_path('.env');
+        $envPath = trustheart_env_path();
         $content = is_file($envPath) ? (string) file_get_contents($envPath) : '';
 
         if (preg_match('/^'.preg_quote($key, '/').'=.*$/m', $content)) {

@@ -5,13 +5,10 @@
 | AMOUR.COM — pre-install environment check (plain PHP, no framework)
 |---------------------------------------------------------------------------
 |
-| Rendered by public_html/index.php when trustheart_app/vendor/autoload.php
-| does not exist yet. Laravel — including the /install wizard — cannot boot
-| without Composer dependencies, so this page diagnoses the layout and shows
-| the exact ways to get vendor/ in place on cPanel/Hostinger (no SSH needed).
-|
-| This file is intentionally dependency-free: it must work before Composer
-| has ever run on the server.
+| Rendered by public_html/index.php when vendor/autoload.php cannot be
+| resolved, when PHP is too old, or when application boot fails before the
+| installer has finished. Diagnoses the layout, shows where durable state
+| lives, and explains the ways to install dependencies on cPanel/Hostinger.
 |
 */
 
@@ -20,12 +17,28 @@ declare(strict_types=1);
 /** @var \Throwable|null $bootError Captured by the front controller when boot failed. */
 $bootError = isset($bootError) && $bootError instanceof \Throwable ? $bootError : null;
 
+/** @var string $provisionStatus Result of the automatic vendor self-provision. */
+$provisionStatus = isset($provisionStatus) && is_string($provisionStatus) ? $provisionStatus : '';
+
+// Path helpers (safe to require twice).
+if (! function_exists('trustheart_shared_root')) {
+    foreach ([
+        dirname(__DIR__).'/trustheart_app/bootstrap/deploy_paths.php',
+        dirname(__DIR__).'/bootstrap/deploy_paths.php',
+    ] as $deployPaths) {
+        if (is_file($deployPaths)) {
+            require $deployPaths;
+            break;
+        }
+    }
+}
+
 http_response_code(503);
 header('Content-Type: text/html; charset=UTF-8');
 header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex, nofollow');
 
-/** @param array{ok: bool, label: string, detail: string} $checks */
+/** @param array{ok: bool, label: string, detail: string} $check */
 $renderRow = static function (array $check): string {
     $badge = $check['ok']
         ? '<span class="badge ok">OK</span>'
@@ -41,6 +54,13 @@ $renderRow = static function (array $check): string {
 $base = defined('TRUSTHEART_BASE_PATH') ? TRUSTHEART_BASE_PATH : dirname(__DIR__).'/trustheart_app';
 $splitCandidate = dirname(__DIR__).'/trustheart_app';
 $fullCandidate = dirname(__DIR__);
+
+$hasFns = function_exists('trustheart_vendor_autoload');
+$shared = $hasFns ? trustheart_shared_root() : null;
+$sharedTarget = $hasFns ? trustheart_shared_target() : null;
+$vendorAutoload = $hasFns ? trustheart_vendor_autoload() : null;
+$storageRoot = $hasFns ? trustheart_storage_root() : $base.'/storage';
+$envPath = $hasFns ? trustheart_env_path() : $base.'/.env';
 
 $checks = [];
 
@@ -72,25 +92,40 @@ $checks[] = [
     'label' => 'Full-install app root',
     'detail' => $fullCandidate.'/bootstrap — '.(is_dir($fullCandidate.'/bootstrap') ? 'found' : 'not found'),
 ];
-$vendorMissing = ! is_file($base.'/vendor/autoload.php');
+
 $checks[] = [
-    'ok' => ! $vendorMissing,
+    'ok' => $vendorAutoload !== null,
     'label' => 'Composer dependencies (vendor/autoload.php)',
-    'detail' => $base.'/vendor/autoload.php — '.($vendorMissing ? 'MISSING (this is why the site cannot boot)' : 'present'),
+    'detail' => $vendorAutoload !== null
+        ? $vendorAutoload.' — in use'
+        : 'MISSING in every location (this is why the site cannot boot)',
+];
+
+$checks[] = [
+    'ok' => $shared !== null,
+    'label' => 'Durable shared directory (survives redeploys)',
+    'detail' => $shared !== null
+        ? $shared.' — active (vendor/storage/.env here are safe from git deploys)'
+        : 'not present — self-provision creates '.($sharedTarget ?? '(no writable location)').' so state survives redeploys',
+];
+
+$checks[] = [
+    'ok' => is_dir($storageRoot) && is_writable($storageRoot),
+    'label' => 'Storage root in use',
+    'detail' => $storageRoot.' — '.(is_dir($storageRoot) ? (is_writable($storageRoot) ? 'writable' : 'NOT writable — chmod 775') : 'not found'),
 ];
 $checks[] = [
-    'ok' => is_file($base.'/.env'),
-    'label' => '.env configuration file',
-    'detail' => $base.'/.env — '.(is_file($base.'/.env') ? 'present (created by the installer)' : 'not present yet — the installer creates it'),
+    'ok' => is_dir($base.'/bootstrap/cache') && is_writable($base.'/bootstrap/cache'),
+    'label' => 'Writable: bootstrap/cache/',
+    'detail' => $base.'/bootstrap/cache',
 ];
-foreach (['storage', 'bootstrap/cache'] as $path) {
-    $full = $base.'/'.$path;
-    $checks[] = [
-        'ok' => is_dir($full) && is_writable($full),
-        'label' => 'Writable: '.$path.'/',
-        'detail' => is_dir($full) ? (is_writable($full) ? 'writable' : 'NOT writable — chmod 775') : 'directory not found',
-    ];
-}
+
+$checks[] = [
+    'ok' => is_file($envPath),
+    'label' => '.env configuration file',
+    'detail' => $envPath.' — '.(is_file($envPath) ? 'present (created by the installer)' : 'not present yet — the installer creates it here'),
+];
+
 $checks[] = [
     'ok' => is_file(__DIR__.'/index.php') && is_file(__DIR__.'/.htaccess'),
     'label' => 'Webroot entry files',
@@ -102,12 +137,23 @@ $rows = implode('', array_map($renderRow, $checks));
 $serverRoot = htmlspecialchars((string) ($_SERVER['DOCUMENT_ROOT'] ?? '(unknown)'), ENT_QUOTES);
 $selfDir = htmlspecialchars(rtrim(__DIR__, '/'), ENT_QUOTES);
 $baseShown = htmlspecialchars(rtrim($base, '/'), ENT_QUOTES);
+$sharedShown = htmlspecialchars($sharedTarget ?? ($shared ?? '(unavailable)'), ENT_QUOTES);
 
 $intro = $bootError !== null
     ? '<p class="sub">The dependencies are installed, but the application failed to boot. The exception is below, together with the full environment check.</p>'
-    : ($vendorMissing
-        ? '<p class="sub">The site is reachable and the webserver is serving the front controller correctly. The application itself cannot boot yet because Composer dependencies (<code>vendor/</code>) have not been installed on the server. This page checks everything else up front.</p>'
-        : '<p class="sub">Environment check for the LoveConnect installer.</p>');
+    : ($vendorAutoload !== null
+        ? '<p class="sub">Environment check for the LoveConnect installer.</p>'
+        : '<p class="sub">The site is reachable and the webserver is serving the front controller correctly. The application cannot boot yet because Composer dependencies (<code>vendor/</code>) could not be found in any location. This page checks everything else up front.</p>');
+
+$provisionNote = '';
+if ($provisionStatus !== '') {
+    $ok = $provisionStatus === 'ok';
+    $provisionNote = '<div class="card"><h2>Automatic dependency provisioning</h2><div class="note">'
+        .($ok
+            ? 'Dependencies were downloaded and installed into the durable shared directory. <strong>Reload this page</strong> to continue to the installer.'
+            : 'Automatic provisioning did not complete: '.htmlspecialchars($provisionStatus, ENT_QUOTES).'. Use one of the manual options below.')
+        .'</div></div>';
+}
 
 $errorCard = '';
 if ($bootError !== null) {
@@ -116,32 +162,34 @@ if ($bootError !== null) {
         .$bootError->getFile().':'.$bootError->getLine()."\n\n".$trace;
     $errorCard = '<div class="card"><h2>Application boot exception</h2>'
         .'<pre>'.htmlspecialchars($msg, ENT_QUOTES).'</pre>'
-        .'<div class="note">Full log: <code>'.$baseShown.'/storage/logs/laravel.log</code>.</div></div>';
+        .'<div class="note">Full log: <code>'.htmlspecialchars($storageRoot, ENT_QUOTES).'/logs/laravel.log</code>.</div></div>';
 }
 
 $fixSection = '';
-if ($vendorMissing) {
+if ($vendorAutoload === null) {
     $fixSection = <<<HTML
   <div class="card">
     <h2>Fix &mdash; install <code>vendor/</code> (pick one)</h2>
     <ol>
-      <li><strong>No SSH, no local PHP &mdash; easiest:</strong>
-        download the ready-made dependencies archive from this repository
-        (<strong>GitHub &rarr; Releases &rarr; <code>vendor-latest</code> &rarr;
-        <code>vendor-no-dev.zip</code></strong>, also attached to every green
-        CI run under Artifacts). Then in <strong>cPanel &rarr; File Manager</strong>
-        open the <em>App root in use</em> folder shown above, click <em>Upload</em>,
-        upload the zip, right-click it and choose <em>Extract</em> so that
-        <code>{$baseShown}/vendor/autoload.php</code> exists.</li>
+      <li><strong>Easiest &mdash; reload this page.</strong> While the app is
+        not yet installed, the front controller downloads the ready-made
+        dependencies archive from this repository's GitHub Release
+        (<code>vendor-latest &rarr; vendor-no-dev.zip</code>) and installs it
+        into the durable shared directory automatically.</li>
+      <li><strong>Manual upload:</strong> download
+        <code>vendor-no-dev.zip</code> from <strong>GitHub &rarr; Releases &rarr;
+        <code>vendor-latest</code></strong>. In <strong>cPanel &rarr; File
+        Manager</strong> go to <code>{$sharedShown}</code> (create the folder
+        if needed &mdash; it must sit <em>outside</em> the Git deployment
+        directory so redeploys never delete it), upload the zip and
+        <em>Extract</em> it there so that
+        <code>{$sharedShown}/vendor/autoload.php</code> exists.</li>
       <li><strong>cPanel &rarr; Terminal:</strong>
         <pre>cd {$baseShown}
-composer install --no-dev --optimize-autoloader</pre></li>
-      <li><strong>On your own computer (PHP 8.2+):</strong>
-        run <code>composer install --no-dev --optimize-autoloader</code> inside
-        <code>trustheart_app/</code>, then upload the generated
-        <code>vendor/</code> folder into <code>{$baseShown}/</code> on the server.</li>
+composer install --no-dev --optimize-autoloader
+mkdir -p {$sharedShown} &amp;&amp; mv vendor {$sharedShown}/</pre></li>
     </ol>
-    <div class="note">After <code>vendor/</code> is in place, open
+    <div class="note">After <code>vendor/autoload.php</code> resolves, open
       <a href="/install">/install</a> to run the 8-step installer (database,
       admin account, payments). It locks itself when finished. Full guide:
       <code>docs/DEPLOYMENT_CPANEL.md</code>.</div>
@@ -192,6 +240,7 @@ echo <<<HTML
   <div class="brand"><div class="dot"></div><h1>LoveConnect &mdash; installation check</h1></div>
   {$intro}
 
+  {$provisionNote}
   {$errorCard}
 
   <div class="card">
@@ -202,7 +251,8 @@ echo <<<HTML
     <div class="note"><strong>Where things are:</strong><br>
       Document root: <code>{$serverRoot}</code><br>
       This file: <code>{$selfDir}</code><br>
-      App root in use: <code>{$baseShown}</code></div>
+      App root in use: <code>{$baseShown}</code><br>
+      Durable shared target: <code>{$sharedShown}</code></div>
   </div>
 
   {$fixSection}

@@ -5,8 +5,9 @@ use Symfony\Component\Console\Input\ArgvInput;
 
 define('LARAVEL_START', microtime(true));
 
-// Register the Composer autoloader...
-require __DIR__.'/vendor/autoload.php';
+// Register the Composer autoloader (durable shared dir first, in-tree second)...
+require __DIR__.'/bootstrap/deploy_paths.php';
+require trustheart_vendor_autoload() ?? __DIR__.'/vendor/autoload.php';
 
 // Bootstrap Laravel and handle the command...
 $status = (require_once __DIR__.'/bootstrap/app.php')

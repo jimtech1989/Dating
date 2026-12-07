@@ -83,7 +83,7 @@ class AppServiceProvider extends ServiceProvider
             return;
         }
 
-        if (is_file(base_path('.env')) && config('app.key')) {
+        if (is_file(trustheart_env_path()) && config('app.key')) {
             return;
         }
 
