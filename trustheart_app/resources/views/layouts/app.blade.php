@@ -9,11 +9,17 @@
     <meta property="og:title" content="@yield('og_title', 'LoveConnect — Find Love. Build Together.')">
     <meta property="og:description" content="Connect with amazing people, build lasting relationships and find happiness together.">
     <meta property="og:image" content="{{ asset('images/hero-couple.jpg') }}">
+    {{-- F-SEO2-002…015: canonical, hreflang, complete OG + Twitter cards --}}
+    @include('partials.seo-meta')
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,600;1,700&family=Dancing+Script:wght@500;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ asset('css/app.css') }}">
     <link rel="icon" type="image/svg+xml" href="{{ asset('images/favicon.svg') }}">
+    {{-- F-PWA: manifest, theme colour, iOS icon --}}
+    <link rel="manifest" href="{{ asset('manifest.json') }}">
+    <meta name="theme-color" content="#E4293F">
+    <link rel="apple-touch-icon" href="{{ asset('images/app-icon.png') }}">
 </head>
 <body class="bg-white text-love-ink font-sans antialiased">
 
@@ -163,5 +169,20 @@
 
 <script src="{{ asset('js/app.js') }}" defer></script>
 @stack('scripts')
+<script src="{{ asset('js/pwa.js') }}" defer></script>
+{{-- F-PWA2-005 / F-PWA5-017 / F-PWA-026 / F-PWA2-028: offline banner, install bar, update prompt --}}
+<div id="lc-offline-banner" hidden style="position:fixed;left:0;right:0;bottom:0;z-index:60;background:#22293A;color:#fff;text-align:center;padding:.65rem 1rem;font-size:.9rem;">
+    {{ __('You are offline — messages will send when you reconnect.') }}
+</div>
+<div id="lc-install-bar" hidden style="position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:60;background:#fff;border:1px solid #FBE3E7;border-radius:16px;box-shadow:0 12px 30px rgba(34,41,58,.18);padding:1rem 1.25rem;display:flex;gap:.75rem;align-items:center;justify-content:space-between;">
+    <span style="font-size:.9rem;color:#22293A;">{{ __('Install LoveConnect — faster, works offline, one tap away.') }}</span>
+    <span style="display:flex;gap:.5rem;">
+        <button data-lc-install type="button" style="background:#E4293F;color:#fff;border:0;border-radius:999px;padding:.55rem 1.15rem;font-weight:600;cursor:pointer;">{{ __('Install') }}</button>
+        <button data-lc-install data-lc-install-dismiss type="button" style="background:transparent;color:#555b6b;border:0;padding:.55rem .75rem;cursor:pointer;">{{ __('Later') }}</button>
+    </span>
+</div>
+<div id="lc-update-prompt" hidden style="position:fixed;left:1rem;right:1rem;top:1rem;z-index:60;background:#22293A;color:#fff;border-radius:12px;padding:.75rem 1rem;text-align:center;font-size:.9rem;cursor:pointer;" data-lc-update-apply>
+    {{ __('A new version of LoveConnect is available — tap to update.') }}
+</div>
 </body>
 </html>

@@ -96,8 +96,65 @@
 - `F-SLA` — SLA & Support (§92) (20 items)
 - `F-FIN` — Final Compliance & Safety Checklist (§93) (30 items)
 - `F-GO` — Launch & Go-Live (§94) (30 items)
+- `F-SEO2` — Technical SEO Foundations (§95) (50 items)
+- `F-SEO3` — On-Page SEO (§96) (40 items)
+- `F-SEO4` — Content SEO & Programmatic Landing Pages (§97) (30 items)
+- `F-SEO5` — Blog & Content Marketing (§98) (30 items)
+- `F-CONTENT` — Content Strategy (§99) (30 items)
+- `F-SEO6` — International SEO (§100) (20 items)
+- `F-SEO7` — Analytics & Search Console (§101) (30 items)
+- `F-PERF2` — Server & Infra Performance (§102) (20 items)
+- `F-PERF3` — Database Performance (§103) (20 items)
+- `F-PERF4` — Application Cache (§104) (15 items)
+- `F-PERF5` — Frontend Performance (§105) (30 items)
+- `F-PERF6` — Image & Media Performance (§106) (20 items)
+- `F-PERF7` — Chat & Realtime Performance (§107) (20 items)
+- `F-PERF8` — Search Performance (§108) (20 items)
+- `F-PERF9` — Background Jobs & Queue Performance (§109) (20 items)
+- `F-PERF10` — API Performance (§110) (20 items)
+- `F-PERF11` — Load & Capacity Testing (§111) (20 items)
+- `F-PERF12` — Uptime & Reliability (§112) (15 items)
+- `F-PERF13` — Observability Stack (§113) (20 items)
+- `F-MKT` — Acquisition Channels (§114) (30 items)
+- `F-MKT2` — Landing Page & Funnel (§115) (30 items)
+- `F-MKT3` — Email Marketing (§116) (30 items)
+- `F-MKT4` — SMS & Push Marketing (§117) (20 items)
+- `F-MKT5` — Referral & Virality (§118) (30 items)
+- `F-MKT6` — Affiliate & Partnerships (§119) (20 items)
+- `F-MKT7` — Social Media Integration (§120) (20 items)
+- `F-MKT8` — Conversion Optimization (§121) (30 items)
+- `F-MKT9` — PR & Reputation (§122) (30 items)
+- `F-MKT10` — Pricing Strategy & Testing (§123) (20 items)
+- `F-GROW2` — Growth Loops (§124) (20 items)
+- `F-GROW3` — Onboarding Growth (§125) (20 items)
+- `F-GROW4` — Retention & Engagement (§126) (30 items)
+- `F-GROW5` — Community Features (§127) (30 items)
+- `F-GROW6` — Gamification & Rewards (§128) (20 items)
+- `F-GROW7` — Content & Growth Experiments (§129) (20 items)
+- `F-GROW8` — Paid Media Ops (§130) (20 items)
+- `F-GROW9` — Market Expansion Playbook (§131) (20 items)
+- `F-GROW10` — Trust-Based Marketing Assets (§132) (30 items)
+- `F-PWA` — PWA Foundations (§133) (30 items)
+- `F-PWA2` — Service Worker (§134) (30 items)
+- `F-PWA3` — PWA Performance (§135) (20 items)
+- `F-PWA4` — Mobile App Wrappers (§136) (20 items)
+- `F-PWA5` — Mobile UX Essentials (§137) (30 items)
+- `F-PWA6` — Device & Sync (§138) (20 items)
+- `F-PWA7` — Push Notification Deep (§139) (20 items)
+- `F-PWA8` — Native-Feel Enhancements (§140) (20 items)
+- `F-PWA9` — Offline Mode Deep (§141) (20 items)
+- `F-PWA10` — App-Store Assets & ASO (§142) (20 items)
+- `F-DIFF` — Unique Differentiators (§143) (50 items)
+- `F-DIFF2` — Trust Sales Page (§144) (30 items)
+- `F-DIFF3` — Onboarding Trust Proof (§145) (20 items)
+- `F-DIFF4` — Localization for Inclusivity (§146) (20 items)
+- `F-DIFF5` — Premium Feature Edge (§147) (20 items)
+- `F-DIFF6` — Mobile-First PWA Edge (§148) (20 items)
+- `F-DIFF7` — Safety-First Positioning (§149) (20 items)
+- `F-DIFF8` — Competitive Monitoring (§150) (20 items)
+- `F-DIFF9` — Final Launch Playbook (§151) (30 items)
 
-**Total: 8113 testable features.**
+**Total: 9513 testable features.**
 
 ## F-INS — Installer Wizard
 
@@ -8484,4 +8541,1575 @@
 - [ ] **F-GO-028** — Fraud team trained — acceptance: launch step verified against the go-live checklist and signed off
 - [ ] **F-GO-029** — Go-live checklist signed — acceptance: launch step verified against the go-live checklist and signed off
 - [ ] **F-GO-030** — Soft launch → public launch plan — acceptance: launch step verified against the go-live checklist and signed off
+
+## F-SEO2 — Technical SEO Foundations (§95)
+
+- [ ] **F-SEO2-001** — Server-rendered HTML for all public pages (no JS-only content) — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-002** — Canonical URL on every page — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-003** — Self-referencing canonicals on paginated pages — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-004** — rel=prev/next on paginated listings — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-005** — Meta title 50–60 char enforced with CMS warning — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-006** — Meta description 140–160 char enforced with CMS warning — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-007** — Unique meta title per page template — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-008** — Unique meta description per page template — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-009** — Open Graph title per page — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-010** — Open Graph description per page — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-011** — Open Graph image 1200×630 auto-generated — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-012** — Open Graph type per page — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-013** — Open Graph locale EN/SW — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-014** — Twitter card summary_large_image — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-015** — Twitter title/description/image per page — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-016** — HTML lang attribute per locale — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-017** — hreflang EN alternate — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-018** — hreflang SW alternate — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-019** — hreflang x-default — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-020** — Sitemap.xml auto-generated — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-021** — Sitemap index for large sites — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-022** — Sitemap news variant (blog) — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-023** — Sitemap image variant — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-024** — Sitemap video variant — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-025** — Sitemap lastmod accurate — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-026** — Sitemap priorities set — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-027** — Sitemap change frequency set — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-028** — robots.txt configurable via admin — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-029** — robots.txt disallows private routes — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-030** — robots.txt sitemap reference — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-031** — Noindex on private pages — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-032** — Noindex on search-result pages — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-033** — Noindex on thin content pages — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-034** — X-Robots-Tag headers where needed — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-035** — 301 redirect manager UI — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-036** — 302 temp redirect manager UI — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-037** — Redirect import CSV — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-038** — Redirect export CSV — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-039** — Redirect chain detection — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-040** — Redirect loop detection — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-041** — 404 log with frequency — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-042** — 404 → 301 suggestion engine (rule-based) — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-043** — Broken internal link scanner — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-044** — Broken external link scanner (optional) — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-045** — Trailing-slash canonicalization — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-046** — WWW vs non-WWW canonicalization — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-047** — HTTP → HTTPS canonicalization — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-048** — Uppercase → lowercase URL redirect — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-049** — URL parameter canonicalization — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+- [ ] **F-SEO2-050** — Clean URL slugs for all content — acceptance: technical SEO requirement implemented and verifiable in page source or response headers
+
+## F-SEO3 — On-Page SEO (§96)
+
+- [ ] **F-SEO3-001** — Single H1 per page — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-002** — Logical H2–H6 hierarchy — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-003** — Keyword in H1 for landing pages — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-004** — Keyword in first 100 words — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-005** — Semantic HTML5 landmarks — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-006** — Descriptive anchor text — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-007** — Internal linking strategy per page — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-008** — Contextual internal links in blog — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-009** — Related-posts module — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-010** — Related-FAQs module — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-011** — Breadcrumb navigation — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-012** — BreadcrumbList schema — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-013** — Table of contents on long posts — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-014** — Jump links with IDs — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-015** — Image alt text required on upload — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-016** — Image alt text editable — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-017** — Image filename descriptive — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-018** — Image lazy loading — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-019** — Image width/height attributes — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-020** — Image responsive srcset — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-021** — Image next-gen formats — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-022** — Image CDN URLs — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-023** — Video schema markup — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-024** — Article schema markup — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-025** — BlogPosting schema markup — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-026** — FAQPage schema markup — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-027** — HowTo schema markup — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-028** — Organization schema markup — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-029** — WebSite schema markup — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-030** — WebPage schema markup — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-031** — Person schema markup (team) — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-032** — LocalBusiness schema (if applicable) — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-033** — Product schema (packages) — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-034** — Offer schema (pricing) — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-035** — AggregateRating schema (testimonials) — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-036** — Review schema (testimonials) — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-037** — SoftwareApplication schema — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-038** — SiteNavigationElement schema — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-039** — Speakable schema (voice search) — acceptance: on-page markup present and validated (rich-results friendly)
+- [ ] **F-SEO3-040** — Paywall schema (for premium preview) — acceptance: on-page markup present and validated (rich-results friendly)
+
+## F-SEO4 — Content SEO & Programmatic Landing Pages (§97)
+
+- [ ] **F-SEO4-001** — Country landing pages (Kenya, US, UK, CA, AU, AE…) — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-002** — City landing pages (Nairobi, Mombasa, London, Toronto…) — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-003** — "Kenyan singles in {city}" programmatic pages — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-004** — "African dating in {country}" programmatic pages — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-005** — "{Country} singles in Kenya" programmatic pages — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-006** — Diaspora landing per country — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-007** — Diaspora landing per city — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-008** — Intent-based landing pages (serious, marriage, friendship) — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-009** — Orientation-based landing pages (all inclusive) — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-010** — Age-group landing pages (30+, 40+, 50+) — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-011** — Language landing pages EN — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-012** — Language landing pages SW — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-013** — Programmatic page template with dynamic H1 — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-014** — Programmatic page template with dynamic meta — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-015** — Programmatic page template with dynamic content — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-016** — Programmatic page quality gate (min unique content) — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-017** — Programmatic page noindex threshold — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-018** — Programmatic page sitemap inclusion rules — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-019** — Landing page A/B test framework — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-020** — Landing page CTA variants — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-021** — Landing page hero variants — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-022** — Landing page social proof blocks — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-023** — Landing page verified-member counter — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-024** — Landing page scam-protection banner — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-025** — Landing page testimonial carousel — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-026** — Landing page FAQ accordion — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-027** — Landing page pricing preview — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-028** — Landing page final CTA — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-029** — Landing page exit-intent capture — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+- [ ] **F-SEO4-030** — Landing page UTM passthrough — acceptance: programmatic page generated with quality gate, dynamic meta and sitemap rules
+
+## F-SEO5 — Blog & Content Marketing (§98)
+
+- [ ] **F-SEO5-001** — Blog CMS with rich editor — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-002** — Draft/publish workflow — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-003** — Scheduled publishing — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-004** — Author profiles with bios — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-005** — Author schema on posts — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-006** — Categories with SEO fields — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-007** — Tags with SEO fields — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-008** — Category archive pages — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-009** — Tag archive pages — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-010** — Author archive pages — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-011** — Monthly archive pages — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-012** — Blog search — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-013** — Blog RSS feed — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-014** — Blog Atom feed — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-015** — Blog JSON feed — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-016** — Featured images — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-017** — Inline images with captions — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-018** — Embedded video support — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-019** — Embedded social posts — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-020** — Code block support — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-021** — Table support — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-022** — Callout block — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-023** — CTA block — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-024** — Newsletter signup block — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-025** — Related-posts block — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-026** — Reading-time display — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-027** — Share buttons — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-028** — Copy-link button — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-029** — Print-friendly view — acceptance: blog feature works in the CMS with SEO fields and accessible output
+- [ ] **F-SEO5-030** — Comments (moderated, optional) — acceptance: blog feature works in the CMS with SEO fields and accessible output
+
+## F-CONTENT — Content Strategy (§99)
+
+- [ ] **F-CONTENT-001** — Content calendar admin — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-002** — Editorial workflow (idea → draft → review → publish) — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-003** — Content briefs module — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-004** — Keyword tracking per article — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-005** — SERP snapshot storage — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-006** — Content refresh reminders — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-007** — Content decay alerts — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-008** — Internal-link suggestions — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-009** — Top-performing content dashboard — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-010** — Traffic-source breakdown per post — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-011** — Conversion tracking per post — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-012** — Content pillar pages — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-013** — Topic cluster mapping — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-014** — Glossary page with schema — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-015** — Long-form guides — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-016** — Comparison pages (TrustHeart vs X) — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-017** — Alternative pages ("best X alternative") — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-018** — "How to" guides — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-019** — Safety guides — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-020** — Scam-awareness guides — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-021** — Diaspora dating guides per country — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-022** — Kenya dating guides — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-023** — Success-story interviews — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-024** — Video content embeds — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-025** — Podcast page — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-026** — Press kit page — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-027** — Brand assets page — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-028** — Media mentions page — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-029** — Founder story page — acceptance: content-ops workflow implemented in admin with tracking and reminders
+- [ ] **F-CONTENT-030** — Trust & safety blog category — acceptance: content-ops workflow implemented in admin with tracking and reminders
+
+## F-SEO6 — International SEO (§100)
+
+- [ ] **F-SEO6-001** — Subdirectory locale (/en, /sw) — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-002** — Locale-aware hreflang — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-003** — Locale-aware sitemaps — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-004** — Locale-aware canonicals — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-005** — Locale-aware OG tags — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-006** — Locale-aware JSON-LD — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-007** — Locale-aware URL slugs (translatable) — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-008** — Locale-specific landing pages — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-009** — Locale-specific blog content — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-010** — Locale-specific meta descriptions — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-011** — Locale-specific image alts — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-012** — Locale auto-detect with override — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-013** — Country geo-targeting hints — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-014** — Currency-aware price snippets — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-015** — Localized structured data — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-016** — Localized FAQ content — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-017** — Localized testimonials — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-018** — Localized trust signals — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-019** — Localized phone/address — acceptance: locale-aware SEO behaviour verified for EN and SW
+- [ ] **F-SEO6-020** — Localized social profiles — acceptance: locale-aware SEO behaviour verified for EN and SW
+
+## F-SEO7 — Analytics & Search Console (§101)
+
+- [ ] **F-SEO7-001** — Google Search Console verification — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-002** — Bing Webmaster verification — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-003** — Yandex Webmaster verification — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-004** — Baidu verification (opt) — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-005** — GSC data import (pages, queries, clicks) — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-006** — Query-position dashboard — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-007** — CTR analysis per query — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-008** — Impression-share tracking — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-009** — Index-coverage monitoring — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-010** — Crawl-error monitoring — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-011** — Core Web Vitals field data — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-012** — Core Web Vitals lab data — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-013** — Mobile-usability monitor — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-014** — Structured-data validation monitor — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-015** — Manual-action alerts — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-016** — Security-issue alerts — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-017** — Search-console API key management — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-018** — Self-hosted analytics — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-019** — Plausible/Fathom-compatible script — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-020** — GA4 optional integration — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-021** — UTM builder tool — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-022** — Campaign tracking dashboard — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-023** — Attribution model (first/last) — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-024** — Conversion goals setup — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-025** — Funnel visualization — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-026** — Landing-page performance report — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-027** — Referrer report — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-028** — Device report — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-029** — Country report — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+- [ ] **F-SEO7-030** — Language report — acceptance: integration or dashboard configured with privacy-respecting, consent-gated tracking
+
+## F-PERF2 — Server & Infra Performance (§102)
+
+- [ ] **F-PERF2-001** — PHP 8.2+ enforced — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-002** — Opcache enabled — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-003** — JIT enabled where available — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-004** — Composer autoload optimized (--optimize-autoloader) — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-005** — Laravel config cache — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-006** — Laravel route cache — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-007** — Laravel view cache — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-008** — Laravel event cache — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-009** — Laravel optimize command in deploy — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-010** — Redis for cache — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-011** — Redis for sessions — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-012** — Redis for queues — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-013** — Memcached optional — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-014** — APCu optional — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-015** — HTTP/2 enabled — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-016** — HTTP/3 optional — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-017** — Brotli compression — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-018** — Gzip fallback — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-019** — Keep-alive tuned — acceptance: server config documented and verified in the deploy checklist
+- [ ] **F-PERF2-020** — TCP fast open (if available) — acceptance: server config documented and verified in the deploy checklist
+
+## F-PERF3 — Database Performance (§103)
+
+- [ ] **F-PERF3-001** — MariaDB tuned config — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-002** — InnoDB buffer pool sized — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-003** — Query cache disabled (MariaDB 10.4+) — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-004** — Slow query log enabled — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-005** — Slow query analysis report — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-006** — Missing index suggestions — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-007** — Composite indexes for common filters — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-008** — Covering indexes for search — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-009** — FULLTEXT index on profiles — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-010** — FULLTEXT index on blog — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-011** — FULLTEXT index on messages (opt) — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-012** — Spatial index for geo — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-013** — Eager loading enforced in code review — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-014** — N+1 detection in CI — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-015** — Chunked exports — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-016** — Cursor pagination — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-017** — Read replicas (optional) — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-018** — Connection pooling — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-019** — Prepared statements — acceptance: database optimisation applied and evidenced in query review
+- [ ] **F-PERF3-020** — Transaction boundaries reviewed — acceptance: database optimisation applied and evidenced in query review
+
+## F-PERF4 — Application Cache (§104)
+
+- [ ] **F-PERF4-001** — Route-level cache tags — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+- [ ] **F-PERF4-002** — View fragment caching — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+- [ ] **F-PERF4-003** — Model caching — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+- [ ] **F-PERF4-004** — Query-result caching — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+- [ ] **F-PERF4-005** — Cache invalidation on model events — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+- [ ] **F-PERF4-006** — Cache warm-up job — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+- [ ] **F-PERF4-007** — Cache key namespacing — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+- [ ] **F-PERF4-008** — Cache TTL per type — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+- [ ] **F-PERF4-009** — Stale-while-revalidate pattern — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+- [ ] **F-PERF4-010** — Cache stampede protection — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+- [ ] **F-PERF4-011** — Cache hit ratio monitor — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+- [ ] **F-PERF4-012** — Cache size monitor — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+- [ ] **F-PERF4-013** — Cache clear CLI command — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+- [ ] **F-PERF4-014** — Cache clear admin button — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+- [ ] **F-PERF4-015** — Cache warm after deploy — acceptance: cache behaviour implemented with TTL, invalidation and stampede protection tested
+
+## F-PERF5 — Frontend Performance (§105)
+
+- [ ] **F-PERF5-001** — Critical CSS inlined — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-002** — Non-critical CSS deferred — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-003** — JS deferred — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-004** — JS async where possible — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-005** — Code splitting — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-006** — Lazy-load routes — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-007** — Bundle analyzer in CI — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-008** — Tree-shaking — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-009** — Font subsetting — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-010** — Font preload — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-011** — Font-display swap — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-012** — System-font fallback stack — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-013** — Icon sprite — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-014** — SVG optimized — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-015** — LCP image preload — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-016** — LCP < 2.5s target — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-017** — CLS < 0.1 target — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-018** — INP < 200ms target — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-019** — TBT < 200ms target — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-020** — Lighthouse CI in pipeline — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-021** — WebPageTest integration — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-022** — RUM beacon self-hosted — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-023** — RUM dashboard — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-024** — Slow-page alerts — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-025** — Regression detection — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-026** — Third-party script budget — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-027** — Third-party script deferral — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-028** — Service worker precache (PWA) — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-029** — Service worker runtime cache (PWA) — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+- [ ] **F-PERF5-030** — Offline fallback page (PWA) — acceptance: frontend performance target met in Lighthouse CI with budget enforcement
+
+## F-PERF6 — Image & Media Performance (§106)
+
+- [ ] **F-PERF6-001** — CDN for images — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-002** — WebP auto-generation — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-003** — AVIF auto-generation — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-004** — Responsive srcset — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-005** — <picture> with format fallbacks — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-006** — Blur-up placeholders (LQIP) — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-007** — Dominant-color placeholder — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-008** — Lazy-load below fold — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-009** — Eager-load above fold — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-010** — Image CDN transform on-the-fly — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-011** — Image CDN signed URLs — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-012** — Image CDN purge on delete — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-013** — Avatar size variants — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-014** — Thumbnail variants — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-015** — Video streaming (HLS/DASH) optional — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-016** — Video poster generation — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-017** — Audio streaming — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-018** — Compression level tuned — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-019** — EXIF strip before upload to CDN — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+- [ ] **F-PERF6-020** — Media storage lifecycle policy — acceptance: media pipeline optimisation applied on upload or delivery with metrics
+
+## F-PERF7 — Chat & Realtime Performance (§107)
+
+- [ ] **F-PERF7-001** — Reverb horizontal scaling docs — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-002** — Redis pub/sub for Reverb — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-003** — Message fanout optimization — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-004** — Channel authorization caching — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-005** — Presence batching — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-006** — Chat history pagination — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-007** — Cursor-based pagination — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-008** — Message compression — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-009** — Websocket connection pooling — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-010** — Websocket reconnect exponential backoff — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-011** — Websocket message-size limit — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-012** — Websocket rate limit — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-013** — Websocket auth token TTL — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-014** — Fallback to long-polling — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-015** — Fallback to AJAX polling — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-016** — Chat read-receipt batching — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-017** — Typing-indicator throttling — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-018** — Presence throttle — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-019** — Chat-list virtual scroll — acceptance: realtime performance target met under the chat load test
+- [ ] **F-PERF7-020** — Large-thread performance test — acceptance: realtime performance target met under the chat load test
+
+## F-PERF8 — Search Performance (§108)
+
+- [ ] **F-PERF8-001** — Search query cache — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-002** — Debounced search input — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-003** — Autocomplete suggestion cache — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-004** — Geo-distance precomputation (grid) — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-005** — Filter-facet counts cached — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-006** — Search result pagination cursors — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-007** — Search under load test 1000 RPS — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-008** — Search explain-plan review — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-009** — Search stop-words list EN — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-010** — Search stop-words list SW — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-011** — Search stemming EN/SW — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-012** — Search synonym mapping — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-013** — Search typo tolerance — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-014** — Search result-blending rules — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-015** — Search zero-result fallback — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-016** — Search rate limit per user — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-017** — Search rate limit per IP — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-018** — Search slow-query log — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-019** — Search index rebuild job — acceptance: search performance target met with caching, limits and language handling
+- [ ] **F-PERF8-020** — Search index health check — acceptance: search performance target met with caching, limits and language handling
+
+## F-PERF9 — Background Jobs & Queue Performance (§109)
+
+- [ ] **F-PERF9-001** — Queue worker pool sized — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-002** — Separate queues per job type — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-003** — Priority queues (OTP > marketing) — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-004** — Job batching — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-005** — Job chunking — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-006** — Job timeouts — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-007** — Job retries with backoff — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-008** — Job failure alerts — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-009** — Failed-job dead-letter store — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-010** — Failed-job bulk retry — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-011** — Job metrics dashboard — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-012** — Queue backlog alerts — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-013** — Queue draining on deploy — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-014** — Graceful worker shutdown — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-015** — Horizon (or equivalent) monitoring — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-016** — Scheduled-task monitoring — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-017** — Overlapping-job prevention — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-018** — Job idempotency keys — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-019** — Job payload size limits — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+- [ ] **F-PERF9-020** — Job encryption where needed — acceptance: queue behaviour verified: priority, retries with backoff, alerts and dead-letter store
+
+## F-PERF10 — API Performance (§110)
+
+- [ ] **F-PERF10-001** — API response caching — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-002** — ETag support — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-003** — If-None-Match handling — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-004** — Last-Modified headers — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-005** — Gzip/Brotli response — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-006** — JSON field pruning — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-007** — API pagination defaults — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-008** — API rate-limit headers — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-009** — API versioning — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-010** — API deprecation headers — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-011** — API docs (OpenAPI) — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-012** — API test suite — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-013** — API load test — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-014** — API stress test — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-015** — API error budget — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-016** — API SLA — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-017** — API slow-endpoint alert — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-018** — API request tracing — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-019** — API response compression — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+- [ ] **F-PERF10-020** — API connection reuse — acceptance: API behaviour verified: caching, conditional headers, versioning and SLA
+
+## F-PERF11 — Load & Capacity Testing (§111)
+
+- [ ] **F-PERF11-001** — k6 smoke test — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-002** — k6 load test 1000 VU — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-003** — k6 stress test — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-004** — k6 soak test 1h — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-005** — k6 spike test — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-006** — Test against staging — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-007** — Test reports archived — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-008** — Test regressions tracked — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-009** — Database bottleneck analysis — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-010** — Redis bottleneck analysis — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-011** — Websocket bottleneck analysis — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-012** — CDN hit-ratio report — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-013** — Capacity forecast — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-014** — Capacity-plan doc — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-015** — Autoscale plan (if VPS) — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-016** — CDN origin offload — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-017** — Static asset long-cache — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-018** — Varnish/Reverse-proxy option — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-019** — HTTP cache headers audit — acceptance: load-test scenario run against staging with report archived
+- [ ] **F-PERF11-020** — Performance regression gate in CI — acceptance: load-test scenario run against staging with report archived
+
+## F-PERF12 — Uptime & Reliability (§112)
+
+- [ ] **F-PERF12-001** — External uptime monitor — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+- [ ] **F-PERF12-002** — Per-region uptime checks — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+- [ ] **F-PERF12-003** — SSL expiry monitor — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+- [ ] **F-PERF12-004** — Domain expiry monitor — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+- [ ] **F-PERF12-005** — DNS monitor — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+- [ ] **F-PERF12-006** — CDN status monitor — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+- [ ] **F-PERF12-007** — Provider status monitor — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+- [ ] **F-PERF12-008** — Incident banner toggle — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+- [ ] **F-PERF12-009** — Public status page (opt) — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+- [ ] **F-PERF12-010** — Status-page auto-update — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+- [ ] **F-PERF12-011** — Postmortem template — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+- [ ] **F-PERF12-012** — SLO definitions — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+- [ ] **F-PERF12-013** — Error budget tracking — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+- [ ] **F-PERF12-014** — SLO dashboard — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+- [ ] **F-PERF12-015** — SLO breach alert — acceptance: monitor in place with alerting, SLO definition and error-budget tracking
+
+## F-PERF13 — Observability Stack (§113)
+
+- [ ] **F-PERF13-001** — Structured JSON logs — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-002** — Log correlation ID per request — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-003** — Log-level config per env — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-004** — Sensitive-field redaction — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-005** — Distributed tracing (opt) — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-006** — APM integration (opt) — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-007** — Sentry integration — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-008** — Sentry release tracking — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-009** — Source-map upload — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-010** — Metric export (Prometheus-compatible) — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-011** — Custom business metrics — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-012** — Dashboard per module — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-013** — Alerting rules — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-014** — Alert routing (email/Slack/SMS) — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-015** — Alert fatigue review — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-016** — Log retention tiers — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-017** — Log archive to cold storage — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-018** — Trace sampling config — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-019** — PII-safe tracing — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+- [ ] **F-PERF13-020** — On-call runbook links in alerts — acceptance: observability signal shipped with PII redaction, retention tiers and alert routing
+
+## F-MKT — Acquisition Channels (§114)
+
+- [ ] **F-MKT-001** — SEO organic (see §95–§101) — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-002** — Google Ads integration ready — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-003** — Meta Ads integration ready — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-004** — TikTok Ads integration ready — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-005** — X (Twitter) Ads ready — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-006** — LinkedIn Ads ready — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-007** — YouTube Ads ready — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-008** — Snapchat Ads ready — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-009** — Apple Search Ads ready — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-010** — Google Play Ads ready — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-011** — Pinterest Ads ready — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-012** — Reddit Ads ready — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-013** — Quora Ads ready — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-014** — Bing Ads ready — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-015** — Influencer campaign tracking — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-016** — Affiliate network integration — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-017** — Referral program — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-018** — Creator program — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-019** — PR outreach tracker — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-020** — Podcast sponsorship tracker — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-021** — Content partnership tracker — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-022** — Cross-promotion tracker — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-023** — Community partnerships (diaspora orgs, Kenyan associations) — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-024** — Church/community outreach module — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-025** — University outreach module — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-026** — Radio partnership tracker — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-027** — TV partnership tracker — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-028** — Billboard/offline campaign tracker — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-029** — Event sponsorship tracker — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+- [ ] **F-MKT-030** — QR-code campaign tracker — acceptance: channel tracker configured with UTM attribution and consent-gated analytics
+
+## F-MKT2 — Landing Page & Funnel (§115)
+
+- [ ] **F-MKT2-001** — High-converting landing page template — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-002** — Hero with verified badge proof — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-003** — Social-proof counter (verified members) — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-004** — Video explainer above fold — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-005** — Trust badges above fold — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-006** — Benefit-led headline — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-007** — Pain-point sub-headline — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-008** — Three-benefit grid — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-009** — How-it-works 3-step — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-010** — Testimonials section — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-011** — Success stories carousel — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-012** — Pricing preview — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-013** — FAQ section — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-014** — Sticky CTA bar — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-015** — Exit-intent capture — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-016** — Scroll-progress CTA — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-017** — Countdown offer (optional) — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-018** — Mobile-first hero — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-019** — Low-friction signup (email or phone) — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-020** — Friction-removed signup (no card) — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-021** — Progressive-profiling form — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-022** — Signup social-proof toast — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-023** — Signup trust microcopy — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-024** — Signup success micro-animation — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-025** — First-step reward preview — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-026** — A/B test variants infrastructure — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-027** — Multivariate test infrastructure — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-028** — Personalization by country — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-029** — Personalization by referrer — acceptance: funnel element implemented on the landing template and A/B-testable
+- [ ] **F-MKT2-030** — Personalization by device — acceptance: funnel element implemented on the landing template and A/B-testable
+
+## F-MKT3 — Email Marketing (§116)
+
+- [ ] **F-MKT3-001** — Newsletter signup (footer) — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-002** — Newsletter signup (popup) — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-003** — Newsletter signup (landing) — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-004** — Newsletter signup (exit-intent) — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-005** — Double opt-in — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-006** — Single opt-in (configurable) — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-007** — Welcome email sequence — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-008** — Onboarding sequence (see §75) — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-009** — Re-engagement sequence — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-010** — Win-back sequence — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-011** — Newsletter templates — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-012** — Newsletter CMS — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-013** — Newsletter send scheduler — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-014** — Newsletter A/B subject test — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-015** — Newsletter A/B body test — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-016** — Newsletter performance report — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-017** — Newsletter unsubscribe handling — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-018** — Newsletter suppression list — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-019** — Newsletter spam-score check — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-020** — Newsletter SPF/DKIM/DMARC — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-021** — Newsletter seed-list testing — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-022** — Newsletter inbox-placement monitor — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-023** — Broadcast audience segmentation — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-024** — Dynamic content by country — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-025** — Dynamic content by currency — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-026** — Dynamic content by language — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-027** — Dynamic content by behavior — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-028** — Triggered emails (behavior-based) — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-029** — Transactional email priority — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+- [ ] **F-MKT3-030** — Email preference center — acceptance: email-marketing behaviour implemented with consent, unsubscribe and deliverability compliance
+
+## F-MKT4 — SMS & Push Marketing (§117)
+
+- [ ] **F-MKT4-001** — SMS opt-in flow — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-002** — SMS double opt-in (Kenya compliance) — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-003** — SMS promo templates — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-004** — SMS campaign scheduler — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-005** — SMS audience segmentation — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-006** — SMS frequency cap — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-007** — SMS quiet hours — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-008** — SMS STOP handling — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-009** — SMS HELP handling — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-010** — SMS delivery reports — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-011** — Push opt-in flow (PWA) — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-012** — Push campaign scheduler — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-013** — Push audience segmentation — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-014** — Push frequency cap — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-015** — Push quiet hours — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-016** — Push rich content — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-017** — Push deep links — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-018** — Push A/B test — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-019** — Push performance report — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+- [ ] **F-MKT4-020** — Web push permission prompt UX — acceptance: campaign behaviour implemented with opt-in, quiet hours, frequency caps and STOP handling
+
+## F-MKT5 — Referral & Virality (§118)
+
+- [ ] **F-MKT5-001** — Referral link generator — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-002** — Referral code personalization — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-003** — Referral landing page — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-004** — Referral attribution (30-day cookie) — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-005** — Referral reward tiers — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-006** — Referral reward: credits — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-007** — Referral reward: premium days — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-008** — Referral reward: cash (if allowed) — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-009** — Referral reward: charity donation (opt) — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-010** — Referral tracking dashboard for user — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-011** — Referral leaderboard — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-012** — Referral fraud prevention — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-013** — Self-referral block — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-014** — Same-device block — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-015** — Same-IP block — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-016** — Referral email template — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-017** — Referral SMS template — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-018** — Referral WhatsApp template — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-019** — Referral share card image — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-020** — Referral QR code — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-021** — Invite-contacts importer (opt) — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-022** — Invite-contacts privacy notice — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-023** — Invite-contacts opt-in — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-024** — Referral program terms page — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-025** — Referral program FAQ — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-026** — Ambassador program — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-027** — Ambassador dashboard — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-028** — Ambassador content kit — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-029** — Ambassador performance report — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+- [ ] **F-MKT5-030** — Ambassador commission tracking — acceptance: referral behaviour implemented with fraud prevention, terms and tracked rewards
+
+## F-MKT6 — Affiliate & Partnerships (§119)
+
+- [ ] **F-MKT6-001** — Affiliate signup flow — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-002** — Affiliate unique links — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-003** — Affiliate dashboard — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-004** — Affiliate conversion tracking — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-005** — Affiliate commission rules — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-006** — Affiliate payout schedule — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-007** — Affiliate payout methods — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-008** — Affiliate payout tax forms — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-009** — Affiliate terms page — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-010** — Affiliate marketing assets — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-011** — Affiliate fraud detection — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-012** — Affiliate cookie duration — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-013** — Affiliate sub-IDs — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-014** — Affiliate coupon codes — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-015** — Affiliate performance report — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-016** — Affiliate leaderboard — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-017** — Partner integration (diaspora orgs) — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-018** — Partner-branded landing pages — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-019** — Partner QR codes — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+- [ ] **F-MKT6-020** — Partner revenue-share report — acceptance: affiliate/partner behaviour implemented with tracked conversions and payouts
+
+## F-MKT7 — Social Media Integration (§120)
+
+- [ ] **F-MKT7-001** — Share buttons for profiles — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-002** — Share buttons for blog posts — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-003** — Share buttons for success stories — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-004** — OG image generator per page — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-005** — Twitter card auto-tagging — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-006** — Facebook pixel — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-007** — TikTok pixel — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-008** — LinkedIn insight tag — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-009** — Pinterest tag — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-010** — Snapchat pixel — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-011** — X pixel — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-012** — Google Tag Manager — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-013** — Conversion API (Meta) — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-014** — Conversion API (TikTok) — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-015** — Hashtag strategy doc — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-016** — Social content calendar — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-017** — Social post scheduler — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-018** — Social analytics dashboard — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-019** — User-generated content gallery — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+- [ ] **F-MKT7-020** — Social login (see F-AUTH-006…8) — acceptance: social integration consent-gated, deferred-loaded and never blocks core flows
+
+## F-MKT8 — Conversion Optimization (§121)
+
+- [ ] **F-MKT8-001** — Funnel analytics — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-002** — Drop-off analysis — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-003** — Heatmap integration (Clarity/Hotjar) — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-004** — Session recording (consent) — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-005** — A/B testing framework — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-006** — Multivariate testing — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-007** — Feature flags as experiments — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-008** — Experiment statistical significance — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-009** — Experiment reporting — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-010** — Experiment velocity tracker — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-011** — Personalized CTA by segment — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-012** — Personalized hero by country — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-013** — Personalized pricing display — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-014** — Personalized onboarding — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-015** — Exit-intent offer — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-016** — Cart-abandonment email — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-017** — Cart-abandonment SMS — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-018** — Cart-abandonment push — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-019** — Upsell after checkout — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-020** — Cross-sell in chat — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-021** — Downgrade save offer — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-022** — Cancellation save offer — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-023** — Churn-prediction playbook — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-024** — Trial-to-paid conversion tracking — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-025** — Free-to-premium conversion tracking — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-026** — Coupon-driven conversion tracking — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-027** — Referral-driven conversion tracking — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-028** — Landing-page conversion tracking — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-029** — Signup-step conversion tracking — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+- [ ] **F-MKT8-030** — Verification-completion tracking — acceptance: optimisation experiment instrumented with conversion tracking and significance testing
+
+## F-MKT9 — PR & Reputation (§122)
+
+- [ ] **F-MKT9-001** — Press kit page — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-002** — Press release archive — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-003** — Media contact form — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-004** — Media mention tracking — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-005** — Founder bio page — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-006** — Founder interview media — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-007** — Company timeline — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-008** — Brand story page — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-009** — Awards page — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-010** — Trust certifications page — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-011** — Security certifications page — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-012** — Review-site monitoring (Trustpilot, etc.) — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-013** — Review-site response workflow — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-014** — Review-request automation — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-015** — NPS survey — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-016** — CSAT survey — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-017** — Churn survey — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-018** — Feature-request portal — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-019** — Public roadmap — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-020** — Changelog page — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-021** — Status page — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-022** — Public bug bounty page — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-023** — Transparency report — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-024** — Community guidelines outreach — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-025** — Influencer kit — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-026** — Creator brief templates — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-027** — Crisis communication plan — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-028** — Reputation monitoring tool — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-029** — Google Alerts setup guide — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+- [ ] **F-MKT9-030** — Social listening integration — acceptance: PR asset or workflow exists, is maintained, and is linked from the brand area
+
+## F-MKT10 — Pricing Strategy & Testing (§123)
+
+- [ ] **F-MKT10-001** — Pricing page A/B test — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-002** — Price-point testing — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-003** — Currency-localized pricing — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-004** — PPP-adjusted pricing per country — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-005** — Student pricing — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-006** — Senior pricing — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-007** — Annual discount — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-008** — Quarterly discount — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-009** — Bundle pricing — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-010** — Trial pricing — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-011** — Intro pricing — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-012** — Win-back pricing — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-013** — Loyalty pricing — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-014** — Enterprise pricing (partners) — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-015** — Refund policy — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-016** — Money-back guarantee page — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-017** — Price-comparison block — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-018** — Value-stack display — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-019** — Anchoring display — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+- [ ] **F-MKT10-020** — Decoy pricing option — acceptance: pricing tactic implemented, tested, transparent and policy-compliant (no dark patterns)
+
+## F-GROW2 — Growth Loops (§124)
+
+- [ ] **F-GROW2-001** — Referral loop — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-002** — Content loop (SEO → signup) — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-003** — Social loop (share → signup) — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-004** — Chat loop (invite to chat) — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-005** — Event loop (host events) — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-006** — Success-story loop (testimonials → signup) — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-007** — Ambassador loop — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-008** — Affiliate loop — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-009** — Creator loop — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-010** — Press loop — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-011** — Programmatic-SEO loop — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-012** — Programmatic-landing loop per city — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-013** — Programmatic-landing loop per country — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-014** — Programmatic-landing loop per language — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-015** — Notification loop (re-engagement) — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-016** — Email loop (digest) — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-017** — Push loop (daily matches) — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-018** — SMS loop (VIP alerts) — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-019** — Paid-loop tracking — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+- [ ] **F-GROW2-020** — Organic-loop tracking — acceptance: growth loop instrumented with tracking at each step and privacy-compliant
+
+## F-GROW3 — Onboarding Growth (§125)
+
+- [ ] **F-GROW3-001** — Welcome video — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-002** — Progress animations — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-003** — Micro-rewards per step — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-004** — Streak counter — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-005** — Daily login reward — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-006** — First-photo reward — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-007** — First-verification reward — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-008** — First-match reward — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-009** — First-message reward — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-010** — First-subscription discount — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-011** — Profile-completion checklist — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-012** — Profile-completion nudges — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-013** — Smart onboarding per country — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-014** — Smart onboarding per device — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-015** — Smart onboarding per referrer — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-016** — A/B onboarding variants — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-017** — Mobile-first onboarding — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-018** — One-tap onboarding (social login) — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-019** — Progressive onboarding — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+- [ ] **F-GROW3-020** — Onboarding SMS reminder — acceptance: onboarding growth feature lifts completion without dark patterns or fake engagement
+
+## F-GROW4 — Retention & Engagement (§126)
+
+- [ ] **F-GROW4-001** — Daily-match digest — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-002** — Weekly-match digest — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-003** — New-members email — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-004** — Online-now notification — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-005** — Profile-view notification — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-006** — Who-liked-you notification — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-007** — Re-engagement campaign Day 7 — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-008** — Re-engagement campaign Day 14 — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-009** — Re-engagement campaign Day 30 — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-010** — Re-engagement campaign Day 60 — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-011** — Win-back offer Day 30 — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-012** — Win-back offer Day 60 — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-013** — Reactivation email — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-014** — Reactivation SMS — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-015** — Reactivation push — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-016** — Birthday campaign — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-017** — Anniversary campaign — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-018** — Seasonal campaign (Valentine's) — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-019** — Seasonal campaign (Christmas) — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-020** — Seasonal campaign (New Year) — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-021** — Seasonal campaign (Ramadan) — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-022** — Seasonal campaign (Easter) — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-023** — Seasonal campaign (Kenyan holidays) — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-024** — Seasonal campaign (Diaspora holidays) — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-025** — Personalized recommendations email — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-026** — Personalized match digest — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-027** — Streak rewards — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-028** — Gamification badges — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-029** — Gamification levels — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+- [ ] **F-GROW4-030** — Gamification leaderboards (opt) — acceptance: retention campaign scheduled, consent-respecting and frequency-capped
+
+## F-GROW5 — Community Features (§127)
+
+- [ ] **F-GROW5-001** — Community forum (moderated) — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-002** — Forum categories — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-003** — Forum threads — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-004** — Forum moderation — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-005** — Forum spam filters — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-006** — Forum reputation system — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-007** — Forum badges — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-008** — Community guidelines enforcement — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-009** — Events listing — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-010** — Event detail page — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-011** — Event RSVP — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-012** — Event reminders — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-013** — Event check-in — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-014** — Virtual events (Zoom/Meet) — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-015** — In-person events (Kenya) — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-016** — In-person events (diaspora) — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-017** — Event safety rules — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-018** — Event feedback form — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-019** — Event photo gallery (consent) — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-020** — Event partner co-branding — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-021** — Groups module (opt) — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-022** — Group creation — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-023** — Group moderation — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-024** — Group invite — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-025** — Group discovery — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-026** — Group chat — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-027** — Group events — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-028** — Group analytics — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-029** — Group performance in feed — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+- [ ] **F-GROW5-030** — Group safety tools — acceptance: community feature moderated with safety tools and the same rule-first safety engine
+
+## F-GROW6 — Gamification & Rewards (§128)
+
+- [ ] **F-GROW6-001** — Points system — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-002** — Points per action — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-003** — Points redemption — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-004** — Levels system — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-005** — Level-up notifications — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-006** — Level rewards — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-007** — Badges system — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-008** — Badge types (verified, active, helpful, ambassador) — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-009** — Badge display on profile — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-010** — Badge filter — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-011** — Streaks (daily login) — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-012** — Streak rewards — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-013** — Missions/quests — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-014** — Mission progress — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-015** — Mission rewards — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-016** — Leaderboards (opt-in) — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-017** — Leaderboard anti-gaming — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-018** — Achievements — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-019** — Achievement sharing — acceptance: gamification feature fair, transparent and protected against gaming
+- [ ] **F-GROW6-020** — Reward terms page — acceptance: gamification feature fair, transparent and protected against gaming
+
+## F-GROW7 — Content & Growth Experiments (§129)
+
+- [ ] **F-GROW7-001** — Landing headline experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-002** — Hero image experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-003** — CTA copy experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-004** — Social-proof experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-005** — Pricing-copy experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-006** — Signup-form experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-007** — Onboarding-step experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-008** — Verification-prompt experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-009** — Email-subject experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-010** — Push-copy experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-011** — SMS-copy experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-012** — Chat-starter experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-013** — Match-card experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-014** — Notification-frequency experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-015** — Premium-prompt experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-016** — Referral-message experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-017** — Share-card experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-018** — Paid-ad copy experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-019** — Paid-ad landing-page experiments — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+- [ ] **F-GROW7-020** — Experiment governance doc — acceptance: experiment defined with hypothesis, metric, guardrails and governance doc
+
+## F-GROW8 — Paid Media Ops (§130)
+
+- [ ] **F-GROW8-001** — Campaign tracking parameters — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-002** — UTM template library — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-003** — Attribution dashboard — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-004** — Cost-per-signup dashboard — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-005** — Cost-per-verified dashboard — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-006** — Cost-per-paid dashboard — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-007** — ROAS dashboard — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-008** — CAC dashboard — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-009** — LTV dashboard — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-010** — LTV/CAC dashboard — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-011** — Channel-mix report — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-012** — Creative performance report — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-013** — Audience performance report — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-014** — Geo performance report — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-015** — Device performance report — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-016** — Time-of-day performance — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-017** — Day-of-week performance — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-018** — Budget pacing — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-019** — Budget alerts — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+- [ ] **F-GROW8-020** — Fraud-traffic detection — acceptance: paid-media dashboard computed from tracked spend, conversions and fraud signals
+
+## F-GROW9 — Market Expansion Playbook (§131)
+
+- [ ] **F-GROW9-001** — Kenya market playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-002** — Uganda market playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-003** — Tanzania market playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-004** — Rwanda market playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-005** — Nigeria market playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-006** — Ghana market playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-007** — South Africa market playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-008** — USA diaspora playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-009** — UK diaspora playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-010** — Canada diaspora playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-011** — Australia diaspora playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-012** — UAE diaspora playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-013** — Saudi diaspora playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-014** — Germany diaspora playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-015** — France diaspora playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-016** — Netherlands diaspora playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-017** — Ireland diaspora playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-018** — Qatar diaspora playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-019** — Kuwait diaspora playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+- [ ] **F-GROW9-020** — Oman diaspora playbook — acceptance: market playbook documented with localisation, provider routing and compliance notes
+
+## F-GROW10 — Trust-Based Marketing Assets (§132)
+
+- [ ] **F-GROW10-001** — "How we verify" PDF — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-002** — "How we protect you" PDF — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-003** — "Scam checklist" PDF — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-004** — "Safe dating guide" PDF — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-005** — "Diaspora guide" PDF — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-006** — "Kenya dating guide" PDF — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-007** — Trust-center video — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-008** — Verification explainer video — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-009** — Scam-detection explainer video — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-010** — Founding story video — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-011** — Trust-center podcast episode — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-012** — Blog series on safety — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-013** — Blog series on diaspora — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-014** — Blog series on Kenya dating — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-015** — Infographic: verification stats — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-016** — Infographic: scam-prevention stats — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-017** — Infographic: member demographics — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-018** — Infographic: match success — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-019** — Interactive safety quiz — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-020** — Shareable success-story cards — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-021** — PR press release template — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-022** — Media kit images — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-023** — Founder headshots — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-024** — Brand guidelines PDF — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-025** — Logo variants — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-026** — Brand color swatches — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-027** — Brand typography — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-028** — Photography guidelines — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-029** — Tone-of-voice doc — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+- [ ] **F-GROW10-030** — Messaging pillars doc — acceptance: marketing asset produced in brand style (photoreal imagery, no cartoons) and maintained
+
+## F-PWA — PWA Foundations (§133)
+
+- [ ] **F-PWA-001** — manifest.json complete — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-002** — App name short + long — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-003** — App icons 192, 256, 384, 512 — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-004** — Maskable icon — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-005** — Apple touch icon — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-006** — Splash screens iOS — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-007** — Splash screens Android — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-008** — Theme color — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-009** — Background color — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-010** — Display: standalone — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-011** — Display: fullscreen fallback — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-012** — Orientation: portrait — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-013** — Start URL — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-014** — Scope — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-015** — Scope extension — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-016** — Categories — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-017** — Screenshots (narrow/wide) — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-018** — Description — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-019** — Share target — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-020** — File handlers — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-021** — Protocol handlers — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-022** — URL handlers — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-023** — Related applications — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-024** — Prefer_related_applications: false — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-025** — Installability criteria met — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-026** — Install prompt UX — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-027** — Install prompt deferral — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-028** — Install prompt suppression — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-029** — Install tracking — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+- [ ] **F-PWA-030** — Post-install onboarding — acceptance: manifest/installability requirement verified by the Lighthouse PWA audit
+
+## F-PWA2 — Service Worker (§134)
+
+- [ ] **F-PWA2-001** — Service worker registration — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-002** — Precache app shell — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-003** — Runtime cache for assets — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-004** — Runtime cache for API — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-005** — Offline fallback page — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-006** — Cache versioning — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-007** — Cache rotation — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-008** — Cache purge on deploy — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-009** — Background sync for messages — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-010** — Background sync for uploads — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-011** — Background sync for payments — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-012** — Periodic background sync (opt) — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-013** — Push subscription — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-014** — Push notification handler — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-015** — Notification actions — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-016** — Notification badges — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-017** — Notification images — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-018** — Notification icons — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-019** — Notification vibrate — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-020** — Notification silent option — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-021** — Notification grouping — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-022** — Notification renotify — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-023** — Notification requireInteraction — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-024** — Notification click handling — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-025** — Notification deep-link to chat — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-026** — Notification deep-link to profile — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-027** — Service worker update flow — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-028** — "Update available" prompt — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-029** — Skip-waiting flow — acceptance: service-worker behaviour implemented and tested offline and online
+- [ ] **F-PWA2-030** — Service worker error logging — acceptance: service-worker behaviour implemented and tested offline and online
+
+## F-PWA3 — PWA Performance (§135)
+
+- [ ] **F-PWA3-001** — App-shell architecture — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-002** — Route-based code splitting — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-003** — PRPL pattern — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-004** — Preload critical assets — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-005** — Prefetch next routes — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-006** — Preconnect to APIs — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-007** — Preconnect to CDN — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-008** — DNS-prefetch providers — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-009** — Web Worker for heavy work — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-010** — IndexedDB cache for chat — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-011** — IndexedDB cache for profiles — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-012** — IndexedDB cache for images — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-013** — Storage quota management — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-014** — Storage eviction handling — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-015** — Low-data mode — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-016** — Slow-network detection — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-017** — Adaptive image quality — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-018** — Adaptive video quality — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-019** — Save-data header support — acceptance: PWA performance target met on a mid-range mobile device
+- [ ] **F-PWA3-020** — PWA Lighthouse audit score ≥ 90 — acceptance: PWA performance target met on a mid-range mobile device
+
+## F-PWA4 — Mobile App Wrappers (§136)
+
+- [ ] **F-PWA4-001** — TWA wrapper (Android) doc — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-002** — TWA package build script — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-003** — TWA Digital Asset Links — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-004** — iOS PWA install guide — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-005** — Capacitor wrapper (opt) — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-006** — Capacitor plugin for camera — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-007** — Capacitor plugin for push — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-008** — Capacitor plugin for biometrics — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-009** — Capacitor plugin for deep links — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-010** — Capacitor build pipeline doc — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-011** — App-store asset generator — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-012** — App-store screenshots generator — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-013** — App-store description generator — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-014** — App-store privacy labels — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-015** — App-store review checklist — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-016** — Google Play data-safety form — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-017** — Apple privacy manifest — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-018** — Apple tracking-transparency handling — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-019** — Deep-link universal configuration — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+- [ ] **F-PWA4-020** — App versioning strategy — acceptance: wrapper or store guidance documented with scripts and privacy forms where applicable
+
+## F-PWA5 — Mobile UX Essentials (§137)
+
+- [ ] **F-PWA5-001** — Bottom tab navigation — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-002** — Safe-area insets — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-003** — Dynamic viewport handling — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-004** — Keyboard-avoidance layout — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-005** — Pull-to-refresh — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-006** — Swipe gestures — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-007** — Long-press menus — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-008** — Haptic feedback — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-009** — Native share sheet — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-010** — Camera capture native — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-011** — Media picker native — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-012** — File picker native — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-013** — Contacts picker (invite) — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-014** — Location picker — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-015** — Push notification opt-in — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-016** — Add-to-home-screen prompt — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-017** — Offline indicator — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-018** — Network-quality indicator — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-019** — Battery-saver mode — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-020** — Dark mode auto — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-021** — Reduce-motion auto — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-022** — Font-size preference — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-023** — Screen-reader support — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-024** — Voice-control support — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-025** — Thumb-friendly layout — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-026** — Tap-target sizing — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-027** — Orientation lock per page — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-028** — Scroll restoration — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-029** — Back-button handling — acceptance: mobile UX behaviour verified on a small-viewport touch device
+- [ ] **F-PWA5-030** — Android back gesture — acceptance: mobile UX behaviour verified on a small-viewport touch device
+
+## F-PWA6 — Device & Sync (§138)
+
+- [ ] **F-PWA6-001** — Cross-device session sync — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-002** — Cross-device read-state sync — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-003** — Cross-device draft sync — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-004** — Cross-device notification sync — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-005** — Cross-device chat sync — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-006** — Cross-device settings sync — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-007** — Cross-device theme sync — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-008** — Cross-device language sync — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-009** — Cross-device currency sync — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-010** — Conflict resolution rules — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-011** — Last-write-wins with timestamps — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-012** — Offline-merge rules — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-013** — Device list view — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-014** — Device revoke — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-015** — Device rename — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-016** — Device notification preference — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-017** — Device biometric-unlock (opt) — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-018** — Biometric-unlock per device — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-019** — Passcode-lock per device — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+- [ ] **F-PWA6-020** — Screenshot-protect per device — acceptance: cross-device sync behaviour conflict-safe (last-write-wins) and tested
+
+## F-PWA7 — Push Notification Deep (§139)
+
+- [ ] **F-PWA7-001** — Web Push API setup — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-002** — VAPID keys — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-003** — VAPID rotation — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-004** — Push subscription storage — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-005** — Push subscription refresh — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-006** — Push subscription cleanup — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-007** — Push delivery tracking — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-008** — Push open tracking — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-009** — Push click tracking — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-010** — Push dismiss tracking — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-011** — Push A/B test — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-012** — Push frequency cap — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-013** — Push quiet hours — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-014** — Push topic-based subscriptions — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-015** — Push unsubscribe — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-016** — Push resubscribe — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-017** — Push error handling — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-018** — Push fallback to email — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-019** — Push fallback to SMS — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+- [ ] **F-PWA7-020** — Push personalization tokens — acceptance: push behaviour implemented with VAPID keys, tracking and email/SMS fallbacks
+
+## F-PWA8 — Native-Feel Enhancements (§140)
+
+- [ ] **F-PWA8-001** — Page-transition animations — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-002** — Skeleton loaders — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-003** — Pull-to-refresh animation — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-004** — Toast animations — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-005** — Modal slide-up — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-006** — Bottom-sheet UI — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-007** — Snap-to-point scroll — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-008** — Momentum scroll — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-009** — Gesture-driven swipe cards — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-010** — Gesture-driven image viewer — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-011** — Gesture-driven chat swipe — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-012** — Keyboard-shortcut parity — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-013** — App-like status bar color — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-014** — App-like splash experience — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-015** — App-like navigation transitions — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-016** — App-like haptics — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-017** — App-like bottom-sheet pickers — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-018** — App-like action sheets — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-019** — App-like empty states — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+- [ ] **F-PWA8-020** — App-like error states — acceptance: native-feel enhancement implemented with reduced-motion and accessibility support
+
+## F-PWA9 — Offline Mode Deep (§141)
+
+- [ ] **F-PWA9-001** — Offline detect — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-002** — Offline banner — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-003** — Offline chat reading — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-004** — Offline chat drafting — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-005** — Offline chat send queue — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-006** — Offline photo cache — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-007** — Offline profile cache — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-008** — Offline matches cache — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-009** — Offline inbox cache — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-010** — Offline notification cache — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-011** — Offline settings cache — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-012** — Offline queue visibility — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-013** — Offline queue retry — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-014** — Offline queue conflict UI — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-015** — Offline queue failure UI — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-016** — Offline payment block — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-017** — Offline verification block — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-018** — Offline login block — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-019** — Offline error UI — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+- [ ] **F-PWA9-020** — Reconnection auto-sync — acceptance: offline behaviour implemented with queue visibility and safe blocks for payments/verification
+
+## F-PWA10 — App-Store Assets & ASO (§142)
+
+- [ ] **F-PWA10-001** — Android title optimization — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-002** — Android short description — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-003** — Android long description — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-004** — Android keyword list — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-005** — Android screenshots — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-006** — Android feature graphic — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-007** — Android promo video — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-008** — iOS title optimization — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-009** — iOS subtitle — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-010** — iOS keyword list — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-011** — iOS promotional text — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-012** — iOS description — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-013** — iOS screenshots — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-014** — iOS app preview — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-015** — App-store rating prompt — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-016** — App-store review response workflow — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-017** — ASO keyword tracking — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-018** — ASO A/B testing (Play) — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-019** — App-store conversion tracking — acceptance: ASO asset produced, keyword-tracked and store-compliant
+- [ ] **F-PWA10-020** — App-store analytics integration — acceptance: ASO asset produced, keyword-tracked and store-compliant
+
+## F-DIFF — Unique Differentiators (§143)
+
+- [ ] **F-DIFF-001** — Live head-motion verification (never static selfies) — flagship differentiator — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-002** — Verification badge prominently shown across UI — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-003** — Diaspora-first positioning (Kenya ↔ abroad) — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-004** — KES + local-currency pricing with M-Pesa default — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-005** — Full Swahili UI — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-006** — Kenyan DPA 2019 compliance — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-007** — GDPR compliance — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-008** — "AI assists, humans decide" moderation philosophy — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-009** — All-orientation inclusivity — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-010** — Pay-to-chat without subscription lock-in — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-011** — Chat unlocked by packages (no forced subscription) — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-012** — No fake-match bots — never fabricate engagement — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-013** — No dark-pattern auto-renew (explicit opt-in) — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-014** — Cancel anytime in-app — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-015** — Transparent pricing in user's currency — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-016** — No hidden fees — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-017** — No forced photo uploads for basic use (but verification required to be visible) — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-018** — Photo privacy (blur for non-matches) — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-019** — Two-way consent to reveal photos (opt) — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-020** — No selling data (stated policy) — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-021** — No third-party ad networks — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-022** — Self-hosted analytics by default — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-023** — In-app safety check-in — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-024** — Trusted-contact date-share — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-025** — Emergency panic-button (opt) — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-026** — Scam-phrase live detector in chat — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-027** — Money-request inline warning — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-028** — Off-platform-move warning — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-029** — Public fraud console stats (aggregate) — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-030** — Public Trust Center — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-031** — Verified-only filters — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-032** — Verified-only inbox — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-033** — Verification re-check on suspicious activity — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-034** — Duplicate-face detection across accounts — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-035** — Duplicate-photo detection — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-036** — Stolen-photo detection — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-037** — Manual review queue with SLA — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-038** — Appeal flow with SLA — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-039** — Transparency report — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-040** — Incident reporting — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-041** — Responsive real humans in moderation — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-042** — Localized moderation (English + Swahili + Sheng) — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-043** — Kenya-specific scam patterns detected — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-044** — Diaspora-specific scam patterns detected — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-045** — Real-time chat (Facebook-style, no delays) — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-046** — Voice/video calls (premium) — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-047** — Group chats — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-048** — Events (online + offline) — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-049** — Success-story program — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+- [ ] **F-DIFF-050** — Ambassador program — acceptance: differentiator implemented and provable — never fabricating engagement, matches or likes
+
+## F-DIFF2 — Trust Sales Page (§144)
+
+- [ ] **F-DIFF2-001** — Hero: "Verified real people. No fake profiles." — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-002** — Hero sub: "Live head-motion verification — no static selfies accepted." — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-003** — "How liveness works" visual — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-004** — "What we do when you're scammed" policy — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-005** — "How we ban scammers" policy — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-006** — "How we protect your money" policy — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-007** — "How we protect your data" policy — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-008** — "Your rights" summary — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-009** — Verification statistics — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-010** — Moderation statistics — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-011** — Reports resolved statistic — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-012** — Bans issued statistic — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-013** — Scam-prevention statistic — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-014** — Payment security summary — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-015** — Provider logo strip — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-016** — Encryption summary — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-017** — 2FA availability — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-018** — Biometric-consent summary — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-019** — Data-export summary — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-020** — Data-deletion summary — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-021** — Safety pledge — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-022** — Safety tips list — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-023** — Safety quiz CTA — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-024** — Contact safety team — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-025** — Report a scammer CTA — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-026** — Report a bug CTA — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-027** — Security disclosure contact — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-028** — Transparency report link — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-029** — Trust-center blog — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+- [ ] **F-DIFF2-030** — Trust-center FAQ — acceptance: trust-sales content live on the Trust Center with real, aggregate statistics only
+
+## F-DIFF3 — Onboarding Trust Proof (§145)
+
+- [ ] **F-DIFF3-001** — Show verified badge promise at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-002** — Show liveness-check demo at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-003** — Show privacy promise at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-004** — Show human-moderation promise at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-005** — Show scam-prevention promise at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-006** — Show payment-security promise at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-007** — Show pricing transparency at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-008** — Show currency transparency at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-009** — Show cancel-anytime promise at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-010** — Show data-ownership promise at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-011** — Show inclusivity promise at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-012** — Show Kenya-community promise at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-013** — Show diaspora-community promise at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-014** — Show moderation SLA promise at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-015** — Show appeal promise at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-016** — Show transparency-report promise at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-017** — Show Swahili availability at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-018** — Show M-Pesa availability at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-019** — Show local-currency availability at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+- [ ] **F-DIFF3-020** — Show offline-PWA promise at signup — acceptance: trust proof shown at signup honestly, without dark patterns or inflated claims
+
+## F-DIFF4 — Localization for Inclusivity (§146)
+
+- [ ] **F-DIFF4-001** — Gender-inclusive copy everywhere — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-002** — Orientation-inclusive copy everywhere — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-003** — Non-binary pronouns respected — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-004** — Custom pronoun support — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-005** — Trans-inclusive verification flow — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-006** — Disability-inclusive accessibility — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-007** — WCAG AA target — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-008** — Screen-reader parity — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-009** — Voice-control support — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-010** — Large-text mode — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-011** — High-contrast mode — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-012** — Dyslexia-friendly font option — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-013** — Sign-language video support (opt) — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-014** — Multi-language support — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-015** — Cultural sensitivity review — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-016** — Religious sensitivity review — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-017** — Country-specific dating norms doc — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-018** — Kenya cultural nuance doc — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-019** — Diaspora cultural nuance doc — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+- [ ] **F-DIFF4-020** — Indigenous-language support plan (future) — acceptance: inclusivity requirement verified in copy, flows and accessibility tests
+
+## F-DIFF5 — Premium Feature Edge (§147)
+
+- [ ] **F-DIFF5-001** — No forced subscription to chat — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-002** — Pay-as-you-go chat — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-003** — No fake-match bots — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-004** — No algorithmic dark patterns — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-005** — No hidden "who liked you" paywall on verified users (fair policy) — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-006** — No "you missed a match" fake urgency — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-007** — No fake online-status — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-008** — No fake-view counters — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-009** — No fake-like notifications — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-010** — No forced contact import — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-011** — No forced social login — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-012** — No forced email disclosure — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-013** — No selling data — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-014** — No third-party ad networks — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-015** — No hidden auto-renew — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-016** — No hard-to-cancel flow — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-017** — One-click cancel in settings — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-018** — Refund policy clearly stated — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-019** — Invoice downloadable — acceptance: fair-premium policy enforced in code and published in policy pages
+- [ ] **F-DIFF5-020** — Support contact in every email — acceptance: fair-premium policy enforced in code and published in policy pages
+
+## F-DIFF6 — Mobile-First PWA Edge (§148)
+
+- [ ] **F-DIFF6-001** — One-tap install prompt — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-002** — Low-data mode for Kenya — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-003** — 2G/3G-friendly image sizes — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-004** — Offline reading of matches — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-005** — Offline drafting of messages — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-006** — Background-sync messages — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-007** — Background-sync verification queue — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-008** — Background-sync payments — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-009** — Local-first chat storage — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-010** — Cross-device sync — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-011** — Low-battery mode — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-012** — Battery-friendly realtime — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-013** — WiFi-only mode — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-014** — Cellular-data warning — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-015** — Push-token refresh — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-016** — Notification coalescing — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-017** — Silent-hours reminder — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-018** — Per-app language — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-019** — Per-app theme — acceptance: mobile-first advantage verified under Kenya network and device conditions
+- [ ] **F-DIFF6-020** — Install tracking — acceptance: mobile-first advantage verified under Kenya network and device conditions
+
+## F-DIFF7 — Safety-First Positioning (§149)
+
+- [ ] **F-DIFF7-001** — "Verified-only messaging" mode — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-002** — "Verified-only search" mode — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-003** — "Verified-only inbox" mode — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-004** — Unverified-profile warning banner — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-005** — Scam-warning overlay on first message — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-006** — Scam-warning overlay on money-request keywords — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-007** — Scam-warning overlay on off-platform move — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-008** — Scam-warning overlay on suspicious links — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-009** — Screenshot-warning overlay — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-010** — Money-request warning with instructions — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-011** — Off-platform warning with instructions — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-012** — Block button always visible — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-013** — Report button always visible — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-014** — One-tap report from chat — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-015** — One-tap block from chat — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-016** — Report-success feedback — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-017** — Reporter anonymity option — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-018** — Trusted-contact share with location — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-019** — Emergency safety check-in — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+- [ ] **F-DIFF7-020** — Public safety pledge — acceptance: safety-first UX implemented with deterministic rules — works with AI disabled
+
+## F-DIFF8 — Competitive Monitoring (§150)
+
+- [ ] **F-DIFF8-001** — Competitor landing-page tracker — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-002** — Competitor pricing tracker — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-003** — Competitor feature tracker — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-004** — Competitor app-store tracker — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-005** — Competitor social-media tracker — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-006** — Competitor SEO tracker — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-007** — Competitor review tracker — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-008** — Competitor press tracker — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-009** — Competitor ad tracker — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-010** — Competitor-status dashboard — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-011** — Feature-gap analysis — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-012** — Pricing-gap analysis — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-013** — SEO-gap analysis — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-014** — ASO-gap analysis — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-015** — UX-gap analysis — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-016** — Trust-gap analysis — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-017** — Diaspora-coverage analysis — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-018** — Kenya-coverage analysis — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-019** — Quarterly competitor review — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+- [ ] **F-DIFF8-020** — Board-ready competitor brief — acceptance: competitive review artefact produced on schedule and stored in the strategy area
+
+## F-DIFF9 — Final Launch Playbook (§151)
+
+- [ ] **F-DIFF9-001** — Pre-launch landing page — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-002** — Waitlist signup — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-003** — Waitlist referral rewards — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-004** — Beta-invite system — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-005** — Beta feedback form — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-006** — Beta bug tracker — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-007** — Beta NPS survey — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-008** — Private beta (Kenya) — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-009** — Private beta (diaspora UK) — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-010** — Private beta (diaspora US) — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-011** — Private beta (diaspora CA) — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-012** — Private beta (diaspora AE) — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-013** — Public launch plan — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-014** — Launch-day checklist — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-015** — Launch-week PR outreach — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-016** — Launch-week influencer outreach — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-017** — Launch-week ads — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-018** — Launch-week email — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-019** — Launch-week SMS — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-020** — Launch-week push — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-021** — Launch-week community events — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-022** — Launch-week partner co-marketing — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-023** — Launch-week webinar — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-024** — Launch-week podcast — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-025** — Launch-week press release — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-026** — Launch-week blog post — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-027** — Launch-week success-story push — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-028** — Launch-week review-request push — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-029** — Launch-retrospective — acceptance: launch playbook step ready with owner, checklist and success metric
+- [ ] **F-DIFF9-030** — 90-day growth plan — acceptance: launch playbook step ready with owner, checklist and success metric
 

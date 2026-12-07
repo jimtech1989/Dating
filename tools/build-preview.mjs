@@ -52,6 +52,8 @@ function renderBlade(src, ctx = {}) {
     out = out.replace(/\{\{\s*csrf_token\(\)\s*\}\}/g, 'preview-csrf');
     out = out.replace(/\{\{\s*str_replace\([^}]*\)\s*\}\}/g, 'en');
     out = out.replace(/\{\{\s*asset\('([^']+)'\)\s*\}\}/g, '$1');
+    // {{ __('...') }} → literal English text for the static preview
+    out = out.replace(/\{\{\s*__\('((?:[^'\\]|\\.)*)'\)\s*\}\}/g, (m, s) => s.replace(/\\'/g, "'"));
     out = out.replace(/\{\{\s*route\('home'\)\s*\}\}/g, '/');
     out = out.replace(/\{\{\s*route\('(\w[\w.-]*)'\)\s*\}\}/g, '#$1');
     out = out.replace(/\{\{\s*config\('app\.name',\s*'([^']+)'\)\s*\}\}/g, '$1');
@@ -60,6 +62,14 @@ function renderBlade(src, ctx = {}) {
 
     // Blade directives
     out = out.replace(/@csrf/g, '<input type="hidden" name="_token" value="preview-csrf">');
+    // @include('partials.seo-meta') → static SEO block for the preview
+    out = out.replace(/@include\('partials\.seo-meta'[^)]*\)/g, [
+        '<link rel="canonical" href="./">',
+        '<link rel="alternate" hreflang="en" href="./">',
+        '<link rel="alternate" hreflang="sw" href="./">',
+        '<link rel="alternate" hreflang="x-default" href="./">',
+        '<meta name="twitter:card" content="summary_large_image">',
+    ].join('\n'));
     out = out.replace(/@auth[\s\S]*?@else([\s\S]*?)@endauth/g, '$1');
     out = out.replace(/@yield\('(?:title|meta_description|og_title)',\s*'((?:[^'\\]|\\.)*)'\)/g, (m, d) => d.replace(/\\'/g, "'"));
     out = out.replace(/@yield\('content'\)/g, () => ctx.content ?? '');
@@ -81,8 +91,8 @@ const page = renderBlade(layout, { content });
 
 writeFileSync(join(outDir, 'index.html'), page);
 
-// Copy compiled assets + every image present in public_html/images.
-for (const file of ['css/app.css', 'js/app.js', 'images/favicon.svg']) {
+// Copy compiled assets + PWA/SEO files + every image present in public_html/images.
+for (const file of ['css/app.css', 'js/app.js', 'js/pwa.js', 'images/favicon.svg', 'images/app-icon.png', 'manifest.json', 'sw.js', 'offline.html', 'sitemap.xml', 'robots.txt']) {
     const src = join(root, 'public_html', file);
     if (existsSync(src)) copyFileSync(src, join(outDir, file));
 }

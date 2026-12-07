@@ -863,8 +863,20 @@ import { part2Modules } from './features-part2.mjs';
 import { part3Modules } from './features-part3.mjs';
 import { part4Modules } from './features-part4.mjs';
 import { part5Modules } from './features-part5.mjs';
+import { perfSeoModules } from './features-part6-7.mjs';
+import { growthMarketingModules } from './features-part8-9.mjs';
+import { pwaDiffModules } from './features-part10-11.mjs';
 
-const allModules = [...modules, ...part2Modules, ...part3Modules, ...part4Modules, ...part5Modules];
+const allModules = [
+    ...modules,
+    ...part2Modules,
+    ...part3Modules,
+    ...part4Modules,
+    ...part5Modules,
+    ...perfSeoModules,      // Parts 6–7 (§95–§113)
+    ...growthMarketingModules, // Parts 8–9 (§114–§132)
+    ...pwaDiffModules,      // Parts 10–11 (§133–§151)
+];
 let total = 0;
 const lines = [];
 lines.push('# TrustHeart (LoveConnect) — Feature Checklist');
