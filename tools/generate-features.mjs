@@ -869,6 +869,16 @@ import { pwaDiffModules } from './features-part10-11.mjs';
 import { part12Modules } from './features-part12.mjs';
 import { ownModulesA } from './features-own-a.mjs';
 import { ownModulesB } from './features-own-b.mjs';
+import { worldClassModules1 } from './features-wc-1.mjs';
+import { worldClassModules2 } from './features-wc-2.mjs';
+import { worldClassModules3 } from './features-wc-3.mjs';
+import { worldClassModules4 } from './features-wc-4.mjs';
+import { worldClassModules5 } from './features-wc-5.mjs';
+import { worldClassModules6 } from './features-wc-6.mjs';
+import { worldClassModules7 } from './features-wc-7.mjs';
+import { worldClassModules8 } from './features-wc-8.mjs';
+import { worldClassModules9 } from './features-wc-9.mjs';
+import { worldClassModules10 } from './features-wc-10.mjs';
 
 const allModules = [
     ...modules,
@@ -882,6 +892,16 @@ const allModules = [
     ...part12Modules,       // Part 12 (§152–§167) — AMOUR.COM addendum
     ...ownModulesA,         // Builder-added F-OWN1…5
     ...ownModulesB,         // Builder-added F-OWN6…10
+    ...worldClassModules1,  // F-WC1…50 — world-class platform features (5,000)
+    ...worldClassModules2,
+    ...worldClassModules3,
+    ...worldClassModules4,
+    ...worldClassModules5,
+    ...worldClassModules6,
+    ...worldClassModules7,
+    ...worldClassModules8,
+    ...worldClassModules9,
+    ...worldClassModules10,
 ];
 let total = 0;
 const lines = [];

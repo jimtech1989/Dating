@@ -18,6 +18,7 @@ class DatabaseSeeder extends Seeder
             TenantSeeder::class,
             TriggerSeeder::class,
             PackageCatalogSeeder::class,
+            SecurityHardeningSeeder::class,
             PackageSeeder::class,
             CmsPageSeeder::class,
             AdminUserSeeder::class,

@@ -1,0 +1,10 @@
+# AMOUR.COM — images directory: serve media only, NEVER execute code.
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+RemoveHandler .php .phtml .phar .php3 .php4 .php5 .php7 .php8 .cgi .pl .py .rb .sh
+RemoveType .php .phtml .phar
+<FilesMatch "\.(php|phtml|phar|cgi|pl|py|rb|sh|htaccess)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes -ExecCGI

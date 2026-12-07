@@ -1,0 +1,2 @@
+# AMOUR.COM — compiled caches must never be web-accessible.
+Require all denied

@@ -35,6 +35,9 @@
         {{-- Analytics --}}
         <a href="{{ route('admin.charts') }}" @class(['active' => request()->routeIs('admin.charts*')])>{{ __('Charts & Reports') }}</a>
 
+        {{-- Security --}}
+        <a href="{{ route('admin.hardening') }}" @class(['active' => request()->routeIs('admin.hardening*')])>{{ __('Security Hardening') }}</a>
+
         {{-- Settings mega-menu (§154 — 60+ config surfaces, one hub) --}}
         <details class="admin-mega" @open(request()->routeIs('admin.settings*') ? 'open' : null)>
             <summary @class(['active' => request()->routeIs('admin.settings*')])>{{ __('Settings') }}</summary>

@@ -1,0 +1,4 @@
+# AMOUR.COM — application root lives ABOVE the webroot (split-install).
+# This file is pure defence-in-depth: if this directory is ever exposed by a
+# misconfigured vhost, deny everything immediately.
+Require all denied

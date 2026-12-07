@@ -3,6 +3,7 @@
 use App\Http\Controllers\Admin\ChartAdminController;
 use App\Http\Controllers\Admin\DashboardController as AdminDashboardController;
 use App\Http\Controllers\Admin\FraudConsoleController;
+use App\Http\Controllers\Admin\HardeningController;
 use App\Http\Controllers\Admin\MediaAdminController;
 use App\Http\Controllers\Admin\PaymentsController as AdminPaymentsController;
 use App\Http\Controllers\Admin\SeoAdminController;
@@ -64,12 +65,12 @@ Route::middleware('installed')->group(function () {
 // ---------------------------------------------------------------------------
 Route::middleware(['installed', 'guest'])->group(function () {
     Route::get('/login', [App\Http\Controllers\Auth\LoginController::class, 'create'])->name('login');
-    Route::post('/login', [App\Http\Controllers\Auth\LoginController::class, 'store'])->name('login.store');
+    Route::post('/login', [App\Http\Controllers\Auth\LoginController::class, 'store'])->middleware('throttle:login')->name('login.store');
     Route::get('/register', [App\Http\Controllers\Auth\RegisterController::class, 'create'])->name('register');
-    Route::post('/register', [App\Http\Controllers\Auth\RegisterController::class, 'store'])->name('register.store');
+    Route::post('/register', [App\Http\Controllers\Auth\RegisterController::class, 'store'])->middleware('throttle:register')->name('register.store');
 
     Route::get('/forgot-password', [App\Http\Controllers\Auth\PasswordResetController::class, 'create'])->name('password.request');
-    Route::post('/forgot-password', [App\Http\Controllers\Auth\PasswordResetController::class, 'store'])->name('password.email');
+    Route::post('/forgot-password', [App\Http\Controllers\Auth\PasswordResetController::class, 'store'])->middleware('throttle:reset')->name('password.email');
     Route::get('/reset-password/{token}', [App\Http\Controllers\Auth\PasswordResetController::class, 'edit'])->name('password.reset');
     Route::post('/reset-password', [App\Http\Controllers\Auth\PasswordResetController::class, 'update'])->name('password.update');
 
@@ -85,8 +86,8 @@ Route::middleware(['installed', 'auth'])->group(function () {
 
     // Phone OTP verification
     Route::get('/verify-phone', [App\Http\Controllers\Auth\OtpController::class, 'show'])->name('otp.show');
-    Route::post('/verify-phone', [App\Http\Controllers\Auth\OtpController::class, 'verify'])->name('otp.verify');
-    Route::post('/verify-phone/resend', [App\Http\Controllers\Auth\OtpController::class, 'resend'])->name('otp.resend');
+    Route::post('/verify-phone', [App\Http\Controllers\Auth\OtpController::class, 'verify'])->middleware('throttle:otp')->name('otp.verify');
+    Route::post('/verify-phone/resend', [App\Http\Controllers\Auth\OtpController::class, 'resend'])->middleware('throttle:otp')->name('otp.resend');
 
     // 2FA
     Route::get('/2fa/setup', [App\Http\Controllers\Auth\TwoFactorController::class, 'setup'])->name('2fa.setup');
@@ -203,4 +204,8 @@ Route::prefix('admin')->name('admin.')->middleware(['installed', 'auth', 'admin'
 
     Route::get('/charts', [ChartAdminController::class, 'index'])->name('charts');
     Route::get('/charts/export/{metric}', [ChartAdminController::class, 'export'])->name('charts.export');
+
+    Route::get('/hardening', [HardeningController::class, 'index'])->name('hardening');
+    Route::post('/hardening/block', [HardeningController::class, 'blockIp'])->name('hardening.block');
+    Route::post('/hardening/unblock/{block}', [HardeningController::class, 'unblockIp'])->name('hardening.unblock');
 });

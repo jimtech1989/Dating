@@ -10,10 +10,13 @@
 |
 */
 
+use App\Http\Middleware\BlockExploitProbes;
 use App\Http\Middleware\EnsureInstalled;
 use App\Http\Middleware\EnsureTwoFactorPassed;
 use App\Http\Middleware\EnsureUserIsAdmin;
+use App\Http\Middleware\InputSanitizer;
 use App\Http\Middleware\Localization;
+use App\Http\Middleware\SecurityHeaders;
 use App\Http\Middleware\TrackLoginDevice;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
@@ -30,6 +33,11 @@ return Application::configure(basePath: dirname(__DIR__))
         // Trust the hosting provider's load-balancer / Cloudflare proxies.
         $middleware->trustProxies(at: '*');
 
+        // Hardening stack — first line of defence on every request.
+        $middleware->prepend(BlockExploitProbes::class);
+        $middleware->prepend(SecurityHeaders::class);
+        $middleware->append(InputSanitizer::class);
+
         $middleware->web(append: [
             Localization::class,
             TrackLoginDevice::class,
@@ -39,6 +47,7 @@ return Application::configure(basePath: dirname(__DIR__))
             'installed' => EnsureInstalled::class,
             'admin' => EnsureUserIsAdmin::class,
             '2fa.confirm' => EnsureTwoFactorPassed::class,
+            'sensitive' => \Illuminate\Routing\Middleware\ThrottleRequests::class.':sensitive',
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {

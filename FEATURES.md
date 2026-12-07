@@ -179,8 +179,58 @@
 - `F-OWN8` — Operations, DR & Release Engineering (100 items)
 - `F-OWN9` — Multi-Tenancy Depth (100 items)
 - `F-OWN10` — Data Lifecycle, Privacy & Quality (100 items)
+- `F-WC1` — Video Dating & Virtual Dates (100 items)
+- `F-WC2` — Live Audio Rooms & Voice Social (100 items)
+- `F-WC3` — Events & Meetups Platform (100 items)
+- `F-WC4` — Communities, Groups & Forums (100 items)
+- `F-WC5` — Stories & Ephemeral Content (100 items)
+- `F-WC6` — Speed Dating & Icebreakers (100 items)
+- `F-WC7` — Compatibility Science (100 items)
+- `F-WC8` — Date Planning & Experiences (100 items)
+- `F-WC9` — Gifting & Digital Goods (100 items)
+- `F-WC10` — Wallet, Credits & Transfers (100 items)
+- `F-WC11` — Referral, Affiliate & Growth Loops (100 items)
+- `F-WC12` — Loyalty, Rewards & Streaks (100 items)
+- `F-WC13` — Creator & Ambassador Programme (100 items)
+- `F-WC14` — Coaching & Relationship Advice (100 items)
+- `F-WC15` — Editorial, Blog & Guides CMS (100 items)
+- `F-WC16` — Success Stories & Testimonials (100 items)
+- `F-WC17` — Advanced Search & Saved Alerts (100 items)
+- `F-WC18` — Match Transparency & Explanations (100 items)
+- `F-WC19` — Maps, Nearby & Places (100 items)
+- `F-WC20` — Travel & Passport Mode (100 items)
+- `F-WC21` — Identity & Trust Badges (100 items)
+- `F-WC22` — Background Checks & Consent Flows (100 items)
+- `F-WC23` — Privacy Centre & Visibility Controls (100 items)
+- `F-WC24` — Date Safety Toolkit (100 items)
+- `F-WC25` — Moderation Operations Console (100 items)
+- `F-WC26` — Appeals & Restorative Flows (100 items)
+- `F-WC27` — Customer Support Desk & SLAs (100 items)
+- `F-WC28` — Help Centre & Knowledge Base (100 items)
+- `F-WC29` — Feedback, Surveys & Research Panel (100 items)
+- `F-WC30` — Status Page & Incident Communications (100 items)
+- `F-WC31` — Notification Intelligence (100 items)
+- `F-WC32` — Email Deliverability Operations (100 items)
+- `F-WC33` — OTP & Telephony Depth (100 items)
+- `F-WC34` — Push Notifications Depth (100 items)
+- `F-WC35` — Member Insights & Analytics (100 items)
+- `F-WC36` — Experimentation & Feature Gates (100 items)
+- `F-WC37` — Fraud Operations Console (100 items)
+- `F-WC38` — Payments Operations & Payouts (100 items)
+- `F-WC39` — Tax, Invoicing & Financial Compliance (100 items)
+- `F-WC40` — Accessibility Conformance Programme (100 items)
+- `F-WC41` — Localisation Operations Pipeline (100 items)
+- `F-WC42` — Performance Engineering (100 items)
+- `F-WC43` — Reliability & Chaos Engineering (100 items)
+- `F-WC44` — Data Platform, Export & Portability (100 items)
+- `F-WC45` — Admin Console Depth & Bulk Ops (100 items)
+- `F-WC46` — Public API, Webhooks & SDKs (100 items)
+- `F-WC47` — Integrations Marketplace (100 items)
+- `F-WC48` — Gamified Onboarding & Profile Strength (100 items)
+- `F-WC49` — Matching Ops & Bias Testing (100 items)
+- `F-WC50` — Trust & Safety Intelligence (100 items)
 
-**Total: 11193 testable features.**
+**Total: 16193 testable features.**
 
 ## F-INS — Installer Wizard
 
@@ -11896,4 +11946,5154 @@
 - [ ] **F-OWN10-098** — Public data-request log (transparency) — acceptance: data practice implemented with audit evidence
 - [ ] **F-OWN10-099** — Annual privacy-audit report — acceptance: data practice implemented with audit evidence
 - [ ] **F-OWN10-100** — Data-retention board review quarterly — acceptance: data practice implemented with audit evidence
+
+## F-WC1 — Video Dating & Virtual Dates
+
+- [ ] **F-WC1-001** — One-tap video date request from chat — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-002** — Video date scheduling with timezone awareness — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-003** — Pre-date reminder push (30 min before) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-004** — WebRTC peer-to-peer video call in chat — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-005** — Reverb signalling channel for call setup — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-006** — STUN/TURN config stored in DB settings — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-007** — Call quality indicator (bars) in-call — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-008** — Bandwidth-adaptive video bitrate — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-009** — Low-bandwidth audio-only fallback switch — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-010** — Video-off toggle preserving audio — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-011** — Virtual background blur toggle — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-012** — In-call text chat side panel — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-013** — In-call reaction hearts (no fabricated counts) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-014** — End-call confirmation to prevent drops — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-015** — Post-call rating prompt (private, honest) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-016** — Call duration tracking per pair — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-017** — Missed-call notification with reschedule link — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-018** — Call history list in conversation view — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-019** — Block/report accessible during call — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-020** — Emergency exit button during call — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-021** — Device permission primer before first call — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-022** — Camera/mic device selector — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-023** — Echo cancellation verification step — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-024** — Call connection diagnostics panel — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-025** — ICE candidate failure fallback message — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-026** — Virtual date room with shared timer — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-027** — Watch-party video sync mode — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-028** — Shared playlist link during date (external) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-029** — Shared movie picker widget (link-based) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-030** — Date icebreaker card deck in-room — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-031** — Two-player trivia in date room — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-032** — Would-you-rather prompt deck — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-033** — 36 questions guided date mode — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-034** — Speed-date mode: 5-minute rotations — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-035** — Speed-date matching after event — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-036** — Host-moderated video events — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-037** — Video date room lobby with tech check — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-038** — Waiting-room music toggle (opt-in) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-039** — Date room background themes — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-040** — Profile card hover during call — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-041** — Shared whiteboard sketchpad in-room — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-042** — Collaborative date bucket-list board — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-043** — Post-date mutual interest tap — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-044** — Second-date scheduler from call screen — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-045** — Virtual gift send during video date — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-046** — Flower/emoji shower effect (opt-in) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-047** — Call recording prohibition notice (privacy) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-048** — No-screenshot deterrent watermark option — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-049** — Video date safety guidelines modal — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-050** — Age-gate before enabling video — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-051** — Verified-only video date filter — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-052** — Video date availability calendar sync — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-053** — Do-not-disturb status honoured for calls — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-054** — Call ringtone selection — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-055** — Vibration pattern on incoming call (mobile) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-056** — Auto-decline calls when offline — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-057** — Callback request after missed call — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-058** — Call reconnect logic on network switch — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-059** — Seamless wifi→cellular handoff test — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-060** — Call quality telemetry (opt-in, anonymised) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-061** — Admin call-quality dashboard (aggregates only) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-062** — Video date room capacity limits — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-063** — Queue-based group speed dating — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-064** — Round-robin rotation engine — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-065** — Event host mute-all control — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-066** — Event host eject participant control — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-067** — Participant raise-hand signal — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-068** — Breakout pair rooms in events — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-069** — Post-event match reveal flow — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-070** — Post-event feedback survey — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-071** — Video date room recording ban enforcement (client) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-072** — Watermark tile with username (anti-impersonation) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-073** — Deep link join: amour.com/date/{room} — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-074** — Calendar invite (.ics) generation — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-075** — Google Calendar link helper — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-076** — Reschedule flow with reason capture — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-077** — Cancellation policy notice (transparent) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-078** — No-show tracking (honest, private) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-079** — Repeat no-show gentle guidance — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-080** — Video date streak celebration (opt-in) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-081** — Anniversary of first video date reminder — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-082** — Virtual date night packages (paid, transparent) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-083** — Gift-attached date invitations — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-084** — Couple mode: shared date journal entry — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-085** — Date room chat transcript to message thread — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-086** — Accessibility: captions toggle in-call — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-087** — Accessibility: keyboard call controls — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-088** — Screen-reader call status announcements — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-089** — Reduced-motion mode for effects — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-090** — High-contrast call UI theme — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-091** — Right-to-left layout for Arabic locales — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-092** — Swahili call UI localisation — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-093** — Video date analytics for members (own stats) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-094** — Spam-call protection (rate-limited invites) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-095** — Call invite expiry (48h) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-096** — One-time room links (unpredictable tokens) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-097** — Signed room tokens (HMAC) anti-tamper — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-098** — End-to-end encryption indicator when available — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-099** — Privacy policy segment on video retention (none) — acceptance: video date flow works end-to-end with a non-video fallback available
+- [ ] **F-WC1-100** — Video date feature-flag kill switch per tenant — acceptance: video date flow works end-to-end with a non-video fallback available
+
+## F-WC2 — Live Audio Rooms & Voice Social
+
+- [ ] **F-WC2-001** — Create public audio room — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-002** — Create private/invite-only audio room — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-003** — Room title and topic tags — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-004** — Scheduled rooms with reminders — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-005** — Join as listener — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-006** — Request-to-speak queue — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-007** — Host promote listener to speaker — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-008** — Host demote speaker to listener — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-009** — Speaker mute self toggle — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-010** — Host mute speaker — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-011** — Hand-raise signal with queue position — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-012** — Room participant counter (real, live) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-013** — Active speaker highlight ring — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-014** — Audio-level visualiser (own mic only) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-015** — Voice profiles: 30s intro clips — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-016** — Voice prompt on profile (opt-in) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-017** — Play voice intro from discovery card — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-018** — Voice note replies in rooms (threaded) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-019** — Room chat text channel — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-020** — Pinned room message by host — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-021** — Room emoji reactions (ephemeral) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-022** — Report room / report speaker — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-023** — Moderator role per room — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-024** — Auto-mute on profanity flag (support-only assist, human policy) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-025** — Room recording prohibition policy notice — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-026** — Scheduled room calendar view — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-027** — Follow host for room alerts — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-028** — Room series (recurring) support — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-029** — Room capacity tiers (10/50/200) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-030** — Listener-only backchannel notes (private) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-031** — Language tag on room (filterable) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-032** — Region tag on room — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-033** — Interest-tag matching for room suggestions — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-034** — Rooms near you (geo filter) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-035** — Diaspora rooms category — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-036** — Faith & values rooms category — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-037** — Speed-friending audio mode — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-038** — Audio speed-dating rotations — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-039** — Post-room connection exchange (mutual only) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-040** — Room end summary for host (attendance) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-041** — Quiet hours respected for room invites — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-042** — Push on followed-host going live — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-043** — Daily room digest email (opt-in) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-044** — Audio room PWA background audio — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-045** — Reconnect on network drop (audio room) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-046** — Bandwidth-saver mono audio mode — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-047** — Low-data mode for rooms — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-048** — Bluetooth headset support — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-049** — Echo test before joining as speaker — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-050** — Noise suppression toggle — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-051** — Room ambience sound option (host) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-052** — Countdown timer rooms (20-min mixers) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-053** — Topic prompt cards for hosts — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-054** — Host onboarding checklist — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-055** — Room analytics for hosts (honest numbers) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-056** — Listener drop-off chart for hosts — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-057** — Best-time-to-schedule suggestion (data-driven) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-058** — Speaker queue fairness rotation — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-059** — Anti-dominance auto-rotate (equal airtime) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-060** — Accessibility: live transcript option (opt-in) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-061** — Accessibility: keyboard speak toggle — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-062** — Screen-reader room state announcements — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-063** — Captions provider integration point — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-064** — RTL room UI — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-065** — Swahili room UI — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-066** — Room discovery search — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-067** — Saved rooms list — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-068** — Recently played voice intros — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-069** — Voice intro moderation queue — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-070** — Voice intro retake flow — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-071** — Voice intro privacy scope (matches only) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-072** — Block user hides their rooms — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-073** — Report reasons taxonomy (rooms) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-074** — Room appeal flow link — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-075** — Staff moderation console for live rooms — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-076** — Emergency room shutdown (staff) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-077** — Room keyword blocklist (admin-editable) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-078** — Geo-restriction option per room — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-079** — Age-restricted rooms (18+ gate) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-080** — Verified-speakers-only rooms — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-081** — Paid ticketed audio events — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-082** — Ticket refund policy notice — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-083** — Speaker tipping (credits, transparent) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-084** — Host payout reporting — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-085** — Room replay opt-in for ticketed events only — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-086** — Replay retention limit (7 days, disclosed) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-087** — Room link share card (OG image) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-088** — Calendar integration for scheduled rooms — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-089** — Timezone-correct room display — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-090** — Room start auto-tweet/share (opt-in) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-091** — Cross-promo to events calendar — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-092** — Audio room incident runbook (docs) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-093** — Load test plan for 200-listener rooms — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-094** — Audio room SLO monitoring hooks — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-095** — Feature flag for audio rooms per tenant — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-096** — Kill switch for rooms (admin) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-097** — Room data export for hosts (GDPR) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-098** — Deletion of room chat on request (metadata retained per policy) — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-099** — Audio room tenant feature flag — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+- [ ] **F-WC2-100** — Audio room abuse-rate auto-throttle — acceptance: audio room lifecycle (create→join→speak→end) works with moderation controls
+
+## F-WC3 — Events & Meetups Platform
+
+- [ ] **F-WC3-001** — Create event (title, description, venue) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-002** — Online / in-person / hybrid event types — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-003** — Event banner image upload (Media Library) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-004** — Event date, start and end time — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-005** — Venue address with map preview link — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-006** — Geo coordinates for venue — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-007** — Capacity limit with waitlist — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-008** — Ticket tiers (free/paid/VIP) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-009** — Paid ticket checkout (gateways) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-010** — Ticket QR code generation — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-011** — QR check-in scanner for hosts — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-012** — Attendee list for hosts (privacy-scoped) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-013** — RSVP yes/maybe/no — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-014** — RSVP change history — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-015** — Event reminders (24h, 1h) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-016** — Event updates/changes notification — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-017** — Cancellation notification + refund flow — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-018** — Waitlist promotion on cancellation — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-019** — Event categories (mixer, workshop, hike) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-020** — Interest tags on events — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-021** — Age-range targeting for events — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-022** — Singles-only event flag — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-023** — Event privacy: public/members/invite-only — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-024** — Event co-hosts management — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-025** — Event staff/check-in roles — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-026** — Door-code for entry — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-027** — Attendee messaging channel (event-scoped) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-028** — Pre-event icebreaker prompts — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-029** — Event-day live updates feed — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-030** — Post-event photo album (moderated) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-031** — Post-event thank-you message — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-032** — Post-event feedback survey — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-033** — Event Net Promoter Score tracking — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-034** — Repeat attendee recognition (honest) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-035** — Event discovery feed (geo-sorted) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-036** — Event search filters (date/city/price) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-037** — Saved events list — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-038** — Calendar export (.ics) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-039** — Add-to-calendar deep links — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-040** — Event share cards (OG images) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-041** — Event SEO pages per event (noindex option) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-042** — Event series (recurring weekly) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-043** — Festival/multi-day event support — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-044** — Sponsored event placement (disclosed) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-045** — Event sponsorship management (admin) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-046** — Ticket transfer between members — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-047** — Ticket resale policy (face value cap) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-048** — Ticket invoice/receipt (PDF) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-049** — Tax line on paid tickets — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-050** — Refund window policy display — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-051** — No-show fee policy option (transparent) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-052** — Attendee conduct agreement gate — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-053** — Safety marshal contact per event — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-054** — Report incident at event flow — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-055** — Event insurance note (organiser duty) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-056** — Accessibility info per event (step-free etc.) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-057** — Sign-language interpreter option flag — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-058** — Quiet room availability flag — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-059** — Dietary requirements field for catering — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-060** — Event language(s) field — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-061** — Dress code field — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-062** — Getting-there transport notes — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-063** — Parking info field — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-064** — Weather contingency plan field — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-065** — Indoor/outdoor tag — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-066** — Pet-friendly tag — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-067** — Faith-sensitive scheduling note (Ramadan etc.) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-068** — Cultural dress guidance per market — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-069** — Host onboarding: event best-practice guide — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-070** — Host verification requirement option — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-071** — Host conduct policy acceptance — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-072** — Event moderation queue (new events review) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-073** — Auto-flag risky event patterns (assist, human decides) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-074** — Event capacity oversell protection — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-075** — Duplicate event detection assist — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-076** — Event spam detection (rate + content rules) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-077** — Attendee block enforcement at RSVP — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-078** — Attendee report from event page — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-079** — Event analytics dashboard (hosts) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-080** — Conversion funnel: view→RSVP→attend — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-081** — Ticket revenue report (hosts) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-082** — Check-in rate report — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-083** — Admin events calendar (all tenants) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-084** — Admin event moderation actions — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-085** — Event export CSV (admin) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-086** — Multi-currency ticket display — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-087** — FX snapshot at ticket purchase — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-088** — Invoice numbering for tickets — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-089** — Organiser payout schedule (paid events) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-090** — Organiser payout reports — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-091** — Chargeback handling for tickets — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-092** — Event terms template (per tenant) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-093** — Event privacy notice template — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-094** — Event photo consent notice — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-095** — Under-18 event prohibition policy — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-096** — Event data retention policy (per tenant) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-097** — GDPR export of attendance data — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-098** — Event deletion workflow (past events archive) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-099** — Archive view of past attended events — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+- [ ] **F-WC3-100** — Event organiser trust score (transparent inputs) — acceptance: event lifecycle (create→publish→RSVP→check-in→feedback) is complete and audited
+
+## F-WC4 — Communities, Groups & Forums
+
+- [ ] **F-WC4-001** — Interest-based group creation — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-002** — Group types: public/private/unlisted — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-003** — Group cover image upload — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-004** — Group description with rich text (sanitised) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-005** — Group rules section — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-006** — Join request flow for private groups — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-007** — Invite members to group — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-008** — Member roles: owner/admin/moderator/member — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-009** — Role permission matrix (RBAC) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-010** — Group announcement channel — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-011** — Group discussion feed (threaded) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-012** — Forum threads: title/body/tags — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-013** — Thread categories per group — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-014** — Reply threading (2 levels deep) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-015** — Quote-reply with source link — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-016** — Edit window for posts (15 min, history kept) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-017** — Soft-delete with tombstone — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-018** — Upvote/downvote (no fabricated counts) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-019** — Best-answer marking by thread author — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-020** — Solved/unsolved thread state — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-021** — Thread locking by moderators — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-022** — Thread pinning — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-023** — Thread archiving (read-only) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-024** — Post report reasons — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-025** — Moderation queue for reported posts — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-026** — Auto-moderation rules (keyword/blocklist) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-027** — Shadow-moderation for spam patterns — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-028** — Member mute in group — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-029** — Member ban from group — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-030** — Group ban appeal flow — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-031** — Group audit log for admins — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-032** — Group member directory — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-033** — Member search within group — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-034** — Group invites with expiry — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-035** — Group join promo card (share) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-036** — Group SEO landing pages — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-037** — Group discovery: browse by interest — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-038** — Group discovery: browse by city — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-039** — Trending groups (honest engagement) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-040** — New-member welcome post template — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-041** — Group digest email (weekly, opt-in) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-042** — Group notification granularity (all/mentions/none) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-043** — Mention @user in posts — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-044** — Hashtag support in posts — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-045** — Hashtag browse view — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-046** — Media attachments in posts (moderated) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-047** — Image upload limits per group — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-048** — Link previews (OG unfurl, server-side) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-049** — Link safety check (blocklist domains) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-050** — External-link warning interstitial — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-051** — Spoiler-tag text blocks — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-052** — Polls in threads — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-053** — Poll results visualisation — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-054** — Event creation inside groups — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-055** — Group calendar view — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-056** — Group marketplace board (listings, moderated) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-057** — Listing categories (sell/swap/free) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-058** — Listing expiry (30 days) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-059** — Report listing flow — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-060** — Group wiki/knowledge pages — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-061** — Wiki page version history — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-062** — Wiki edit permissions — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-063** — FAQ section per group — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-064** — Group badges (participation, honest) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-065** — Member tenure display — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-066** — Top contributor list (rolling window) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-067** — Group language setting — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-068** — RTL group rendering — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-069** — Swahili group UI — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-070** — Accessibility: thread navigation by keyboard — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-071** — Accessibility: vote buttons labelled — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-072** — Screen-reader post structure — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-073** — Reduced-data mode (text-only groups) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-074** — Group data export (owner) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-075** — GDPR deletion of member posts (with retention notes) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-076** — Group deletion workflow — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-077** — Group transfer ownership flow — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-078** — Co-admin onboarding checklist — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-079** — Moderator handbook per group type — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-080** — Conflict-resolution guidance pinned post — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-081** — Zero-tolerance policy templates — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-082** — Adult-content group prohibition enforcement — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-083** — Under-18 exclusion enforcement — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-084** — Pro-terror/illegal content prohibition — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-085** — CSAM reporting fast-path (NCMEC links) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-086** — Law-enforcement request procedure doc — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-087** — Group analytics for owners (real metrics) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-088** — Engagement quality metric (replies per thread) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-089** — Spam thread rate monitor — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-090** — Automated toxicity score assist (human review) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-091** — Appeal for moderation action — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-092** — Restorative outcome tracking — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-093** — Group health dashboard (admin) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-094** — Cross-group interest graph (privacy-safe) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-095** — Suggested groups for new members — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-096** — Group onboarding tour — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-097** — Community guidelines acceptance gate — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-098** — Group creation rate limit (anti-spam) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-099** — Bulk post moderation actions (admin) — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+- [ ] **F-WC4-100** — Group notification defaults sensible for new members — acceptance: group lifecycle and forum thread flows work with moderation and RBAC
+
+## F-WC5 — Stories & Ephemeral Content
+
+- [ ] **F-WC5-001** — Story composer: photo upload — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-002** — Story composer: video clip (≤15s) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-003** — Story composer: text card with background — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-004** — Story composer: voice note card — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-005** — Story text overlays with fonts — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-006** — Story sticker: location (opt-in) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-007** — Story sticker: question prompt — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-008** — Story sticker: poll (binary) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-009** — Story sticker: this-or-that — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-010** — Story sticker: countdown (date) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-011** — Story ring on profile avatar — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-012** — Story tray: friends row on home — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-013** — Story tray: sorted by recency — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-014** — Story viewer with tap-to-advance — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-015** — Progress segments indicator — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-016** — Pause on hold gesture — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-017** — Swipe navigation between stories — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-018** — Story expiry: 24 hours — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-019** — Story archive for author (30 days) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-020** — Story highlight reels (persistent, curated) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-021** — Highlight cover images — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-022** — Highlight reordering — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-023** — Story views list (author only) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-024** — Story view privacy note (disclosed) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-025** — Story replies to DM (request flow for non-matches) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-026** — Story question responses inbox — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-027** — Story poll results (author, real numbers) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-028** — Story mute (hide without unfollow) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-029** — Story block enforcement — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-030** — Story report reasons — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-031** — Story moderation queue (reported) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-032** — Nudity detection assist (human confirms) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-033** — Story content policy gate (pre-publish) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-034** — Watermark for reshared content — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-035** — Reshare with attribution — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-036** — Quote-reshare to own story — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-037** — Story reply privacy controls — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-038** — Story audience: everyone/matches/close-friends — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-039** — Close-friends list management — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-040** — Story scheduling (publish later) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-041** — Story drafts (auto-save) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-042** — Story camera with timer — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-043** — Story camera with grid overlay — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-044** — Story camera flash toggle — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-045** — Story camera flip — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-046** — Story upload progress indicator — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-047** — Story retry on failure — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-048** — Story compression (bandwidth-aware) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-049** — Story PWA offline draft support — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-050** — Story push: new story from match — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-051** — Story digest: "3 new stories" notification — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-052** — Quiet-hours respected for story pushes — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-053** — Story analytics for author (views, replies) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-054** — Story performance trend (own stats) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-055** — Story best-posting-time hint (own data) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-056** — Story throwback suggestion (archive) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-057** — Story birthday frame auto-offer — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-058** — Story celebration frames (graduation etc.) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-059** — Cultural frame packs (per market) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-060** — Ramadan/Easter-aware frame packs — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-061** — Story frame marketplace (admin-curated) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-062** — Accessibility: alt text per story media — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-063** — Accessibility: auto-captions for video stories — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-064** — Screen-reader story navigation — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-065** — Reduced-motion: no auto-advance — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-066** — High-contrast text overlay mode — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-067** — RTL story text rendering — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-068** — Swahili story UI — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-069** — Story link sticker (verified domains only) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-070** — External link warning interstitial — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-071** — Story spam rate limiter — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-072** — Story mass-upload protection — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-073** — Story deletion (author, immediate) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-074** — Story deletion audit (policy) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-075** — Reported story fast-hide pending review — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-076** — Appeal story takedown — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-077** — Story content hash dedupe (CDN) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-078** — Story CDN cache strategy — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-079** — Story preload next segment — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-080** — Bandwidth-saver: low-res story mode — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-081** — Data-saver warning on video stories — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-082** — Story retention policy display (24h + 30d archive) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-083** — GDPR story data export — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-084** — Story deletion on account closure — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-085** — Under-18 story audience restrictions — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-086** — Story geo-fencing option (travel mode) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-087** — Travel story tag — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-088** — Home-city story tag — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-089** — Story mention notifications — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-090** — Mention approval before appearing — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-091** — Tagged-story review inbox — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-092** — Collaborative story (event attendees) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-093** — Event story highlights — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-094** — Story freshness ranking (no dark patterns) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-095** — Story upload failure analytics (quality) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-096** — Story composer autosave recovery — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-097** — Story viewer mute-all-stories mode — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-098** — Story weekly recap for author (own data) — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-099** — Story moderation SLA dashboard — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+- [ ] **F-WC5-100** — Story feature flag per tenant — acceptance: story lifecycle (create→publish→view→expire) works with privacy controls
+
+## F-WC6 — Speed Dating & Icebreakers
+
+- [ ] **F-WC6-001** — Scheduled speed-dating event creation — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-002** — Timed rotation engine (3/5/7 min rounds) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-003** — Lobby with tech check before start — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-004** — Auto-assign rotation pairs — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-005** — Round countdown timer visible — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-006** — Round-end chime and auto-switch — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-007** — Private like/pass after each round — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-008** — Mutual reveal after event ends — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-009** — No-fabrication: unmatched rounds show honestly — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-010** — Post-event mutual match notification — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-011** — Skip-round option (no penalty display) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-012** — Break rounds between rotations — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-013** — Host announcement broadcast — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-014** — Host pause/resume rotations — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-015** — Participant drop-out mid-event handling — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-016** — Waitlist for full events — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-017** — Late-join policy (join next round) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-018** — Speed-date themed nights (professionals, faith) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-019** — Age-bracketed speed events — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-020** — City-based speed events — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-021** — Virtual speed dating (video rooms) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-022** — In-person speed dating check-in — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-023** — Scorecard notes (private, per round) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-024** — Scorecard autosave — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-025** — Post-event "who did you like" recap — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-026** — Mutual-like reveal privacy rules — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-027** — One-way like privacy (never revealed) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-028** — Event capacity fairness caps — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-029** — Rotation fairness audit log — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-030** — Round-robin algorithm test suite — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-031** — Odd-participant rotation handling — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-032** — Timezone-correct event display — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-033** — Reminder pushes (24h, 1h) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-034** — Calendar export for events — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-035** — Speed-date profile prompt set — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-036** — Icebreaker prompt library (admin-edited) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-037** — Random icebreaker generator in chat — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-038** — Question-of-the-day push (opt-in) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-039** — Two truths and a lie card game — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-040** — Emoji-only icebreaker round — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-041** — GIF icebreaker reply support — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-042** — Would-you-rather daily question — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-043** — This-or-that profile badges — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-044** — Shared-quiz icebreaker (values) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-045** — Trivia icebreaker (light-hearted) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-046** — Region-specific icebreaker packs — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-047** — Swahili icebreaker pack — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-048** — Arabic icebreaker pack — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-049** — Cultural icebreaker sensitivity review — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-050** — Icebreaker effectiveness metric (replies) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-051** — A/B tested icebreaker copy (opt-in experiment) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-052** — Icebreaker send rate limit — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-053** — Icebreaker from discovery card (one-tap) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-054** — Personalised icebreaker suggestions (deterministic, from profile facts) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-055** — AI icebreaker suggestion with manual fallback (support-only) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-056** — No-auto-send: suggestions require user tap — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-057** — Icebreaker streak tracking (own) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-058** — First-message coach tips panel — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-059** — Conversation starters by intent (marriage/dating) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-060** — Faith-aware conversation starters — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-061** — Professional-context conversation starters — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-062** — Parent-aware conversation starters — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-063** — Accessibility: timer announcements (screen reader) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-064** — Accessibility: keyboard pass/like controls — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-065** — Reduced-motion rotation transitions — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-066** — High-contrast timer display — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-067** — RTL speed-date UI — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-068** — Speed-date analytics for hosts (attendance, matches) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-069** — Participant satisfaction survey — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-070** — Repeat-attendance tracking (honest) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-071** — No-show handling policy — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-072** — Refund policy for paid speed events — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-073** — Ticket transfer for speed events — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-074** — Host conduct guidelines — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-075** — Participant conduct guidelines — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-076** — Report during speed event — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-077** — Emergency exit during round — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-078** — Moderator shadowing option — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-079** — Under-18 prohibition enforcement — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-080** — Verified-only speed events option — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-081** — Speed-date success story capture (consent) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-082** — Speed-date feature flag per tenant — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-083** — Speed-date admin calendar — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-084** — Rotation fairness A/B test harness — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-085** — Post-event data export (organiser) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-086** — Event replay of pairings (audit only) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-087** — Anti-gaming: like-pass pattern abuse detection — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-088** — Anti-spam: one account per event check — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-089** — Multi-account collusion detection assist — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-090** — Speed-date room capacity load test — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-091** — Speed-date SLO monitoring hooks — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-092** — Speed-date incident runbook — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-093** — Localization sweep for speed-date strings — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-094** — Printable scorecard fallback (in-person) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-095** — Offline check-in fallback (in-person) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-096** — Badge printer integration point (in-person) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-097** — Venue staff training checklist — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-098** — Speed-date event template library — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-099** — Rotation seat-number system (in-person) — acceptance: speed-dating session and icebreaker flows function with honest matching
+- [ ] **F-WC6-100** — Post-event organiser debrief template — acceptance: speed-dating session and icebreaker flows function with honest matching
+
+## F-WC7 — Compatibility Science
+
+- [ ] **F-WC7-001** — Values questionnaire (30 items) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-002** — Attachment-style questionnaire (validated) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-003** — Love-language assessment — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-004** — Communication-style assessment — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-005** — Lifestyle compatibility grid — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-006** — Family-planning values questions — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-007** — Faith & spirituality questions — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-008** — Financial-habits questions — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-009** — Ambition & career questions — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-010** — Humour-style questions — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-011** — Questionnaire progress autosave — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-012** — Questionnaire resume later — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-013** — Skip-question option with consent note — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-014** — Deterministic compatibility score (no AI required) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-015** — Score components breakdown display — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-016** — Compatibility explanation card (why) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-017** — Strengths/areas panel per pair — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-018** — Shared-values highlight list — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-019** — Difference-awareness list (honest) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-020** — Dealbreaker flags (mutual disclosure) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-021** — Dealbreaker hard-filter option — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-022** — Questionnaire retake cooldown (30 days) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-023** — Score-change history (own) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-024** — Match-ranking input: compatibility weight — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-025** — Compatibility filter in search — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-026** — Minimum-score preference setting — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-027** — Badge: values-complete profile — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-028** — Badge: verified-answers consistency — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-029** — Answer-consistency check (trap questions) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-030** — Questionnaire completion nudge sequence — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-031** — Questionnaire privacy scope setting — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-032** — Answer visibility control (matches only) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-033** — Share-compatibility-card with match — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-034** — Compatibility card print/PDF — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-035** — Relationship-goals alignment meter — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-036** — Timeline-alignment meter (marriage etc.) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-037** — Children-alignment meter — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-038** — Location-flexibility alignment meter — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-039** — Relocation openness questions — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-040** — Long-distance tolerance questions — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-041** — Pets & home questions — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-042** — Health & wellness questions (sensitive, optional) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-043** — Substance-use questions (optional, honest) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-044** — Political-values questions (optional) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-045** — Conflict-resolution style questions — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-046** — Independence-vs-togetherness scale — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-047** — Social-energy (introvert/extrovert) scale — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-048** — Adventure-vs-routine scale — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-049** — Question weighting admin console — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-050** — Question bank admin CRUD — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-051** — Question localisation (EN/SW/AR) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-052** — Question cultural review per market — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-053** — Question accessibility (plain language) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-054** — Reading-level review of questions — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-055** — Adaptive question order (deterministic) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-056** — Branching questionnaire paths — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-057** — Research-backed instrument citations (docs) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-058** — Psychometric validity notes (docs) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-059** — Annual instrument review policy — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-060** — Bias audit of question set — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-061** — Fairness test: score distribution by group — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-062** — No-protected-class-discrimination check — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-063** — Score normalisation across locales — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-064** — Score confidence indicator (answer completeness) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-065** — Low-completeness score suppression note — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-066** — Compatibility API endpoint (auth-gated) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-067** — Compatibility data export (own answers) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-068** — GDPR deletion of questionnaire data — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-069** — Questionnaire consent management — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-070** — Under-18 questionnaire restrictions — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-071** — Couple-mode: compare answers together view — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-072** — Couple discussion prompts from results — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-073** — Relationship-coach tie-in (optional service) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-074** — Monthly compatibility check-in prompt (couples) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-075** — Score-change conversation suggestions — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-076** — Anniversary compatibility recap (couples) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-077** — A/B test: question order impact (opt-in) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-078** — Experiment tracking hooks (ExperimentService) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-079** — Completion-rate analytics (aggregate) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-080** — Drop-off question analytics (aggregate) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-081** — Question clarity feedback button — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-082** — Report problematic question flow — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-083** — Question moderation (community reports) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-084** — Screen-reader questionnaire flow — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-085** — Keyboard-only questionnaire completion — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-086** — Reduced-motion progress animations — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-087** — High-contrast score cards — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-088** — RTL questionnaire rendering — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-089** — Swahili questionnaire localisation — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-090** — Compatibility feature flag per tenant — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-091** — Compatibility admin dashboard (aggregate) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-092** — Data pipeline: compatibility analytics export — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-093** — Research data-sharing policy (opt-in only) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-094** — Instrument versioning & migration — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-095** — Retake triggers (life-event prompts) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-096** — Partner-absence sensitivity in copy — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-097** — Grief-aware questionnaire copy review — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-098** — Compatibility score caching strategy — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-099** — Questionnaire analytics anonymisation review — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+- [ ] **F-WC7-100** — Instrument accessibility audit (annual) — acceptance: compatibility questionnaire and scoring are deterministic and explainable
+
+## F-WC8 — Date Planning & Experiences
+
+- [ ] **F-WC8-001** — Date idea library (curated, per city) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-002** — Date idea categories (outdoor, food, culture) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-003** — Budget filters for date ideas — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-004** — Time-of-day filters (morning/evening) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-005** — Season-aware date ideas — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-006** — Weather-aware date suggestions (API hook) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-007** — Date idea ratings (from real attendees) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-008** — Save idea to wishlist — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-009** — Share idea to chat (one-tap) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-010** — Plan-a-date flow from match chat — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-011** — Date plan: date/time/location/agenda — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-012** — Invite match to date plan — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-013** — Accept/decline date plan — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-014** — Propose-alternative flow — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-015** — Date plan shared card view — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-016** — Date plan calendar sync (.ics) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-017** — Date reminder (24h/2h) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-018** — Date countdown widget — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-019** — Getting-there directions link (maps deep link) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-020** — Shared taxi/ride planning note — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-021** — Cost-splitting note (transparent) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-022** — Bill-split calculator (simple) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-023** — Restaurant suggestion list (per city) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-024** — Restaurant reservation deep links (partner) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-025** — Café quiet-meeting suggestions — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-026** — First-date safety tips card — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-027** — Public-venue preference setting — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-028** — Daytime-first-date suggestion logic — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-029** — Date check-in safety integration (DateSafetyService) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-030** — Post-date thank-you message prompt — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-031** — Post-date mutual feedback (private) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-032** — Date journal entry (couples) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-033** — Date photo album (mutual consent) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-034** — Anniversary tracker from first date — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-035** — Repeat-date suggestions (based on liked ideas) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-036** — Surprise-date planner (curated box partners) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-037** — Experience vouchers (paid, transparent) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-038** — Gift-attached date invite — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-039** — Group date planning (double date) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-040** — Group date poll for scheduling — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-041** — Accessibility venue filters (step-free, captions) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-042** — Sensory-friendly venue tags — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-043** — Quiet-venue tags (hearing safety) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-044** — Venue noise-level indicator — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-045** — Venue price-level indicator — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-046** — Venue opening-hours accuracy check — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-047** — Venue closure-alert integration point — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-048** — Dietary-friendly venue filters (halal, veg) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-049** — Faith-friendly venue filters — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-050** — Alcohol-free venue filter — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-051** — Family-friendly venue filter — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-052** — Pet-friendly venue filter — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-053** — Outdoor seating filter — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-054** — Romantic-intensity tag (low-key/romantic) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-055** — Active-date ideas (hikes, sports) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-056** — Creative-date ideas (pottery, painting) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-057** — Volunteer-date ideas (giving back) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-058** — Cultural-date ideas (museums, galleries) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-059** — Live-music date ideas — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-060** — Sports-event date ideas — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-061** — Day-trip date ideas — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-062** — Staycation date ideas (disclosed, safety notes) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-063** — Long-distance virtual date ideas — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-064** — Budget-free date ideas collection — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-065** — Rainy-day date ideas — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-066** — Summer/winter date idea rotations — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-067** — City guides for first dates (editorial) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-068** — Local-insider tips (community-submitted, moderated) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-069** — Date-planning coach tips (deterministic) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-070** — Conversation-topic suggestions per venue type — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-071** — Date-outfit suggestion cards (light-hearted) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-072** — Date etiquette tips per culture — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-073** — Split-the-bill social guidance (no pressure patterns) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-074** — Date idea submission flow (community) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-075** — Date idea moderation queue — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-076** — Duplicate idea merge assist — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-077** — Idea freshness review cadence — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-078** — Partner-venue offers (disclosed sponsorship) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-079** — Voucher redemption flow — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-080** — Voucher expiry policy display — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-081** — Refund policy for experiences — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-082** — Invoice for experience purchases — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-083** — Date-plan analytics (planning completion) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-084** — Idea engagement analytics (real actions only) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-085** — City coverage dashboard (admin) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-086** — Venue data import pipeline — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-087** — Venue data staleness monitor — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-088** — Date-planning PWA offline view of plans — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-089** — Push: date tomorrow reminder — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-090** — Reschedule flow with notifications — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-091** — Cancellation flow with politeness guidance — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-092** — No-show handling guidance — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-093** — Post-date safety report shortcut — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-094** — Date-plan sharing to trusted friend (safety) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-095** — Live location-share during date (opt-in, timed) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-096** — Auto-expire of shared location (2h) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-097** — Date-planning feature flag per tenant — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-098** — Date idea localisation (SW/AR) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-099** — RTL date-planning UI — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+- [ ] **F-WC8-100** — Date-plan feature usage analytics (opt-in) — acceptance: date planning workflow (idea→plan→confirm→remind) works with real partner integrations
+
+## F-WC9 — Gifting & Digital Goods
+
+- [ ] **F-WC9-001** — Virtual gift catalogue (curated) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-002** — Gift categories (flowers, sweets, playful) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-003** — Free gifts (earnable credits) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-004** — Paid gifts (credits purchase) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-005** — Gift preview animation (respectful, muted default) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-006** — Send gift in chat — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-007** — Send gift with personal message — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-008** — Gift receipt in chat timeline — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-009** — Gift notification to recipient — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-010** — Decline-and-refund gift option — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-011** — Gift anonymity toggle policy (never fully anonymous) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-012** — Gift history (sent/received) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-013** — Gift wishlist on profile (opt-in) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-014** — Surprise-gift scheduling (date-based) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-015** — Birthday auto-gift suggestion (user confirms) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-016** — Anniversary gift suggestions — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-017** — Seasonal gift collections (Valentine, Eid, Christmas) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-018** — Culturally-appropriate gift curation per market — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-019** — Gift moderation (no explicit/illegal items) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-020** — Gift content policy enforcement — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-021** — Gift spend cap setting (self-imposed) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-022** — Parental-style spend alerts (member-configured) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-023** — Gift refund policy display — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-024** — Gift invoice/receipt (PDF) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-025** — Gift tax handling note — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-026** — Gift FX snapshot at purchase — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-027** — Physical gift fulfilment partner integration point — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-028** — Shipping address privacy rules (masked) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-029** — Physical gift tracking status — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-030** — Delivery confirmation flow — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-031** — Failed-delivery refund flow — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-032** — Charity gift option (donate in match name) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-033** — Charity partner list (per market) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-034** — Gift impact transparency report — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-035** — Digital goods: profile themes — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-036** — Digital goods: badge packs — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-037** — Digital goods: frame packs — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-038** — Digital goods: sticker packs — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-039** — Sticker packs in chat — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-040** — Custom sticker upload (moderated) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-041** — Sticker moderation queue — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-042** — Theme preview before purchase — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-043** — Theme gift to match — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-044** — Owned-goods inventory page — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-045** — Refund policy for digital goods — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-046** — Digital goods transfer rules (non-transferable) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-047** — Gift fraud detection (stolen-card gifting patterns) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-048** — Chargeback clawback of gifts policy — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-049** — Gift credits ledger integration (WalletService) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-050** — Gift idempotency keys (double-send protection) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-051** — Gift rate limit per user — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-052** — Anti-spam gift patterns detection — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-053** — Gift analytics (aggregate, honest) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-054** — Popular gifts chart (real sales) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-055** — Gift conversion analytics — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-056** — Catalogue admin CRUD — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-057** — Catalogue media upload (Media Library) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-058** — No hardcoded image URLs (uploads only) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-059** — Catalogue pricing per currency — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-060** — Catalogue availability per tenant — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-061** — Gift A/B test hooks — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-062** — Gift push notification granularity — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-063** — Quiet hours respected for gift pushes — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-064** — Gift receipt email (optional) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-065** — Gift copy localisation (EN/SW/AR) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-066** — RTL gift UI — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-067** — Screen-reader gift flow — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-068** — Keyboard gift sending — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-069** — Reduced-motion gift animations — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-070** — High-contrast gift cards — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-071** — Gift accessibility: alt text on gift art — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-072** — Under-18 gifting restrictions — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-073** — Geo-restricted gifts (legal items only) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-074** — Gift terms acceptance at first send — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-075** — Gift dispute resolution flow — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-076** — Gift support macros (Support desk) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-077** — Gift data export (own history) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-078** — GDPR deletion of gift messages (policy notes) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-079** — Gift retention policy display — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-080** — Gift catalogue staleness review — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-081** — Seasonal catalogue rotation calendar — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-082** — Gift bundling (date + gift packages) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-083** — Corporate gifting prohibition policy — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-084** — Money-cash-gift prohibition policy (compliance) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-085** — Anti-bribery compliance note (gifts) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-086** — Suspicious-gift-pattern admin review queue — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-087** — Gift-feature kill switch (admin) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-088** — Gift load test (catalogue browsing) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-089** — Gift CDN asset optimisation — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-090** — Gift lazy-load for slow networks — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-091** — Gift PWA offline catalogue cache — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-092** — Gift deep link (share a gift idea) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-093** — Gift suggestion engine (deterministic, occasion-based) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-094** — No dark-pattern urgency timers on gifts — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-095** — Transparent pricing always visible pre-purchase — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-096** — Gift catalogue search and filters — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-097** — Gift-send confirmation dialog (anti-mistap) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-098** — Gift delivery-retry queue — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-099** — Gift notification batching (no spam) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+- [ ] **F-WC9-100** — Gift annual transparency report (aggregate) — acceptance: gift catalogue, purchase and delivery flows are transparent and auditable
+
+## F-WC10 — Wallet, Credits & Transfers
+
+- [ ] **F-WC10-001** — Wallet auto-created on registration — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-002** — Credit balance display (wallet page) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-003** — Credit purchase via 6 gateways — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-004** — Credit bundles (configurable packages) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-005** — Bonus-credit promotions (transparent terms) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-006** — Credit ledger with running balance — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-007** — Ledger entry types (purchase, gift, spend, refund) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-008** — Idempotent credit via reference key — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-009** — Double-spend protection (DB transaction) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-010** — Wallet password/PIN for transfers — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-011** — Peer credit transfer (verified members only) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-012** — Transfer daily cap — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-013** — Transfer fee policy display (transparent) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-014** — Transfer recipient eligibility rules — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-015** — Anti-money-laundering transfer monitoring — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-016** — Suspicious-transfer admin review queue — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-017** — Transfer dispute flow — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-018** — Credit expiry policy (displayed) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-019** — Expiry reminders before credits lapse — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-020** — Expired-credits ledger entries — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-021** — Credit refund workflow (admin) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-022** — Refund audit trail — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-023** — Chargeback clawback of credits — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-024** — Wallet statement export (CSV) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-025** — Wallet statement PDF — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-026** — Multi-currency wallet display — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-027** — FX snapshot at purchase (stored) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-028** — Credit-to-cash prohibition policy (compliance) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-029** — KYC threshold for large transfers — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-030** — KYC integration point (provider-agnostic) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-031** — Wallet freeze (fraud hold) capability — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-032** — Wallet freeze appeal flow — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-033** — Wallet close & residual-credit policy — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-034** — Wallet closure refund policy — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-035** — Wallet re-open after closure policy — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-036** — Ledger integrity check command (sum match) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-037** — Ledger reconciliation job (daily) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-038** — Ledger anomaly alerts (admin) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-039** — Wallet security: device confirmation for transfers — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-040** — Wallet security: email confirm for large transfers — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-041** — Wallet login-history display — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-042** — Wallet 2FA requirement option — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-043** — Wallet notification granularity — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-044** — Quiet hours respected for wallet alerts — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-045** — Low-balance alerts (opt-in) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-046** — Top-up reminder (opt-in, no dark patterns) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-047** — Auto-top-up feature (explicit opt-in only) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-048** — Auto-top-up cap and cancel anytime — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-049** — Subscription-from-wallet option — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-050** — Gift-from-wallet integration — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-051** — Boost-from-wallet integration — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-052** — Pay-to-chat from wallet (MessageGate) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-053** — Wallet API endpoints (auth-gated) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-054** — Wallet webhook events (outbound) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-055** — Wallet admin console (all wallets, scoped) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-056** — Admin manual credit adjustment (audited, dual-control) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-057** — Dual-control approval for large adjustments — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-058** — Wallet support macros — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-059** — Wallet FAQ content (CMS) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-060** — Wallet onboarding tour — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-061** — Wallet empty-state education — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-062** — Credit-unit naming per tenant (coins/credits) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-063** — Wallet currency per tenant setting — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-064** — Wallet rounding rules per currency — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-065** — Wallet minimum top-up amounts — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-066** — Wallet maximum balance cap — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-067** — Wallet per-transaction cap — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-068** — Wallet velocity checks (rate limiting) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-069** — Velocity-rule admin editor — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-070** — FraudScorer integration for wallet actions — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-071** — Wallet action audit events (AuditEvents) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-072** — Wallet PWA offline balance cache (read-only) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-073** — Wallet push: purchase confirmation — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-074** — Wallet email: purchase receipt — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-075** — Wallet SMS: large-transfer alert (opt-in) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-076** — Wallet data export (GDPR) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-077** — Wallet retention policy (10y financial records) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-078** — Wallet accessibility: balance announcements — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-079** — Keyboard transfer flow — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-080** — Screen-reader ledger table — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-081** — High-contrast wallet UI — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-082** — RTL wallet UI — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-083** — Swahili wallet localisation — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-084** — Wallet feature flag per tenant — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-085** — Wallet load test (ledger writes) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-086** — Wallet SLO: ledger write p95 < 300ms — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-087** — Wallet incident runbook — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-088** — Wallet migration/backfill runbook — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-089** — Ledger immutability enforcement (no updates/deletes) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-090** — Ledger append-only DB trigger note — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-091** — Wallet backup strategy (financial data) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-092** — Wallet disaster-recovery drill — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-093** — PCI-DSS scope note (tokenised payments) — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-094** — SOC2-aligned control mapping doc — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-095** — Financial-audit evidence export — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-096** — Wallet balance snapshot reporting — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-097** — Wallet fraud-rule versioning — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-098** — Transfer recipient rate limiting — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-099** — Ledger search by reference — acceptance: wallet ledger operations are idempotent, auditable and consistent
+- [ ] **F-WC10-100** — Wallet admin action dual-logging — acceptance: wallet ledger operations are idempotent, auditable and consistent
+
+## F-WC11 — Referral, Affiliate & Growth Loops
+
+- [ ] **F-WC11-001** — Unique referral code per member — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-002** — Custom vanity referral code (availability check) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-003** — Referral link with tracking param — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-004** — QR code for referral link — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-005** — Share referral via WhatsApp deep link — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-006** — Share referral via SMS — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-007** — Share referral via email — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-008** — Share referral via copy-link — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-009** — Referral landing page (SEO, per tenant) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-010** — Invite-by-contact-upload (privacy-safe matching, opt-in) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-011** — Contact-upload consent screen — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-012** — Contact-upload hashing (never store raw numbers) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-013** — Invite non-registered friends (email/SMS invites) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-014** — Invite expiry window (30 days) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-015** — Referral status tracker (pending/joined/rewarded) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-016** — Reward: signup bonus credits — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-017** — Reward: first-purchase bonus for inviter — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-018** — Reward: first-purchase bonus for invitee — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-019** — Reward triggers defined in settings (DB) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-020** — Reward caps (anti-abuse) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-021** — Self-referral prevention — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-022** — Duplicate-account referral detection assist — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-023** — Device-fingerprint referral abuse assist — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-024** — IP-cluster referral abuse assist — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-025** — Referral fraud review queue (admin) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-026** — Revoke fraudulent rewards (audited) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-027** — Reward clawback on chargeback — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-028** — Referral terms acceptance (transparent) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-029** — Referral terms versioning — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-030** — Referral program pause/kill switch — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-031** — Per-tenant referral configuration — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-032** — Tiered referral rewards (milestones) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-033** — Milestone badges (10/50/100 invites) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-034** — Leaderboard (opt-in, honest counts) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-035** — Leaderboard anti-gaming checks — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-036** — Referral contest framework (seasonal) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-037** — Contest rules templates — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-038** — Contest prize fulfilment tracking — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-039** — Referral payout for affiliates (cash) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-040** — Affiliate application flow — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-041** — Affiliate approval workflow (admin) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-042** — Affiliate dashboard (clicks, joins, conversions) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-043** — Click tracking with dedupe — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-044** — Conversion attribution window settings — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-045** — Multi-touch attribution note (honesty) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-046** — Affiliate payout schedule — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-047** — Affiliate payout reports — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-048** — Affiliate invoice submission flow — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-049** — Tax form collection (W-8/NTN equivalents) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-050** — Affiliate fraud detection (cookie stuffing etc.) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-051** — Affiliate violation warnings workflow — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-052** — Affiliate termination workflow — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-053** — Affiliate terms acceptance — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-054** — Lifetime vs first-purchase commission options — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-055** — Recurring-commission option (subscriptions) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-056** — Commission hold period (chargeback safety) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-057** — Affiliate coupon-code attribution — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-058** — Offline referral code entry field — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-059** — Referral code entry at registration — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-060** — Referral code entry post-registration window — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-061** — Referral notification to inviter (real events only) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-062** — Weekly referral digest email (opt-in) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-063** — Referral progress bar (own invites) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-064** — Referral empty-state education — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-065** — Referral onboarding tour — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-066** — Referral FAQ (CMS content) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-067** — Referral privacy policy segment — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-068** — Referral data export (own data) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-069** — GDPR deletion of invitee contact hashes — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-070** — Referral retention policy display — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-071** — Referral analytics (aggregate conversion) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-072** — Funnel analytics: view→invite→join — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-073** — Channel performance analytics — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-074** — Referral experiment framework (reward amounts) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-075** — Referral A/B test harness — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-076** — Referral copy localisation (EN/SW/AR) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-077** — RTL referral UI — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-078** — Screen-reader referral flow — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-079** — Keyboard share-sheet access — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-080** — High-contrast referral cards — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-081** — Referral PWA share-target support — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-082** — Referral deep links from push — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-083** — Referral feature flag per tenant — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-084** — Referral API endpoint (auth-gated) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-085** — Referral outbound webhook events — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-086** — Referral admin console (all referrals, scoped) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-087** — Manual reward adjustment (audited) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-088** — Referral dispute resolution flow — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-089** — Referral support macros — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-090** — Referral load test (leaderboard reads) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-091** — Referral SLO monitoring hooks — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-092** — Referral incident runbook — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-093** — Annual referral program review — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-094** — Market-specific referral compliance check — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-095** — Anti-spam: invite sending rate limits — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-096** — Anti-spam: invite content templating only (no custom spam text) — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-097** — Unsubscribe honoured for referral invites — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-098** — Referral invite suppression list — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-099** — Referral code abuse auto-disable — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+- [ ] **F-WC11-100** — Affiliate cookie policy page — acceptance: referral lifecycle (invite→join→reward) is fraud-resistant and transparent
+
+## F-WC12 — Loyalty, Rewards & Streaks
+
+- [ ] **F-WC12-001** — Loyalty points earning rules (DB-configured) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-002** — Points for profile completion — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-003** — Points for verification — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-004** — Points for daily check-in (honest, capped) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-005** — Points for purchasing packages — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-006** — Points for attending events — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-007** — Points for community contributions — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-008** — Points ledger (append-only) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-009** — Points balance display — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-010** — Points expiry policy (displayed) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-011** — Expiry reminders before points lapse — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-012** — Points-to-credits conversion (transparent rate) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-013** — Points redemption catalogue — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-014** — Redemption: profile boost — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-015** — Redemption: super like pack — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-016** — Redemption: theme/frame packs — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-017** — Redemption: event ticket discount — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-018** — Redemption: gift voucher — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-019** — Redemption limits per period — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-020** — Redemption idempotency (double-redeem protection) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-021** — Tier system (Bronze/Silver/Gold/Platinum) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-022** — Tier qualification thresholds (displayed) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-023** — Tier benefits matrix (transparent) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-024** — Tier requalification period — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-025** — Tier downgrade policy (notice given) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-026** — Tier badge display on profile — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-027** — Tier badge moderation rules — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-028** — Streaks: daily profile-visit streak — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-029** — Streaks: conversation streak (mutual, opt-in) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-030** — Streaks: event attendance streak — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-031** — Streak freeze tokens (missed-day forgiveness) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-032** — Streak freeze earning rules — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-033** — Streak reminders (opt-in, no nagging) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-034** — Streak milestone celebrations — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-035** — Streak transparency: how it works page — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-036** — Anti-gaming streak detection (automated actions) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-037** — No-fake-engagement: streaks track real actions only — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-038** — Streak reset policy display — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-039** — Streak pause for account pause — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-040** — Streak pause for safety bans — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-041** — Rewards calendar (seasonal) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-042** — Advent-style daily rewards (opt-in) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-043** — Ramadan reward calendar (market-aware) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-044** — Holiday reward calendars per market — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-045** — Reward notification granularity — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-046** — Quiet hours respected for reward pushes — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-047** — Reward copy localisation (EN/SW/AR) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-048** — RTL rewards UI — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-049** — Loyalty admin console (rules editor) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-050** — Points-rule versioning — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-051** — Points adjustment (admin, audited) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-052** — Bulk points grant (campaigns, audited) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-053** — Points fraud detection (velocity checks) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-054** — Suspicious-points review queue — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-055** — Points clawback on fraud — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-056** — Loyalty liability reporting (finance) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-057** — Points ledger reconciliation job — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-058** — Points ledger integrity check — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-059** — Loyalty program pause/kill switch — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-060** — Per-tenant loyalty configuration — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-061** — Loyalty terms acceptance — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-062** — Loyalty terms versioning — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-063** — Loyalty FAQ (CMS) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-064** — Loyalty data export (own activity) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-065** — GDPR deletion interaction (points history retained per policy) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-066** — Loyalty retention policy display — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-067** — Loyalty analytics (earn/burn rates) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-068** — Tier distribution analytics — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-069** — Reward redemption analytics — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-070** — Streak participation analytics — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-071** — Loyalty experiment framework (earn rates) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-072** — Loyalty A/B test harness — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-073** — Screen-reader points table — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-074** — Keyboard redemption flow — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-075** — High-contrast tier badges — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-076** — Reduced-motion celebration effects — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-077** — Accessibility: streak status announcements — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-078** — Loyalty PWA badge for streak — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-079** — Loyalty push: streak at risk (opt-in) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-080** — Loyalty email: monthly points statement — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-081** — Loyalty SMS: tier upgrade (opt-in) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-082** — Loyalty API endpoint (auth-gated) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-083** — Loyalty outbound webhook events — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-084** — Loyalty feature flag per tenant — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-085** — Loyalty load test (ledger writes) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-086** — Loyalty SLO monitoring hooks — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-087** — Loyalty incident runbook — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-088** — Loyalty audit evidence export — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-089** — Annual loyalty program review — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-090** — Loyalty program fairness audit — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-091** — Points inflation monitoring — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-092** — Reward cost forecasting model — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-093** — Loyalty budget controls (admin) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-094** — Anti-churn reward suppression (no dark patterns) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-095** — Honest engagement policy sign-off (loyalty) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-096** — Loyalty earn-rate market calibration — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-097** — Points statement PDF export — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-098** — Tier-benefit claim tracking — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-099** — Streak data export (own activity) — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+- [ ] **F-WC12-100** — Loyalty notification preference centre — acceptance: loyalty accrual and redemption are deterministic, honest and auditable
+
+## F-WC13 — Creator & Ambassador Programme
+
+- [ ] **F-WC13-001** — Creator application flow — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-002** — Creator eligibility criteria (displayed) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-003** — Creator approval workflow (admin) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-004** — Creator profile badge — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-005** — Creator bio enhancements — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-006** — Creator content: dating-advice posts — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-007** — Creator content: video tips (hosted externally) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-008** — Creator content: voice tips — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-009** — Creator content scheduling — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-010** — Creator content moderation queue — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-011** — Creator content comment moderation — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-012** — Creator follower model (real followers) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-013** — Creator notification fan-out (rate-capped) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-014** — Creator analytics dashboard (views, saves) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-015** — Creator engagement quality metric — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-016** — Creator payout eligibility thresholds — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-017** — Creator payout schedule — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-018** — Creator payout reports — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-019** — Creator invoice submission flow — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-020** — Creator tax documentation flow — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-021** — Creator terms acceptance — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-022** — Creator code of conduct acceptance — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-023** — Creator violation warning workflow — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-024** — Creator suspension workflow — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-025** — Creator reinstatement appeal — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-026** — Ambassador programme per city — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-027** — Ambassador responsibilities checklist — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-028** — Ambassador event hosting tools — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-029** — Ambassador referral codes — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-030** — Ambassador performance dashboard — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-031** — Ambassador tier progression — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-032** — Ambassador perks catalogue — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-033** — Ambassador swag fulfilment tracking — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-034** — Ambassador monthly briefing (email) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-035** — Ambassador community group — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-036** — Ambassador feedback channel to product — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-037** — Ambassador NPS tracking — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-038** — Creator content rights policy — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-039** — Creator licensing terms (platform use) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-040** — Creator content takedown process — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-041** — DMCA-style notice handling — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-042** — Creator revenue-share transparency page — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-043** — Creator monetisation: paid content option — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-044** — Paid content checkout (gateways) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-045** — Paid content access control — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-046** — Paid content refund policy — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-047** — Creator tipping (credits-based) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-048** — Tip payout conversion rules — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-049** — Creator goal-setting tools (editorial calendar) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-050** — Creator content performance insights — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-051** — Creator best-time-to-post hints (own data) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-052** — Creator collaboration tools (duo content) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-053** — Creator mentorship pairing (senior→junior) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-054** — Creator onboarding course — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-055** — Creator style guide — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-056** — Creator photography tips guide — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-057** — Creator safety guidelines (doxxing etc.) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-058** — Creator privacy controls (contact hiding) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-059** — Creator anti-harassment toolkit — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-060** — Creator blocking tools — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-061** — Creator report fast-lane — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-062** — Creator legal-aid resource list — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-063** — Under-18 creator prohibition — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-064** — Creator identity verification requirement — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-065** — Creator re-verification cadence — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-066** — Creator content AI-assist disclaimer (support-only) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-067** — Creator content originality checks (assist) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-068** — Plagiarism handling workflow — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-069** — Creator sponsor disclosure rules — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-070** — Sponsored-content labelling enforcement — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-071** — Creator ad-policy compliance check — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-072** — Creator brand-safety scoring (assist + human) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-073** — Creator crisis-comms playbook — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-074** — Ambassador gift/tax compliance note — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-075** — Creator programme per-tenant config — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-076** — Creator programme kill switch — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-077** — Creator analytics data export — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-078** — GDPR creator data handling — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-079** — Creator retention policy display — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-080** — Creator copy localisation (EN/SW/AR) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-081** — RTL creator studio UI — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-082** — Screen-reader creator dashboard — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-083** — Keyboard content scheduling — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-084** — High-contrast creator analytics — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-085** — Creator programme analytics (aggregate) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-086** — Ambassador impact measurement (real events) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-087** — Creator churn monitoring — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-088** — Creator satisfaction survey cadence — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-089** — Creator advisory board charter — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-090** — Creator programme annual review — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-091** — Creator content archival policy — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-092** — Creator exit workflow (content handling) — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-093** — Creator payout fraud detection — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-094** — Payout hold on suspicious activity — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-095** — Creator dispute resolution flow — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-096** — Creator support macros — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-097** — Creator feature flag per tenant — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-098** — Creator content SLA dashboard — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-099** — Ambassador recruitment funnel analytics — acceptance: creator onboarding, content and payout flows are complete and compliant
+- [ ] **F-WC13-100** — Creator programme compliance calendar — acceptance: creator onboarding, content and payout flows are complete and compliant
+
+## F-WC14 — Coaching & Relationship Advice
+
+- [ ] **F-WC14-001** — Coach application and vetting flow — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-002** — Coach credential verification — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-003** — Coach profile page (specialties, rates) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-004** — Coach availability calendar — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-005** — Session booking flow — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-006** — Session rescheduling flow — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-007** — Session cancellation policy display — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-008** — Session reminder notifications (24h/1h) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-009** — Video session via video-date infrastructure — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-010** — Audio session option — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-011** — Chat-session option (time-boxed) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-012** — Session notes (coach-private, encrypted) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-013** — Client session summary (shared, opt-in) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-014** — Session action items (couples homework) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-015** — Couples-coaching booking (both partners) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-016** — Partner-invite for joint session — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-017** — Session package bundles (transparent pricing) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-018** — Session checkout via gateways — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-019** — Session invoice/receipt (PDF) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-020** — Session refund policy — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-021** — No-show policy (both sides) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-022** — Coach rating & review (post-session, verified) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-023** — Review moderation queue — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-024** — Coach ranking (transparent factors) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-025** — Coach calendar sync (.ics) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-026** — Coach timezone management — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-027** — Coach payout schedule — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-028** — Coach payout reports — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-029** — Coach commission structure (displayed) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-030** — Coach tax documentation — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-031** — Coach terms acceptance — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-032** — Coach code of conduct — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-033** — Coach misconduct reporting fast-lane — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-034** — Coach suspension workflow — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-035** — Coach appeals process — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-036** — Advice library (articles by coaches) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-037** — Advice categories (first dates, breakups, marriage) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-038** — Advice content moderation — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-039** — Advice content review cadence — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-040** — Expert Q&A sessions (scheduled) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-041** — Q&A question submission flow — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-042** — Q&A upvoting (honest) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-043** — Q&A archival — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-044** — Self-guided courses (modular content) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-045** — Course progress tracking — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-046** — Course completion certificates — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-047** — Course quizzes (self-assessment) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-048** — Course reflection journal — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-049** — Couples course (shared progress) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-050** — Course feedback surveys — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-051** — Course content versioning — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-052** — Free vs paid course tiers — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-053** — Course checkout flow — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-054** — Course refund policy (14-day) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-055** — Crisis-resources page (always prominent) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-056** — Emergency-services guidance per country — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-057** — Domestic-violence resource links (per market) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-058** — Mental-health first-aid copy guidance — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-059** — Suicide-prevention resource links — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-060** — Scope-of-service disclaimer (not therapy) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-061** — Therapy referral directory (per market) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-062** — Coach-client boundary policy — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-063** — Confidentiality policy (session privacy) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-064** — Session recording prohibition — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-065** — Under-18 coaching prohibition policy — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-066** — Parental-consent framework (future) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-067** — Coaching quality rubric (internal) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-068** — Coach supervision/mentoring structure — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-069** — Coach continuing-education requirement — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-070** — Coach community of practice — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-071** — Coach feedback channel to product — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-072** — Coaching demand forecasting (aggregate) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-073** — Coach supply dashboard (admin) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-074** — Session utilisation analytics — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-075** — Outcome-tracking survey (self-reported, honest) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-076** — Coaching experiment framework — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-077** — Coaching copy localisation (EN/SW/AR) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-078** — RTL coaching UI — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-079** — Screen-reader booking flow — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-080** — Keyboard calendar navigation — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-081** — High-contrast coach profiles — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-082** — Coaching PWA booking reminders — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-083** — Coaching API endpoints (auth-gated) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-084** — Coaching feature flag per tenant — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-085** — Coaching data export (own bookings) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-086** — GDPR deletion of session notes — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-087** — Coaching retention policy display — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-088** — Coaching annual programme review — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-089** — Coach credential expiry monitoring — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-090** — Session dispute resolution flow — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-091** — Coaching support macros — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-092** — Coaching incident runbook — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-093** — Coaching SLO: booking confirmation < 5s — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-094** — Coaching load test (calendar reads) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-095** — Coaching SLA: support response 24h — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-096** — Session-booking accessibility audit — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-097** — Coach calendar conflict detection — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-098** — Coaching package auto-expiry policy — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-099** — Client goal-tracking dashboard (self-reported) — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+- [ ] **F-WC14-100** — Coaching satisfaction follow-up cadence — acceptance: coaching marketplace and session flows work end-to-end with booking and notes
+
+## F-WC15 — Editorial, Blog & Guides CMS
+
+- [ ] **F-WC15-001** — Article draft composer — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-002** — Rich-text editor (sanitised HTML) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-003** — Markdown import support — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-004** — Article revision history (diff view) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-005** — Revision restore flow — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-006** — Editorial roles: writer/editor/publisher — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-007** — Draft→review→approved workflow states — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-008** — Scheduled publishing — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-009** — Embargoed publishing support — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-010** — Article categories (taxonomy admin) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-011** — Article tags (taxonomy admin) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-012** — Featured article slot (homepage) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-013** — Featured image upload (Media Library) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-014** — Image alt-text enforcement — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-015** — Article SEO fields (title/description/slug) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-016** — Article schema.org Article JSON-LD — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-017** — Article canonical URL control — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-018** — Article OG image upload — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-019** — Article noindex option — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-020** — Article reading-time estimate — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-021** — Table of contents auto-generation — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-022** — Article series (multi-part guides) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-023** — Series navigation widget — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-024** — Related-articles widget (deterministic) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-025** — Popular-articles widget (real reads) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-026** — Latest-articles feed — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-027** — Article pagination (long reads) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-028** — Reading-progress indicator — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-029** — Font-size preference for reading — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-030** — Dark-mode reading theme — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-031** — Print-friendly article stylesheet — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-032** — Article share buttons (privacy-respecting) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-033** — Copy-link share card (OG) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-034** — Article comment system (moderated) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-035** — Comment threading (1 level) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-036** — Comment moderation queue — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-037** — Comment rate limiting — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-038** — Comment spam detection — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-039** — Author profile pages — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-040** — Author bio and links — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-041** — Author article archive — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-042** — Author follow option (notifications) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-043** — Editorial calendar view — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-044** — Content brief templates — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-045** — Style guide reference (in CMS) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-046** — Tone-of-voice guide (per tenant) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-047** — Inclusive-language checker (assist) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-048** — Readability score display (assist) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-049** — SEO keyword guidance panel — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-050** — Internal-link suggestions (assist) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-051** — Broken-link checker job — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-052** — Stale-content review cadence — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-053** — Article freshness badges — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-054** — Archive/publish-toggle for old content — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-055** — Content audit dashboard — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-056** — Guides: city dating guides — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-057** — Guides: safety guides — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-058** — Guides: profile writing guides — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-059** — Guides: first-date guides — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-060** — Guides: long-distance guides — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-061** — Guides: cultural dating guides (per market) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-062** — Guide checklist interactive widgets — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-063** — Guide download as PDF — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-064** — Guide email-course drip version — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-065** — Newsletter issue composer — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-066** — Newsletter subscriber management — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-067** — Newsletter double-opt-in flow — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-068** — Newsletter unsubscribe (one-click) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-069** — Newsletter send scheduling — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-070** — Newsletter deliverability monitoring — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-071** — Newsletter analytics (opens/clicks, honest) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-072** — Newsletter segment targeting (opt-in data) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-073** — Newsletter archive page — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-074** — RSS feed for articles — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-075** — Sitemap integration (auto-include) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-076** — Article hreflang management — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-077** — Article localisation workflow (EN/SW/AR) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-078** — Translation status per article — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-079** — RTL article rendering — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-080** — Screen-reader article structure — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-081** — Keyboard navigation in reader — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-082** — High-contrast reading theme — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-083** — Article media lazy-loading — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-084** — Article AMP-style lightweight view (optional) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-085** — Editorial CMS audit log — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-086** — Publisher action dual-control (major changes) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-087** — Content takedown workflow (legal) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-088** — Legal-hold on content (no deletion) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-089** — Article data export (own comments) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-090** — Editorial feature flag per tenant — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-091** — Editorial analytics API (auth-gated) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-092** — Editorial load test (feed reads) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-093** — Editorial SLO: article TTFB < 400ms — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-094** — Editorial incident runbook (bad publish) — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-095** — Rollback procedure for bad articles — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-096** — Editorial content SLA dashboard — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-097** — Newsletter list hygiene job — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-098** — Article schema validation job — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-099** — Editorial asset CDN purge procedure — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+- [ ] **F-WC15-100** — Annual editorial content audit — acceptance: editorial CMS lifecycle (draft→review→publish→update) works with full revision history
+
+## F-WC16 — Success Stories & Testimonials
+
+- [ ] **F-WC16-001** — Success-story submission form — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-002** — Story: how-we-met narrative — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-003** — Story: first-date memory — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-004** — Story: proposal/wedding updates — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-005** — Couple photo upload (both consent required) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-006** — Dual-consent verification flow — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-007** — Consent withdrawal flow (take-down honoured) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-008** — Story moderation queue — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-009** — Fact-plausibility review (human) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-010** — Anti-fabrication policy: testimonials verified before publish — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-011** — Story verification badge (verified couple) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-012** — Story timeline (met→dated→engaged) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-013** — Anniversary milestone updates — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-014** — Story categories (marriage, friendship, second chances) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-015** — Story tags (market, age range, orientation) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-016** — Story search and filters — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-017** — Featured story rotation (homepage) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-018** — Story share cards (OG images) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-019** — Story SEO pages (indexable) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-020** — Story comment section (moderated) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-021** — Story reaction support (hearts, real counts) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-022** — Story-inspired icebreaker link (one-tap) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-023** — Inspired-by prompts on discovery ("met at…") — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-024** — Story video interviews (hosted) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-025** — Story audio clips — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-026** — Story podcast episodes (external links) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-027** — Success-story newsletter segment — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-028** — Story-print keepsake (PDF, couples) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-029** — Anniversary push reminders (opt-in) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-030** — Match-anniversary detection (from match date) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-031** — Relationship status updates (private) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-032** — Status: dating exclusively (self-reported) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-033** — Status: engaged (self-reported) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-034** — Status: married (self-reported) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-035** — Status→story prompt flows — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-036** — Success metrics dashboard (aggregate, honest) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-037** — Verified-met-through-us counter (real) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-038** — Story source attribution (blog/social) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-039** — Press-kit with verified stories — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-040** — Journalist enquiry flow — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-041** — Story rights licensing policy — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-042** — Story take-down SLA (48h) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-043** — Story privacy: name masking option — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-044** — Story privacy: photo blur option — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-045** — Under-18 story prohibition — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-046** — Story inclusivity audit (representation) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-047** — Story market balance review — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-048** — Story orientation representation review — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-049** — Story disability representation review — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-050** — Story faith representation review — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-051** — Story diaspora representation review — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-052** — Story rural/urban balance review — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-053** — Story age-representation review — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-054** — Story submission rate limiting — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-055** — Duplicate-story detection assist — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-056** — Plagiarism check on stories (assist) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-057** — Story translation workflow (EN/SW/AR) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-058** — RTL story rendering — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-059** — Screen-reader story pages — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-060** — Keyboard story browsing — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-061** — High-contrast story layout — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-062** — Story media lazy-loading — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-063** — Story CDN caching — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-064** — Story OG image auto-generation (templated) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-065** — Story analytics (views, shares, saves) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-066** — Story conversion tracking (signup assists) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-067** — Story A/B test: featured placement — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-068** — Story experiment framework — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-069** — Story admin console — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-070** — Story bulk-publish tooling (reviewed) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-071** — Story audit log — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-072** — Story data export (own submission) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-073** — GDPR story deletion process — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-074** — Story retention policy display — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-075** — Story feature flag per tenant — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-076** — Story per-tenant curation — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-077** — Story contest (anniversary themes) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-078** — Contest judging criteria (transparent) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-079** — Contest prize fulfilment tracking — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-080** — Story coaching tips (how to write) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-081** — Story submission empty-state education — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-082** — Story thank-you gift (credits, disclosed) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-083** — Referral tie-in from stories — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-084** — Story→event inspiration feed — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-085** — Story quote widget for landing pages — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-086** — Landing-page A/B test with stories — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-087** — Story testimonial consent form archival — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-088** — Legal review cadence (claims policy) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-089** — Advertising-claims compliance check — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-090** — Story honesty pledge (platform) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-091** — Annual story programme review — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-092** — Story moderation SLA dashboard — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-093** — Story abuse reporting flow — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-094** — Story appeal flow — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-095** — Story quality rubric (internal) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-096** — Story submission spam filter — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-097** — Story keepsake print ordering (partner) — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-098** — Story milestone reminder preferences — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-099** — Story programme market calendar — acceptance: success-story capture and publishing flows are consent-first and authentic
+- [ ] **F-WC16-100** — Story metrics honesty audit (annual) — acceptance: success-story capture and publishing flows are consent-first and authentic
+
+## F-WC17 — Advanced Search & Saved Alerts
+
+- [ ] **F-WC17-001** — Faceted search: age range — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-002** — Faceted search: location (city/region) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-003** — Faceted search: distance radius slider — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-004** — Faceted search: intent (marriage/dating) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-005** — Faceted search: verified-only — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-006** — Faceted search: has-photos — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-007** — Faceted search: recently-active — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-008** — Faceted search: languages — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-009** — Faceted search: faith — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-010** — Faceted search: education level — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-011** — Faceted search: smoking/drinking — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-012** — Faceted search: children (has/wants) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-013** — Faceted search: height range — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-014** — Faceted search: body type (optional, respectful) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-015** — Faceted search: interests/hobbies — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-016** — Faceted search: dealbreaker flags — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-017** — Faceted search: compatibility score range — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-018** — Faceted search: package tier (paid-members) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-019** — Faceted search: relationship status — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-020** — Faceted search: relocation openness — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-021** — Faceted search: dietary/lifestyle — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-022** — Boolean AND/OR filter groups (simple UI) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-023** — Exclusion filters ("without X") — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-024** — Filter combination presets — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-025** — Preset: near me — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-026** — Preset: new members — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-027** — Preset: compatible today — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-028** — Preset: same faith — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-029** — Preset: same profession — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-030** — Preset: diaspora — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-031** — Search results: sort by relevance — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-032** — Sort by distance — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-033** — Sort by recent activity — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-034** — Sort by compatibility — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-035** — Sort by newest members — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-036** — Infinite-scroll pagination (cursor-based) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-037** — Search result count (honest) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-038** — Search result skeletons (fast UI) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-039** — Search latency budget (<500ms p95) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-040** — Search index strategy (DB/Redis) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-041** — Search query caching — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-042** — Search cache invalidation on profile update — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-043** — Saved search creation — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-044** — Saved search naming — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-045** — Saved search edit — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-046** — Saved search delete — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-047** — Saved search pin to dashboard — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-048** — Search alert frequency: instant/daily/weekly — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-049** — Alert: new profiles matching saved search — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-050** — Alert: profile reactivated — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-051** — Alert: photo added — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-052** — Alert: distance-change (travelling) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-053** — Alert email digest (compiled) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-054** — Alert push notification — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-055** — Alert SMS option (opt-in) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-056** — Alert quiet-hours respected — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-057** — Alert snooze (pause all alerts) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-058** — Alert per-search mute — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-059** — Alert unsubscribe link (one-click) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-060** — Alert delivery logs (transparency) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-061** — Alert failure retry queue — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-062** — Alert rate caps (anti-spam) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-063** — Search history (private, clearable) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-064** — Recent searches quick chips — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-065** — Clear-search-history flow — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-066** — Search privacy: appear-in-search toggle — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-067** — Incognito search mode (paid feature) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-068** — Incognito badge rules (never hidden from admins) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-069** — Block list enforcement in search — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-070** — Report from search results — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-071** — Not-interested feedback (improves ranking, honest) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-072** — Hidden-profiles management list — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-073** — Undo not-interested — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-074** — Search empty-state guidance — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-075** — Search filters education tour — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-076** — Search typo tolerance — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-077** — Search synonyms (faith terms, professions) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-078** — Arabic search normalisation — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-079** — Swahili diacritic-insensitivity — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-080** — Search locale-aware ranking — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-081** — Search accessibility: filter labels — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-082** — Keyboard search navigation — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-083** — Screen-reader result counts — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-084** — High-contrast search chips — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-085** — Reduced-data search mode (text-only) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-086** — Search PWA offline history — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-087** — Search API endpoint (auth-gated, rate-limited) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-088** — Search outbound webhook (alert events) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-089** — Search admin dashboard (query analytics, anonymised) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-090** — Zero-result query analytics (improve taxonomy) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-091** — Search quality evaluation harness — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-092** — Search relevance regression tests — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-093** — Search load test (concurrent queries) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-094** — Search SLO: p95 < 500ms — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-095** — Search feature flag per tenant — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-096** — Search fraud: scraping detection — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-097** — Search rate limiting per user tier — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-098** — Search filter change history (session) — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-099** — Search personalisation transparency note — acceptance: advanced search, saved searches and alert delivery are fast and correct
+- [ ] **F-WC17-100** — Search relevance tuning cadence — acceptance: advanced search, saved searches and alert delivery are fast and correct
+
+## F-WC18 — Match Transparency & Explanations
+
+- [ ] **F-WC18-001** — Why-you-matched card (on match) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-002** — Shared-interests highlight list — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-003** — Shared-values highlight (from questionnaires) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-004** — Distance factor display (approximate) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-005** — Mutual-intent alignment display — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-006** — Compatibility-score disclosure (own pair only) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-007** — Score breakdown expandable panel — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-008** — Dealbreaker-clearance indicator — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-009** — Activity-overlap hint ("both evening users") — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-010** — Language-overlap display — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-011** — Faith-alignment display (if both shared) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-012** — Explanation plain-language rules (no jargon) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-013** — Explanation accessibility (screen-reader text) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-014** — Explanation localisation (EN/SW/AR) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-015** — RTL explanation rendering — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-016** — Match-quality feedback tap (helpful/not) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-017** — Explanation accuracy survey (periodic) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-018** — Ranking-factor transparency page (public) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-019** — How-matching-works editorial page — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-020** — Algorithm accountability statement — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-021** — Bias-testing transparency report (annual) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-022** — No-fabrication pledge surfaced in-product — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-023** — No-fake-profiles policy surfaced — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-024** — Verification-first ranking option — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-025** — Verified-badge trust explainer — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-026** — Match-notification copy honesty review — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-027** — Avoid-dark-patterns: no fake "likes waiting" — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-028** — Real-like-count policy enforcement — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-029** — Empty-queue honest messaging — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-030** — Slow-day honest messaging ("quiet right now") — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-031** — Peak-time suggestions (honest, data-based) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-032** — Daily-picks explanation ("chosen for X") — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-033** — Daily-picks refresh timing display — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-034** — Pick-curation logic docs (internal) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-035** — Super-like explanation to recipient — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-036** — Boost transparency: what boost does — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-037** — Boost active-timer display — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-038** — Boost result summary (honest) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-039** — Profile-view explanations ("new to you") — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-040** — Repeat-profile rationale ("updated profile") — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-041** — Diversity rotation rationale note — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-042** — Filter-overload gentle guidance — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-043** — Broaden-search suggestions (honest) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-044** — Location-mismatch honest notices — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-045** — Timezone-mismatch hints — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-046** — Distance-unit preference (km/mi) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-047** — Approximate-location privacy note — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-048** — Location precision disclosure policy — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-049** — Explanation caching strategy — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-050** — Explanation pre-computation job — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-051** — Explanation per-locale QA — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-052** — Explanation A/B test harness — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-053** — Explanation comprehension study cadence — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-054** — Explanation moderation (no misleading claims) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-055** — Legal review of algorithm claims — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-056** — Regulatory-readiness: explainability doc — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-057** — Right-to-explanation request flow — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-058** — Human-review escalation for disputes — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-059** — Match dispute resolution flow — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-060** — Match feedback loop to ranking (aggregate) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-061** — Ranking change-log (internal) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-062** — Ranking rollback procedure — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-063** — Match-quality dashboard (aggregate) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-064** — Explanation engagement analytics — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-065** — Trust-signal click analytics — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-066** — Transparency centre hub page — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-067** — Transparency centre FAQ — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-068** — Transparency centre contact form — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-069** — Youth-safety transparency notes — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-070** — Safety-systems overview (public) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-071** — Data-use transparency summary — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-072** — Ad-targeting transparency note (if ads exist) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-073** — Sponsored-content labelling policy — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-074** — Partner-data-sharing policy note — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-075** — Model-card style doc for ranking (internal) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-076** — Annual algorithmic-audit commitment — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-077** — Third-party audit option planning — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-078** — User advisory panel for matching ethics — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-079** — Ethics review cadence (quarterly) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-080** — Complaint handling for ranking concerns — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-081** — Explanation kill switch (if wrong) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-082** — Explanation feature flag per tenant — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-083** — Explanation SLO: precomputed with match — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-084** — Explanation load test — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-085** — Screen-reader explanation panels — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-086** — Keyboard explanation expansion — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-087** — High-contrast explanation cards — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-088** — Reduced-motion explanation animations — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-089** — Explanation data export (own matches) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-090** — GDPR notes on ranking data — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-091** — Explanation retention policy — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-092** — Explanation honesty sign-off (release) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-093** — Explanation copy review cadence — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-094** — Explanation dispute response SLA — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-095** — Match-feedback moderation queue — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-096** — Transparency page view analytics — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-097** — Explanation research survey cadence — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-098** — Ranking fairness dashboard (internal) — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-099** — Explanation per-tenant branding — acceptance: match explanations are deterministic, honest and privacy-safe
+- [ ] **F-WC18-100** — Match-explanation notification batching — acceptance: match explanations are deterministic, honest and privacy-safe
+
+## F-WC19 — Maps, Nearby & Places
+
+- [ ] **F-WC19-001** — Nearby members list (distance-sorted) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-002** — Approximate distance display ("~3 km") — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-003** — Distance precision policy (never exact home) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-004** — Home-location fuzzing (grid snapping) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-005** — Map view of nearby (opt-in) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-006** — Map pin clustering at zoom levels — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-007** — Map privacy: no exact pins for members — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-008** — City-level view default — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-009** — Explore-this-city view — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-010** — Popular neighbourhoods list (aggregate) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-011** — Nearby events map layer — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-012** — Nearby date-ideas map layer — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-013** — Nearby groups/communities layer — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-014** — Venue pages (restaurants, parks) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-015** — Venue photos (licensed/uploaded, moderated) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-016** — Venue hours and contact info — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-017** — Venue safety notes (well-lit, busy) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-018** — Venue accessibility notes — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-019** — Venue price level — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-020** — Venue "first-date friendly" tag — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-021** — Venue review system (moderated) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-022** — Venue rating aggregation (real reviews) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-023** — Venue reporting flow (closed/wrong info) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-024** — Venue data staleness monitor — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-025** — Map tile provider config (DB setting) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-026** — Self-hosted map tiles option — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-027** — Map bandwidth-saver (vector, low zoom) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-028** — Map offline cache (PWA, city areas) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-029** — Location permission primer UX — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-030** — Location permission denied fallback (manual city) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-031** — Location sharing toggles (matches only) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-032** — Temporary live location (date safety, 2h auto-expire) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-033** — Location history (private, deletable) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-034** — Clear location history flow — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-035** — Travel-mode auto-suggest (from location change) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-036** — Passport stamp on profile (city badges) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-037** — Where-I've-lived profile section — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-038** — Home-city vs current-city distinction — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-039** — Geo-fenced content (local guides) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-040** — City landing pages (SEO) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-041** — City stats page (honest member counts) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-042** — City event calendar feed — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-043** — City safety guide links — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-044** — City transport tips (per market) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-045** — City cultural notes (dating norms) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-046** — Map accessibility: list alternative always available — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-047** — Keyboard map pan/zoom controls — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-048** — Screen-reader place descriptions — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-049** — High-contrast map theme — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-050** — Reduced-motion map transitions — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-051** — RTL map UI — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-052** — Swahili place-name display — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-053** — Arabic place-name display (bidi) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-054** — Geocoding provider config — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-055** — Geocoding caching — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-056** — Geocoding rate-limit management — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-057** — Distance-calculation precision tests — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-058** — Timezone lookup from location — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-059** — Locale suggestion from location (non-intrusive) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-060** — Nearby-search rate limiting — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-061** — Nearby cache invalidation cadence — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-062** — Nearby fraud: GPS-spoof detection assist — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-063** — Location-abuse monitoring (stalking patterns) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-064** — Stalking-pattern alert to safety team — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-065** — Location data minimisation policy — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-066** — Location retention policy (30 days) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-067** — GDPR location-data export — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-068** — Location deletion on account closure — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-069** — Under-18 location restrictions — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-070** — Women-safety location defaults review — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-071** — Safety-first defaults (approximate only) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-072** — Map SDK licensing compliance note — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-073** — Map provider outage fallback (list view) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-074** — Map SLO: render < 2s on 3G — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-075** — Map load test (city-scale) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-076** — Map feature flag per tenant — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-077** — Map per-tenant tile styling — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-078** — Nearby API endpoint (auth-gated) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-079** — Nearby webhook events (geo-alerts) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-080** — Map admin console (venues, reports) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-081** — Venue merge/dedupe tooling — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-082** — Venue import pipeline (partners) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-083** — Venue partner terms (data use) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-084** — Map analytics (layer engagement) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-085** — Nearby engagement analytics (honest) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-086** — Map A/B test: list vs map default — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-087** — Map incident runbook — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-088** — Map data-backup strategy — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-089** — Annual map privacy review — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-090** — Map consent renewal cadence — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-091** — Location-precision UX research cadence — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-092** — Map consent banner accessibility — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-093** — Venue photo licensing audit — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-094** — Nearby notification cadence caps — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-095** — Map privacy review per market — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-096** — Venue partner data-processing terms — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-097** — Geocode cache retention policy — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-098** — Map SDK versioning policy — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-099** — Nearby results de-duplication logic — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+- [ ] **F-WC19-100** — Location feature usage reporting (opt-in) — acceptance: map and nearby experiences respect privacy and perform with graceful fallbacks
+
+## F-WC20 — Travel & Passport Mode
+
+- [ ] **F-WC20-001** — Passport mode: browse another city — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-002** — City picker with search — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-003** — Popular destinations list — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-004** — Upcoming-trip declaration (dates, city) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-005** — Trip dates visible to matches (opt-in) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-006** — Auto-activate travel mode on arrival (opt-in) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-007** — Auto-restore home city on return — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-008** — Manual city switch toggle — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-009** — Travel-mode badge on profile — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-010** — Travel-mode discoverability boost note (transparent) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-011** — Locals-only filter (exclude travellers) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-012** — Travellers-only filter (for locals open to visitors) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-013** — Travel intent field (new friends/dating) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-014** — Trip-purpose tags (work, holiday, relocation) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-015** — Relocation-planning profile field — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-016** — City-change notification to matches (opt-in) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-017** — Travel digest emails (destination guides) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-018** — Destination dating-guide links — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-019** — Destination safety advisory links — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-020** — Local laws awareness note (LGBTQ+ safety per country) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-021** — High-risk-destination safety warnings — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-022** — Emergency embassy links per country — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-023** — Local emergency numbers per country — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-024** — Travel insurance guidance note — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-025** — Currency display for destination — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-026** — Local payment-method guidance — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-027** — Timezone-aware messaging display — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-028** — Travel-mode quiet hours adjustment — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-029** — Roaming-friendly data-saver mode — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-030** — Offline city guide caching (PWA) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-031** — Travel plan sharing with trusted contact — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-032** — Check-in integration for travel dates — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-033** — Local events feed while travelling — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-034** — Local groups suggestions (destination) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-035** — Local speed-dating events (destination) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-036** — Language-practice partner suggestions — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-037** — Translation tools notice in travel mode — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-038** — Cultural-etiquette tips (destination) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-039** — First-date venue suggestions (destination) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-040** — Map layer default to destination city — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-041** — Distance calc from destination city — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-042** — Passport stamps history (profile) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-043** — City-badge collection (visited cities) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-044** — Travel milestone celebrations (opt-in) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-045** — Travel-mode limits (max active cities) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-046** — Travel-mode abuse prevention (city-hopping spam) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-047** — City-verification for stamps (honest) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-048** — No-fake-travel: stamps from real presence only — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-049** — Travel-mode privacy: home city hidden option — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-050** — Travel-mode privacy: show both cities option — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-051** — Geo-fencing of travel features per tenant — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-052** — Under-18 travel-mode restrictions — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-053** — Travel-mode consent re-confirmation (major trips) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-054** — Travel data retention policy — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-055** — Travel data export (own trips) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-056** — GDPR deletion of travel history — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-057** — Travel-mode A/B test harness — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-058** — Travel engagement analytics (aggregate) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-059** — Travel conversion analytics (matches while travelling) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-060** — Travel-mode admin console — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-061** — Destination content localisation — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-062** — RTL travel UI — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-063** — Swahili travel content (East Africa) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-064** — Arabic travel content (Gulf destinations) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-065** — Screen-reader travel flows — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-066** — Keyboard city picker — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-067** — High-contrast travel badges — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-068** — Travel-mode push cadence limits — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-069** — Travel newsletter segment (opt-in) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-070** — Travel partner offers (disclosed sponsorship) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-071** — Partner offer redemption flow — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-072** — Travel offer terms display — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-073** — Travel refund policy (partner offers) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-074** — Travel incident runbook — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-075** — Travel feature flag per tenant — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-076** — Travel SLO: city switch < 1s — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-077** — Travel load test (destination discovery) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-078** — Travel API endpoints (auth-gated) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-079** — Travel webhook events (trip start/end) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-080** — Trip-completion survey — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-081** — Travel safety feedback loop — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-082** — Destination safety score (internal, data-driven) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-083** — High-risk destination review cadence — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-084** — Travel policy legal review (per market) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-085** — Embassy-data update cadence — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-086** — Emergency-contact integration (travel) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-087** — Travel-mode accessibility audit — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-088** — Travel usability research cadence — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-089** — Passport-mode onboarding tour — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-090** — Travel empty-state education — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-091** — Travel-mode kill switch (admin) — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-092** — Annual travel programme review — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-093** — Travel content review cadence — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-094** — Destination-addition checklist — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-095** — Travel safety-copy legal review — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-096** — Travel data minimisation audit — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-097** — Travel partner compliance calendar — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-098** — Passport-badge moderation rules — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-099** — Travel incident response drills — acceptance: travel mode changes discovery context safely and reversibly
+- [ ] **F-WC20-100** — Travel UX accessibility re-audit — acceptance: travel mode changes discovery context safely and reversibly
+
+## F-WC21 — Identity & Trust Badges
+
+- [ ] **F-WC21-001** — Government-ID verification flow — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-002** — ID document upload (encrypted at rest) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-003** — ID document auto-expiry handling — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-004** — ID data minimisation (store match result, purge doc) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-005** — Selfie-match verification (human fallback) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-006** — Liveness check integration (existing pipeline) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-007** — Verified-identity badge — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-008** — Age-verification badge (18+ confirmed) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-009** — Phone-verified badge — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-010** — Email-verified badge — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-011** — Employment verification flow (work email) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-012** — Employer directory (per market) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-013** — Employment badge — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-014** — Education verification flow (alumni email) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-015** — Education badge — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-016** — Income-band self-declaration (optional, unverified label) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-017** — Income verification integration point — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-018** — Homeowner/renter self-declaration (optional) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-019** — Faith-community verification (leaders attest) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-020** — Faith-community badge — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-021** — Professional licence verification (doctors, lawyers) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-022** — Professional badge — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-023** — Military-service verification policy (restrict) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-024** — Single-status attestation flow — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-025** — Relationship-goal attestation badge — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-026** — Badge display rules on profile — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-027** — Badge hover explanations (what was checked) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-028** — Badge revocation workflow — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-029** — Badge expiry and re-verification — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-030** — Verification queue (admin, dual-control) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-031** — Verification audit log — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-032** — Verification fraud detection (doc tampering assist) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-033** — Duplicate-identity detection assist — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-034** — Verification appeal flow — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-035** — Verification privacy notice (per market) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-036** — Verification data-retention policy — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-037** — GDPR deletion of verification data — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-038** — Under-18 hard-block from verification — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-039** — Verified-only search filter — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-040** — Verified-only messaging tier option — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-041** — Verified-first ranking boost note (transparent) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-042** — Badge trust-explainer page (public) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-043** — Verification incentive (credits, disclosed) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-044** — Verification completion nudges — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-045** — Verification onboarding tour — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-046** — Verification empty-state education — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-047** — Verification pricing (free/paid transparency) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-048** — Verification cost display per market — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-049** — Verification refund policy — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-050** — Verification invoice (if paid) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-051** — Verification partner terms (ID providers) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-052** — Provider config per tenant (IntegrationProvider) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-053** — Provider fallback chain (primary→secondary) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-054** — Provider outage handling (manual queue) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-055** — Manual verification runbook — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-056** — Verification SLA: review < 24h — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-057** — Verification backlog dashboard — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-058** — Verification quality sampling (audit) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-059** — Reviewer training materials — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-060** — Reviewer inter-rater reliability checks — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-061** — Verification false-positive handling — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-062** — Verification false-negative handling — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-063** — Badge copy localisation (EN/SW/AR) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-064** — RTL badge display — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-065** — Screen-reader badge descriptions — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-066** — Keyboard verification upload flow — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-067** — High-contrast badge icons — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-068** — Verification push notifications — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-069** — Verification email confirmations — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-070** — Verification SMS confirmations (opt-in) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-071** — Verification API endpoints (auth-gated) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-072** — Verification webhook events (badge earned) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-073** — Verification feature flag per tenant — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-074** — Verification analytics (completion rates) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-075** — Verification funnel analytics — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-076** — Badge engagement analytics (trust impact) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-077** — Verification A/B test harness — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-078** — Verification experiment: placement of badge — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-079** — Verification data export (own status) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-080** — Verification retention policy display — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-081** — Annual verification programme review — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-082** — Verification compliance review (ID laws per market) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-083** — Biometric-data policy (explicit, minimal) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-084** — Biometric consent management — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-085** — Biometric data purge schedule — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-086** — Verification security audit cadence — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-087** — Verification penetration-test scope — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-088** — Badge anti-impersonation checks — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-089** — Impersonation report fast-lane — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-090** — Verified-impersonation takedown SLA (4h) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-091** — Verification incident runbook — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-092** — Verification disaster-recovery (queue continuity) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-093** — Verification load test (queue throughput) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-094** — Verification SLO: automated check < 60s — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-095** — Verification support macros — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-096** — Verification dispute resolution flow — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-097** — Verification honesty pledge (no false claims) — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-098** — Verification reviewer conflict-of-interest policy — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-099** — Badge claim-fraud monitoring — acceptance: badge verification flows are consent-based, audited and revocable
+- [ ] **F-WC21-100** — Verification programme KPI dashboard — acceptance: badge verification flows are consent-based, audited and revocable
+
+## F-WC22 — Background Checks & Consent Flows
+
+- [ ] **F-WC22-001** — Background-check opt-in flow — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-002** — Explicit consent screen (plain language) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-003** — Consent versioning and archival — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-004** — Consent withdrawal flow (stops future checks) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-005** — Criminal-record check integration point — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-006** — Sex-offender registry check (per market, where legal) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-007** — Identity-document cross-check — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-008** — Address-history check — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-009** — Employment-history check — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-010** — Education-history check — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-011** — Global sanctions screening — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-012** — PEP (politically exposed persons) screening — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-013** — Check status: none/pending/clear/flagged — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-014** — Clear-result badge display — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-015** — Flagged-result handling policy (human review) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-016** — Flagged-result appeal flow — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-017** — Adverse-action notice process (fairness) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-018** — Background-check provider config (per tenant) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-019** — Provider fallback handling — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-020** — Check pricing display (transparent) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-021** — Check invoice/receipt — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-022** — Check refund policy — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-023** — Market-availability matrix (legal per country) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-024** — Legal-compliance doc per market — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-025** — Kenya DPA compliance notes (checks) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-026** — GDPR lawful-basis documentation — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-027** — Consent receipts export for members — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-028** — Check data retention policy — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-029** — Check data purge schedule — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-030** — Data-minimisation audit (checks) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-031** — Under-18 prohibition (checks) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-032** — Check-result privacy (share with match: opt-in) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-033** — Share-clear-badge option — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-034** — Never-share-flagged policy — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-035** — Background-check FAQ (CMS) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-036** — Background-check trust explainer page — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-037** — Partner terms (check providers) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-038** — Partner security assessment cadence — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-039** — Partner breach-notification requirements — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-040** — Check API endpoints (auth-gated, audited) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-041** — Check webhook events (status changes) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-042** — Check admin console (queue) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-043** — Check reviewer RBAC (restricted) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-044** — Dual-control for flag reviews — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-045** — Check audit log — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-046** — Check SLA: result < 72h — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-047** — Check backlog dashboard — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-048** — Check quality sampling — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-049** — Check error-rate monitoring — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-050** — Check false-positive rate tracking — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-051** — Fairness review of check outcomes (quarterly) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-052** — Disparate-impact monitoring (aggregate) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-053** — Check appeal outcome tracking — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-054** — Check copy localisation (EN/SW/AR) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-055** — RTL check UI — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-056** — Screen-reader consent flow — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-057** — Keyboard consent management — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-058** — High-contrast status badges — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-059** — Check push notifications — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-060** — Check email updates — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-061** — Check quiet-hours respected — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-062** — Check feature flag per tenant — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-063** — Check kill switch (provider issue) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-064** — Check incident runbook — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-065** — Check disaster-recovery (provider outage) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-066** — Check load test (bulk submissions) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-067** — Check SLO: consent→submit < 30s — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-068** — Check support macros — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-069** — Check dispute resolution flow — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-070** — Annual background-check programme review — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-071** — Legal review cadence (per market) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-072** — Regulatory-change monitoring process — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-073** — Check vendor SLA monitoring — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-074** — Check cost forecasting (budget controls) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-075** — Check subsidy programme (safety fund) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-076** — Check subsidy eligibility rules — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-077** — Check subsidy transparency report — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-078** — Member awareness campaign (safety features) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-079** — Check opt-in rate analytics — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-080** — Check completion funnel analytics — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-081** — Check A/B test harness — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-082** — Check experiment: consent copy clarity — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-083** — Consent comprehension survey cadence — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-084** — Check data export (own records) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-085** — Check deletion request handling — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-086** — Check legal-hold handling — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-087** — Check breach-response playbook — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-088** — Check penetration-test scope — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-089** — Check security audit cadence — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-090** — Check incident comms templates — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-091** — Check documentation freshness audit — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-092** — Check staff training cadence — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-093** — Check ethics review cadence — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-094** — Check programme risk register — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-095** — Check programme steering committee charter — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-096** — Check provider redundancy planning — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-097** — Check consent UX accessibility audit — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-098** — Check data-sharing register update — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-099** — Check budget-vs-actual review (quarterly) — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+- [ ] **F-WC22-100** — Check member-education content refresh — acceptance: background-check integrations are consent-gated, transparent and market-compliant
+
+## F-WC23 — Privacy Centre & Visibility Controls
+
+- [ ] **F-WC23-001** — Privacy centre hub page — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-002** — Profile visibility: everyone/members/matches — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-003** — Photo visibility: blurred-until-accept option — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-004** — Photo audience: matches-only albums — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-005** — Online-status visibility toggle — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-006** — Last-active visibility granularity — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-007** — Read-receipt toggle (both directions) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-008** — Typing-indicator toggle — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-009** — Distance visibility toggle (hide exact) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-010** — Age display toggle (range only) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-011** — Workplace visibility toggle — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-012** — Faith visibility toggle — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-013** — Incognito mode (browse invisible) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-014** — Incognito exceptions (matches still see) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-015** — Pause profile (hide from all) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-016** — Pause with grace messaging to matches — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-017** — Snooze notifications (timed) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-018** — DND schedule (recurring) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-019** — Blocked-users management list — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-020** — Block from chat/profile/search/report — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-021** — Unblock flow with confirmation — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-022** — Muted-users list — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-023** — Mute categories (stories, posts, all) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-024** — Data export (full GDPR pack) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-025** — Export request queue status page — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-026** — Export delivery via signed link — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-027** — Export expiry (7 days) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-028** — Download-my-data (self-serve) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-029** — Account deletion flow (soft, 30-day grace) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-030** — Deletion cancellation window — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-031** — Hard-delete job (post-grace) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-032** — Deletion of uploaded media — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-033** — Deletion of messages policy (retention exception disclosed) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-034** — Deletion confirmations (email) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-035** — Third-party data-sharing preferences — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-036** — Analytics opt-out toggle — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-037** — Marketing opt-in/opt-out granularity — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-038** — Partner-offer opt-out — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-039** — Personalisation opt-out (ranking data use) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-040** — Privacy checkup wizard — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-041** — Privacy checkup reminders (quarterly) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-042** — Privacy defaults review (safest defaults) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-043** — Children privacy (under-18 prohibition) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-044** — Age-assurance at signup — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-045** — Age-assurance re-check cadence — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-046** — Parental complaint process — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-047** — Privacy policy version history — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-048** — Policy-change notification process — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-049** — Policy-change summary (plain language) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-050** — Consent ledger (what was agreed, when) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-051** — Cookie consent banner (PWA/web) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-052** — Cookie categories (necessary/analytics/marketing) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-053** — Consent renewal cadence — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-054** — Consent withdrawal one-click — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-055** — Location privacy controls (see F-WC19) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-056** — Camera/mic permission management page — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-057** — Notification privacy (hide content on lock screen) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-058** — Email privacy (generic sender-name option) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-059** — Profile-search-engine indexing toggle — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-060** — noindex personal pages enforcement — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-061** — Screenshot-deterrence options (watermark) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-062** — Privacy-preserving analytics note (aggregate) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-063** — Differential-privacy planning doc — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-064** — Data-minimisation register — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-065** — Data-flow map (internal doc) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-066** — Third-party processor register — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-067** — Sub-processor notification policy — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-068** — Data-residency options (per tenant) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-069** — Kenya DPA 2019 rights mapping — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-070** — GDPR rights mapping (Art. 15–22) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-071** — DSAR handling SLA (30 days) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-072** — DSAR intake form — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-073** — DSAR identity verification for requests — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-074** — DSAR tracking dashboard (admin) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-075** — Privacy DPO contact published — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-076** — Privacy training for staff (annual) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-077** — Privacy-by-design review cadence — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-078** — Privacy impact assessment template — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-079** — PIA for new features checklist — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-080** — Privacy incident response playbook — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-081** — Breach notification templates (72h) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-082** — Regulator contact register — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-083** — Privacy copy localisation (EN/SW/AR) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-084** — RTL privacy centre — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-085** — Screen-reader privacy wizard — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-086** — Keyboard privacy toggles — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-087** — High-contrast privacy states — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-088** — Privacy feature flag per tenant — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-089** — Privacy analytics (checkup completion) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-090** — Privacy centre SLO: toggles apply < 5s — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-091** — Privacy controls QA suite (regression) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-092** — Annual privacy audit — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-093** — External privacy certification planning — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-094** — Privacy control regression suite automation — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-095** — Privacy request trend analytics (aggregate) — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-096** — Privacy policy readability audit — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-097** — Consent banner per-market variants — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-098** — Privacy incident postmortem cadence — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-099** — Privacy roadmap transparency note — acceptance: privacy controls are granular, reversible and verified in QA
+- [ ] **F-WC23-100** — Privacy research survey cadence — acceptance: privacy controls are granular, reversible and verified in QA
+
+## F-WC24 — Date Safety Toolkit
+
+- [ ] **F-WC24-001** — Date plan sharing to trusted contact — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-002** — Trusted-contact management (up to 5) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-003** — Trusted-contact verification (email/SMS) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-004** — Date check-in scheduling (start/end time) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-005** — Check-in due reminder push — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-006** — One-tap "I am safe" check-in — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-007** — Missed check-in escalation (timed) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-008** — Escalation level 1: SMS to member — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-009** — Escalation level 2: notify trusted contacts — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-010** — Escalation level 3: safety-team alert — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-011** — Emergency SOS button (in-app) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-012** — SOS triggers safety-team protocol — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-013** — Live location share during date (timed, opt-in) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-014** — Auto-expire of location share (2h) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-015** — Location-share revocation anytime — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-016** — Date details card (who/where/when) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-017** — Auto-attach date card to check-in — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-018** — Venue safety info on date card — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-019** — Getting-home planning prompt — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-020** — Taxi/ride link integration (per market) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-021** — Public-transport last-service hints — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-022** — Drink-safety tips card — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-023** — Meeting-in-public first-date guidance — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-024** — Video-date-first recommendation policy — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-025** — Photo-share of date plan (optional) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-026** — Check-in history (private) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-027** — Check-in streak honesty (real) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-028** — Trusted-contact view (limited info only) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-029** — Trusted-contact alert preferences — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-030** — Trusted-contact removal flow — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-031** — Safety toolkit onboarding tour — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-032** — Safety toolkit empty-state education — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-033** — Safety pledge at signup (community standards) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-034** — Report-date-issue fast path — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-035** — Post-date safety survey (opt-in) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-036** — Unsafe-experience reporting flow — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-037** — Unsafe-experience support resources — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-038** — Law-enforcement guidance (per market) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-039** — Evidence-preservation guidance — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-040** — Restraining-order resource links (per market) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-041** — Domestic-violence hotline links (per market) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-042** — Counselling resource links (per market) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-043** — Safety advisory push (high-risk contexts) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-044** — Travel safety integration (F-WC20) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-045** — Event safety integration (F-WC3) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-046** — Safety marshal contact (events) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-047** — Venue-partner safety programme — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-048** — Safe-venue certification criteria — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-049** — Safe-venue badge display — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-050** — Safe-venue audit cadence — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-051** — Women-safety defaults review — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-052** — LGBTQ+ safety mode (discretion features) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-053** — Discretion mode: app icon disguise option — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-054** — Discretion mode: generic notifications — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-055** — Discretion mode: quick-exit gesture — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-056** — Quick-exit to neutral screen — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-057** — Panic PIN (fake lock screen) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-058** — Under-18 safety restrictions — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-059** — Safety feature awareness campaign — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-060** — Safety toolkit analytics (usage, aggregate) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-061** — Check-in completion rate analytics — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-062** — Escalation outcome analytics — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-063** — Safety incident runbook — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-064** — Safety team training cadence — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-065** — Safety team SLA (SOS < 5 min) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-066** — Safety on-call rotation — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-067** — Safety comms templates (per scenario) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-068** — Safety drills (quarterly) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-069** — Safety toolkit copy localisation (EN/SW/AR) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-070** — RTL safety UI — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-071** — Screen-reader safety flows — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-072** — Keyboard SOS access — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-073** — High-contrast emergency UI — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-074** — Safety PWA quick-action shortcut — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-075** — Safety feature flag per tenant — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-076** — Safety data retention policy — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-077** — Safety data export (own check-ins) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-078** — GDPR deletion of safety data (exceptions logged) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-079** — Safety privacy: location minimisation — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-080** — Safety privacy: trusted-contact data scope — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-081** — Safety legal review (per market) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-082** — Safety partner terms (ride providers) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-083** — Safety research cadence (incident trends) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-084** — Safety product advisory panel — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-085** — Survivor-support workflow (trauma-informed) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-086** — Safety copy sensitivity review — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-087** — Safety accessibility audit — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-088** — Safety SLO: check-in delivery < 30s — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-089** — Safety load test (SOS burst) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-090** — Safety API endpoints (auth-gated) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-091** — Safety webhook events (check-in status) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-092** — Annual safety programme review — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-093** — Safety transparency report (aggregate) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-094** — Safety toolkit awareness push (onboarding) — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-095** — Check-in reliability monitoring — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-096** — Escalation false-alarm tuning — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-097** — Safety feature adoption analytics — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-098** — Safety partner SLA review — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-099** — Safety copy refresh cadence — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+- [ ] **F-WC24-100** — Safety toolkit annual re-audit — acceptance: date-safety flows (plan→check-in→escalation) work with timed alerts
+
+## F-WC25 — Moderation Operations Console
+
+- [ ] **F-WC25-001** — Unified moderation queue (reports + auto-flags) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-002** — Queue triage priority scoring — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-003** — Queue SLA timers per severity — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-004** — Queue assignment (round-robin to moderators) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-005** — Queue claim/lock (prevent double review) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-006** — Moderator workload dashboard — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-007** — Case view: reported content context — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-008** — Case view: user history (strikes, reports) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-009** — Case view: prior actions — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-010** — Action: dismiss (no violation) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-011** — Action: warn user (templated) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-012** — Action: content removal — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-013** — Action: feature restriction (shadow-ban) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-014** — Action: temporary ban — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-015** — Action: permanent ban — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-016** — Action: escalate to senior moderator — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-017** — Action: escalate to legal — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-018** — Action: refer to safety team (imminent risk) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-019** — Action reason codes (taxonomy) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-020** — Action notes (private, audited) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-021** — Action dual-control for bans (configurable) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-022** — Bulk moderation actions (reviewed) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-023** — Bulk-action audit log — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-024** — Moderation templates (warning emails) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-025** — Template variables (name, reason) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-026** — Template localisation (EN/SW/AR) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-027** — Moderator roles: junior/senior/lead/legal — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-028** — RBAC permission matrix (moderation) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-029** — Moderator 2FA enforcement — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-030** — Moderator session timeout (short) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-031** — Moderator IP allowlist option — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-032** — Moderator action audit trail — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-033** — Moderator quality sampling (audit) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-034** — Moderator inter-rater reliability checks — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-035** — Moderator training curriculum — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-036** — Moderator certification levels — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-037** — Moderator wellbeing policy (content exposure) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-038** — Moderator exposure limits (graphic content) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-039** — Moderator counselling access — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-040** — Auto-moderation rules engine (configurable) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-041** — Rule: keyword blocklists — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-042** — Rule: regex patterns (safe, tested) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-043** — Rule: link blocklists — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-044** — Rule: image-hash blocklists (CSAM pipelines) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-045** — Rule: velocity thresholds — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-046** — Rule: account-age gates — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-047** — Rule: trust-score gates — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-048** — Rule conflict resolution (priority order) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-049** — Rule testing sandbox — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-050** — Rule dry-run mode — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-051** — Rule versioning and rollback — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-052** — Rule performance monitoring — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-053** — Auto-flag confidence display — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-054** — False-positive feedback loop — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-055** — False-negative reporting channel — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-056** — Moderation quality metrics (precision/recall) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-057** — Appeal intake flow (users) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-058** — Appeal queue (separate from reports) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-059** — Appeal reviewer rotation (different from original) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-060** — Appeal outcome tracking — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-061** — Appeal SLA (72h) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-062** — Restorative options (education modules) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-063** — Educational module completion tracking — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-064** — Strike expiry and rehabilitation policy — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-065** — Ban evasion detection assist — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-066** — Device-fingerprint evasion assist — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-067** — Ban evasion enforcement policy — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-068** — Law-enforcement request portal process — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-069** — Emergency disclosure policy (imminent harm) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-070** — Legal-hold enforcement (no deletion) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-071** — Subpoena response runbook — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-072** — Transparency reporting pipeline (aggregate) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-073** — Moderation metrics dashboard (admin) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-074** — Queue depth alerting — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-075** — Backlog burn-down charts — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-076** — Moderation cost tracking — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-077** — Moderation vendor management (if outsourced) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-078** — Vendor quality audits — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-079** — Moderation per-tenant configuration — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-080** — Market-specific rule packs — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-081** — Cultural-context moderation guidance — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-082** — Moderation copy localisation — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-083** — RTL moderation console — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-084** — Screen-reader moderation console — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-085** — Keyboard queue navigation — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-086** — High-contrast case views — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-087** — Moderation console SLO: queue load < 2s — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-088** — Moderation load test (queue spikes) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-089** — Moderation incident runbook — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-090** — Moderation DR: queue backup/restore — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-091** — Moderation API endpoints (admin-gated) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-092** — Moderation audit export (compliance) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-093** — Annual moderation programme review — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-094** — Moderator hiring standards doc — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-095** — Queue fairness audit (assignment balance) — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-096** — Rule effectiveness review cadence — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-097** — Moderation budget forecasting — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-098** — Moderation tooling roadmap review — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-099** — Moderation policy change-log — acceptance: moderation queue workflows support triage, action and appeal with audit
+- [ ] **F-WC25-100** — Moderation cross-market calibration sessions — acceptance: moderation queue workflows support triage, action and appeal with audit
+
+## F-WC26 — Appeals & Restorative Flows
+
+- [ ] **F-WC26-001** — Appeal submission form (from strike/ban notice) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-002** — Appeal grounds categories — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-003** — Evidence upload for appeals (moderated) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-004** — Appeal acknowledgement message — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-005** — Appeal case number generation — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-006** — Appeal status tracker (user-facing) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-007** — Appeal reviewer independence (different reviewer) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-008** — Appeal review checklist — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-009** — Appeal SLA (72h first response) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-010** — Appeal outcome: upheld — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-011** — Appeal outcome: partially upheld — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-012** — Appeal outcome: denied (with explanation) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-013** — Outcome explanation templates — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-014** — Outcome notification channels (email + in-app) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-015** — Appeal escalation to senior reviewer — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-016** — Appeal escalation to ombudsperson — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-017** — External ombudsperson programme design — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-018** — Ombudsperson case referral flow — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-019** — Restorative action: educational module — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-020** — Restorative action: behaviour agreement — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-021** — Restorative action: supervised probation period — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-022** — Restorative action: account reinstatement — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-023** — Reinstatement conditions display — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-024** — Reinstatement welcome-back flow — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-025** — Strike expiry and rehabilitation tracking — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-026** — Good-standing restoration (time-based) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-027** — Appeal outcome precedent log (internal) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-028** — Precedent consistency reviews — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-029** — Appeal fairness metrics (upheld-rate by category) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-030** — Disparate-outcome monitoring (appeals) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-031** — Appeal process transparency page (public) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-032** — Appeal copy localisation (EN/SW/AR) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-033** — RTL appeal UI — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-034** — Screen-reader appeal flow — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-035** — Keyboard appeal submission — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-036** — High-contrast appeal states — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-037** — Appeal notification quiet-hours respect — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-038** — Appeal support macros — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-039** — Appeal legal-review trigger (discrimination claims) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-040** — Legal counsel escalation path — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-041** — Victim-reporter feedback loop (where safe) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-042** — Reporter protection in appeals (identity shielding) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-043** — Retaliation prohibition enforcement — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-044** — Appeal abuse detection (serial frivolous appeals) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-045** — Appeal abuse policy (progressive limits) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-046** — Appeal data export (own appeals) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-047** — GDPR handling of appeal evidence — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-048** — Appeal retention policy (evidence purge schedule) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-049** — Appeal audit log — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-050** — Appeal backlog dashboard — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-051** — Appeal quality sampling (reviews of reviews) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-052** — Appeal reviewer training (fairness, bias) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-053** — Appeal reviewer calibration sessions — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-054** — Appeal reviewer wellbeing policy — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-055** — Appeal templates management (admin) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-056** — Appeal reason-code taxonomy maintenance — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-057** — Appeal experiment framework (notice copy) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-058** — Appeal A/B test harness — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-059** — Appeal satisfaction survey (post-outcome) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-060** — Appeal NPS tracking — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-061** — Appeal feature flag per tenant — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-062** — Appeal per-tenant policy configuration — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-063** — Market-specific appeal law notes — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-064** — Kenya DPA appeal rights mapping — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-065** — GDPR appeal rights mapping — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-066** — Appeal SLO: decision < 7 days — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-067** — Appeal load test (ban-wave spikes) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-068** — Appeal incident runbook — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-069** — Appeal DR: case data backup — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-070** — Appeal API endpoints (auth-gated) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-071** — Appeal webhook events (outcome) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-072** — Appeal annual programme review — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-073** — Appeal transparency report (aggregate) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-074** — Appeal copy sensitivity review — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-075** — Appeal accessibility re-audit — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-076** — Appeal onboarding tour (first strike) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-077** — Appeal empty-state education — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-078** — Appeal deadline display (submission window) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-079** — Late-appeal policy (exception handling) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-080** — Minor-case appeal safeguards (under-18 context) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-081** — Appeal conflict-of-interest register — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-082** — Appeal reviewer rotation schedule — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-083** — Appeal case reassignment flow — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-084** — Appeal merge/duplicate handling — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-085** — Appeal evidence redaction tooling — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-086** — Appeal decision diff view (before/after) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-087** — Appeal communication archive (per case) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-088** — Appeal outcome enforcement automation — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-089** — Post-appeal monitoring period — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-090** — Repeat-offender trajectory tracking (supportive) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-091** — Behaviour-change measurement (aggregate) — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-092** — Restorative programme research cadence — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-093** — Academic partnership for fairness research — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-094** — Appeal ethics review cadence — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-095** — Appeal outcome consistency tooling — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-096** — Appeal hearing-record standards — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-097** — Appeal policy change-log — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-098** — Appeal KPI dashboard — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-099** — Appeal research partnership register — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+- [ ] **F-WC26-100** — Appeal programme budget tracking — acceptance: appeal lifecycle (submit→review→outcome→restoration) is complete and fair
+
+## F-WC27 — Customer Support Desk & SLAs
+
+- [ ] **F-WC27-001** — Support ticket intake form — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-002** — Ticket categories (billing, safety, tech, account) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-003** — Ticket priority selection (auto-suggested) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-004** — Ticket subject and description — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-005** — Attachment upload on tickets (scanned) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-006** — Ticket confirmation with case number — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-007** — Ticket status tracker (user-facing) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-008** — Ticket message thread (user + staff) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-009** — Staff reply composer (templated macros) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-010** — Macro library (categorised) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-011** — Macro personalisation variables — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-012** — Macro localisation (EN/SW/AR) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-013** — Internal notes on tickets (staff-only) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-014** — Ticket assignment rules (skill-based) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-015** — Ticket routing to billing/safety/tech queues — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-016** — Ticket escalation matrix (L1→L2→L3) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-017** — SLA: first-response targets per priority — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-018** — SLA: resolution targets per priority — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-019** — SLA breach alerting — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-020** — SLA dashboard (real-time) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-021** — Ticket merge (duplicates) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-022** — Ticket link to related cases — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-023** — Customer history panel (past tickets) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-024** — Customer context panel (plan, tenure) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-025** — Satisfaction survey (post-resolution) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-026** — CSAT reporting — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-027** — NPS survey cadence — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-028** — Ticket reopen flow — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-029** — Ticket close confirmation (with summary) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-030** — Auto-close stale tickets (with notice) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-031** — Ticket deflection (suggest help articles) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-032** — Help-article embed in replies — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-033** — Feedback on article helpfulness — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-034** — Support hours display (per market) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-035** — Holiday schedule handling — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-036** — Out-of-hours auto-reply — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-037** — Queue-position display (honest) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-038** — Callback-request option (phone support) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-039** — Phone-support ticket integration — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-040** — In-app support chat (business hours) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-041** — Chat-to-ticket conversion — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-042** — Support widget on every page — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-043** — Support widget accessibility — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-044** — Screen-reader ticket flow — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-045** — Keyboard support navigation — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-046** — High-contrast support UI — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-047** — RTL support UI — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-048** — Support push notifications (ticket updates) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-049** — Support email notifications — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-050** — Support SMS notifications (opt-in) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-051** — Quiet-hours respected for support pushes — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-052** — Support agent RBAC — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-053** — Agent 2FA enforcement — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-054** — Agent action audit log — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-055** — Agent performance dashboards — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-056** — Agent quality monitoring (sample reviews) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-057** — Agent training curriculum — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-058** — Agent certification levels — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-059** — Agent wellbeing policy (empathy load) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-060** — Agent workload balancing — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-061** — Agent schedule management — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-062** — Support knowledge-base integration — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-063** — Ticket spam detection — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-064** — Ticket rate limiting — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-065** — Attachment malware scanning — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-066** — Attachment type restrictions — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-067** — PII redaction tooling (in tickets) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-068** — PII access controls (need-to-know) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-069** — Ticket data retention policy — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-070** — GDPR ticket data export — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-071** — Ticket deletion request handling — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-072** — Legal-hold on tickets — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-073** — Support SLA reporting (weekly) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-074** — Support cost tracking — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-075** — Support volume forecasting — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-076** — Deflection-rate analytics — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-077** — Contact-driver analytics (top issues) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-078** — Product-feedback capture from tickets — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-079** — Feedback-to-product pipeline — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-080** — Support per-tenant configuration — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-081** — Market-specific support channels — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-082** — Support localisation coverage dashboard — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-083** — Support feature flag per tenant — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-084** — Support API endpoints (auth-gated) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-085** — Support webhook events (ticket status) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-086** — Support load test (ticket spikes) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-087** — Support SLO: first response < 4h (L1) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-088** — Support incident runbook — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-089** — Support DR: ticket data backup — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-090** — Support annual programme review — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-091** — Support tooling security review — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-092** — Agent access review cadence (quarterly) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-093** — Support compliance audit (per market) — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-094** — Escalation-path documentation review — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-095** — Support satisfaction action-plan cadence — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-096** — Agent recognition programme — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-097** — Support tooling performance monitoring — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-098** — Ticket-schema migration runbook — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-099** — Support governance review cadence — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+- [ ] **F-WC27-100** — Support KPI executive dashboard — acceptance: support ticket lifecycle (intake→triage→resolve→satisfaction) is complete
+
+## F-WC28 — Help Centre & Knowledge Base
+
+- [ ] **F-WC28-001** — Help centre home page — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-002** — Help search (instant, typo-tolerant) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-003** — Search results highlighting — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-004** — Zero-result search feedback capture — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-005** — Help categories (getting started, billing, safety) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-006** — Help articles (CMS-managed) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-007** — Article helpfulness voting — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-008** — Article feedback comment box — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-009** — Article update-freshness display — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-010** — Article revision history — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-011** — Article author attribution — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-012** — Article related-links section — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-013** — Article video embeds (hosted externally) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-014** — Article screenshots (Media Library) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-015** — Article step-by-step widgets — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-016** — Interactive how-to checklists — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-017** — Troubleshooting decision trees — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-018** — Diagnose-my-issue wizard — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-019** — Issue→ticket creation from wizard — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-020** — Popular articles widget — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-021** — Recently updated widget — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-022** — New-user getting-started guide — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-023** — Billing FAQ — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-024** — Safety FAQ — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-025** — Privacy FAQ — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-026** — Verification FAQ — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-027** — Account deletion FAQ — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-028** — Troubleshooting: payment failed — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-029** — Troubleshooting: cannot log in — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-030** — Troubleshooting: messages not sending — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-031** — Troubleshooting: verification pending — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-032** — Troubleshooting: notifications missing — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-033** — Troubleshooting: video call issues — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-034** — Release-notes page (user-facing) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-035** — What-is-new announcements — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-036** — System-requirements page — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-037** — Browser-support matrix — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-038** — Mobile-app support notes (PWA) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-039** — Keyboard-shortcuts reference — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-040** — Accessibility statement page — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-041** — Accessibility feedback channel — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-042** — Community guidelines summary link — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-043** — Help article localisation workflow (EN/SW/AR) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-044** — Translation status per article — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-045** — RTL help centre — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-046** — Screen-reader help centre audit — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-047** — Keyboard help navigation — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-048** — High-contrast help theme — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-049** — Help search API (rate-limited) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-050** — Help analytics (top searches) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-051** — Help analytics (article views) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-052** — Help deflection metrics — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-053** — Article-gap analysis job — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-054** — Content-request pipeline (from searches) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-055** — Article freshness review cadence — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-056** — Stale-article flags — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-057** — Article retirement/archive flow — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-058** — Article redirect management — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-059** — Help SEO (indexable articles) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-060** — Help schema.org FAQPage markup — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-061** — Help sitemap integration — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-062** — Help OG images (templated) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-063** — Help centre per-tenant branding — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-064** — Market-specific help packs — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-065** — Help centre offline cache (PWA) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-066** — Help widget contextual suggestions — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-067** — Contextual help tooltips (in-product) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-068** — Onboarding coach-marks library — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-069** — Product-tour builder (admin) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-070** — Tour targeting rules (new users, plans) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-071** — Tour completion tracking — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-072** — Tour feedback capture — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-073** — Help centre A/B test harness — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-074** — Helpfulness experiment framework — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-075** — Help governance (owners per section) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-076** — Help style guide — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-077** — Help tone-of-voice guide — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-078** — Plain-language checklist for articles — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-079** — Help legal review (claims in guides) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-080** — Help security review (no sensitive info) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-081** — Help link-check automation — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-082** — Help image-broken-check automation — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-083** — Help centre SLO: search < 300ms — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-084** — Help load test (search concurrency) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-085** — Help DR: content backup — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-086** — Help feature flag per tenant — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-087** — Help API endpoints (public read) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-088** — Help webhook events (article published) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-089** — Help annual content audit — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-090** — Help programme KPI dashboard — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-091** — Help author recognition programme — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-092** — Community-contributed answers (moderated) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-093** — Expert-verified answer badges — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-094** — Help forum bridge (to F-WC4 groups) — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-095** — Help article citation standard — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-096** — Help content licensing policy — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-097** — Help translation vendor management — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-098** — Help search synonym maintenance — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-099** — Help accessibility conformance report — acceptance: help-centre content is searchable, versioned and measurable
+- [ ] **F-WC28-100** — Help programme budget tracking — acceptance: help-centre content is searchable, versioned and measurable
+
+## F-WC29 — Feedback, Surveys & Research Panel
+
+- [ ] **F-WC29-001** — In-app feedback widget — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-002** — Feedback categories (idea, bug, praise, complaint) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-003** — Feedback submission with screenshot (opt-in) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-004** — Feedback status tracker (public roadmap link) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-005** — Feedback upvoting (real counts) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-006** — Duplicate-feedback merge assist — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-007** — Feedback tagging (admin) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-008** — Feedback-to-roadmap pipeline — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-009** — Roadmap board (public, per tenant) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-010** — Roadmap status columns (planned/in-progress/shipped) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-011** — Roadmap voting transparency note — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-012** — Changelog page (shipped items) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-013** — Release-notification opt-in — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-014** — Survey framework (question types matrix) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-015** — Micro-surveys (1-2 questions, in-context) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-016** — NPS survey (quarterly) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-017** — CSAT surveys (transactional) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-018** — CES (customer-effort) surveys — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-019** — Survey targeting rules (segment, plan) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-020** — Survey frequency caps (no fatigue) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-021** — Survey quiet-hours respect — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-022** — Survey incentive policy (credits, disclosed) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-023** — Survey results reporting (aggregate) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-024** — Survey verbatim analysis (assist, human reads) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-025** — Sentiment-tagging assist (support-only) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-026** — Research panel opt-in (member panel) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-027** — Panel eligibility management — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-028** — Panel demographic profile (voluntary) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-029** — Research study recruitment flow — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-030** — Study consent forms (versioned) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-031** — Study compensation policy — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-032** — Study scheduling (interviews) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-033** — Interview notes (consent-scoped) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-034** — Study findings share-back (to participants) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-035** — Research ethics review (panel charter) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-036** — Research data anonymisation pipeline — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-037** — Research data retention policy — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-038** — Under-18 research prohibition — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-039** — Research publication policy — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-040** — Feedback moderation queue — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-041** — Feedback abuse/spam detection — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-042** — Feedback rate limiting — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-043** — Feedback notification preferences — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-044** — Feedback email confirmations — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-045** — Feedback localisation (EN/SW/AR) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-046** — RTL feedback UI — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-047** — Screen-reader feedback flows — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-048** — Keyboard survey completion — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-049** — High-contrast survey themes — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-050** — Feedback PWA offline queue — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-051** — Feedback API endpoints (auth-gated) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-052** — Feedback webhook events (status changes) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-053** — Feedback analytics (volume, categories) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-054** — Sentiment trend analytics (aggregate) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-055** — NPS trend reporting — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-056** — CSAT by-journey reporting — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-057** — CES by-feature reporting — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-058** — Feedback SLA: response < 7 days — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-059** — Feedback backlog dashboard — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-060** — Feedback experiment framework — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-061** — Survey A/B test harness — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-062** — Survey question-bank management — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-063** — Survey template library — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-064** — Survey launch checklist — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-065** — Survey results archival — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-066** — Feedback per-tenant configuration — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-067** — Market-specific survey packs — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-068** — Feedback feature flag per tenant — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-069** — Feedback load test (survey bursts) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-070** — Feedback incident runbook — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-071** — Feedback DR: response data backup — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-072** — Feedback annual programme review — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-073** — Panel satisfaction tracking — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-074** — Panel churn monitoring — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-075** — Research partner management — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-076** — Research data-sharing agreements — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-077** — Feedback governance (owners) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-078** — Roadmap accuracy audit (promises kept) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-079** — Expectation-setting policy (no vapourware) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-080** — Feedback thank-you loops (notify on shipped) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-081** — Community-research advisory board — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-082** — Accessibility research cadence — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-083** — Safety research cadence (partnered) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-084** — Fairness research cadence — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-085** — Feedback privacy review (verbatim PII) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-086** — Verbatim redaction tooling — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-087** — Survey incentive fraud detection — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-088** — Response-quality checks (straight-lining) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-089** — Panel diversity goals (inclusive research) — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-090** — Research budget tracking — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-091** — Research KPI dashboard — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-092** — Survey completion-rate optimisation cadence — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-093** — Feedback sentiment-bias review — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-094** — Panel onboarding welcome flow — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-095** — Survey results cross-market comparison — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-096** — Research consent re-affirmation cadence — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-097** — Feedback tooling security review — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-098** — Research findings internal-dissemination cadence — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-099** — Feedback KPI executive dashboard — acceptance: feedback and survey programme runs end-to-end with honest reporting
+- [ ] **F-WC29-100** — Panel data-deletion tooling — acceptance: feedback and survey programme runs end-to-end with honest reporting
+
+## F-WC30 — Status Page & Incident Communications
+
+- [ ] **F-WC30-001** — Public status page (per tenant domain) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-002** — Overall system status indicator — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-003** — Component status list (web, chat, payments, email) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-004** — Component status: operational/degraded/outage — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-005** — Status history (past 90 days) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-006** — Uptime percentage display (honest) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-007** — Scheduled-maintenance announcements — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-008** — Maintenance countdown display — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-009** — Maintenance subscription (email/RSS) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-010** — Incident creation (internal) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-011** — Incident severity levels (SEV1–4) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-012** — Incident status updates (investigating→resolved) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-013** — Status-page update from incident (linked) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-014** — Update templates per incident type — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-015** — Update cadence commitments (per severity) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-016** — Post-incident review published (blameless summary) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-017** — Root-cause summary standards — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-018** — Resolution-time reporting (public) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-019** — Incident notification channels (email/push) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-020** — Notification preference centre (incidents) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-021** — SMS critical-alerts option (opt-in) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-022** — In-app banner for active incidents — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-023** — In-app banner scheduling (start/end) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-024** — Banner accessibility (aria-live) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-025** — Degraded-mode UX (honest messaging) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-026** — Payment-outage specific messaging — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-027** — Chat-outage specific messaging — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-028** — Email-delays specific messaging — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-029** — Third-party-dependency status links — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-030** — Provider-outage attribution (honest) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-031** — Status page per-tenant branding — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-032** — Status page no-auth access — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-033** — Status page CDN-cached — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-034** — Status page PWA offline view — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-035** — RSS feed for incidents — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-036** — Webhook feed for status (partners) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-037** — Status API endpoint (public) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-038** — Incident timeline export — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-039** — Uptime SLA reporting (internal vs external) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-040** — SLA-credit request flow (B2B tenants) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-041** — Incident cost tracking — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-042** — Incident frequency analytics — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-043** — MTTR (mean-time-to-resolve) tracking — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-044** — MTTA (mean-time-to-acknowledge) tracking — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-045** — Incident-cause taxonomy — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-046** — Preventable-incident ratio tracking — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-047** — Action-item tracking from postmortems — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-048** — Action-item SLA (30 days) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-049** — Recurring-incident detection alert — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-050** — Status page incident drill (quarterly) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-051** — Comms templates: maintenance notice — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-052** — Comms templates: data incident — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-053** — Comms templates: security incident — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-054** — Comms templates: billing incident — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-055** — Legal review of incident statements — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-056** — Regulator-notification checklist (per market) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-057** — Breach-notification timing policy (72h) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-058** — Status-page copy localisation (EN/SW/AR) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-059** — RTL status page — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-060** — Screen-reader status page — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-061** — Keyboard status navigation — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-062** — High-contrast status indicators — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-063** — Status colour-blind safe indicators (icons + text) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-064** — Status page feature flag per tenant — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-065** — Status page analytics (views during incidents) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-066** — Incident comms effectiveness survey — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-067** — Status-page accuracy audit — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-068** — On-call escalation integration (pager) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-069** — Incident channel protocol (internal chat) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-070** — Incident commander role cards — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-071** — Comms lead role cards — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-072** — Customer-support briefing templates (per incident) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-073** — Status page runbook — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-074** — Status page DR (external hosting) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-075** — Status page uptime monitoring (external) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-076** — Status page load test — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-077** — Status-page SLO: publish update < 5 min — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-078** — Annual incident report (transparency) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-079** — Incident programme review cadence — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-080** — Status-page vendor management — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-081** — Status-page security review — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-082** — Status-page accessibility re-audit — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-083** — Incident training for new staff — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-084** — Simulation exercises (tabletop) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-085** — Escalation-matrix review cadence — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-086** — Incident feedback loop to roadmap — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-087** — Reliability investment justification (SLO reports) — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-088** — Status-page incident-type tagging — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-089** — Maintenance-postmortem loop — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-090** — Status-page content review cadence — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-091** — Incident comms translation quality check — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-092** — Uptime-report automation — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-093** — Status-page link-check automation — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-094** — Incident timeline accuracy audit — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-095** — Status-page dependency-map maintenance — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-096** — Incident action-item aging report — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-097** — Comms-template legal refresh cadence — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-098** — On-call fatigue monitoring — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-099** — Status-page governance owner — acceptance: status page and incident comms flows keep users honestly informed
+- [ ] **F-WC30-100** — Incident programme budget tracking — acceptance: status page and incident comms flows keep users honestly informed
+
+## F-WC31 — Notification Intelligence
+
+- [ ] **F-WC31-001** — Unified notification preference centre — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-002** — Per-channel preferences (push/email/SMS/in-app) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-003** — Per-category preferences (matches, messages, billing) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-004** — Global notification master toggle — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-005** — Quiet-hours schedule (recurring, per timezone) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-006** — Quiet-hours override for critical alerts — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-007** — Critical-alert taxonomy (security, billing) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-008** — Frequency caps per channel — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-009** — Batching window (digest instead of spam) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-010** — Real-time vs digest preference — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-011** — Daily digest compile job — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-012** — Weekly digest compile job — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-013** — Digest content ordering rules — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-014** — Digest send-time optimisation (per-user history) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-015** — Notification importance scoring (deterministic) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-016** — Low-priority suppression rules — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-017** — Duplicate-notification dedupe — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-018** — Cross-channel dedupe (email+push same event) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-019** — Notification cooldown per event type — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-020** — Re-engagement notification policy (honest, capped) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-021** — Win-back notification policy (opt-in) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-022** — Inactivity nudges (transparent, stoppable) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-023** — Notification inbox (in-app centre) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-024** — Inbox read/unread state — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-025** — Inbox bulk-mark-read — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-026** — Inbox category filters — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-027** — Inbox retention policy (90 days) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-028** — Notification deep links (to exact context) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-029** — Deep-link fallback handling (expired content) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-030** — Notification action buttons (accept/decline inline) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-031** — Rich notifications (images, where supported) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-032** — Notification template library (admin) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-033** — Template variables registry — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-034** — Template preview per channel — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-035** — Template localisation (EN/SW/AR) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-036** — Template RTL rendering — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-037** — Template versioning and rollback — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-038** — Template A/B test harness — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-039** — Notification experiment framework — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-040** — Send-time optimisation experiments — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-041** — Notification analytics (open rates, honest) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-042** — Notification analytics (click-through) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-043** — Notification fatigue scoring (per user) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-044** — Fatigue-triggered auto-throttle — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-045** — Unsubscribe-all one-click link — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-046** — Unsubscribe confirmation page — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-047** — Resubscribe flow — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-048** — Email vs push preference inference (opt-in) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-049** — Device-level notification controls respected — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-050** — Notification permission priming UX — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-051** — Permission-denied graceful degradation — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-052** — In-app-only mode for denied permissions — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-053** — Notification sound settings — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-054** — Vibration pattern settings — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-055** — Badge-count behaviour settings — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-056** — Lock-screen privacy (hide content option) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-057** — Notification grouping (thread by match) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-058** — Notification snooze (30m/2h/tomorrow) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-059** — Per-thread mute (chat threads) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-060** — Per-match mute — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-061** — Per-event mute (F-WC3) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-062** — System-maintenance notification policy — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-063** — Incident notifications integration (F-WC30) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-064** — Billing-critical notification rules — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-065** — Security-critical notification rules — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-066** — Fraud-alert notification rules (admin) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-067** — Admin notification routing (on-call) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-068** — Notification throttling under load — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-069** — Notification queue priority lanes — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-070** — Notification delivery receipts (where supported) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-071** — Notification failure retry policy — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-072** — Dead-letter queue for notifications — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-073** — Notification delivery logs (transparency view) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-074** — User-facing delivery log (own notifications) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-075** — Notification API endpoints (auth-gated) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-076** — Notification webhook events (delivered/failed) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-077** — Notification SLO: push dispatch < 30s — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-078** — Notification load test (event storms) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-079** — Notification DR: queue durability — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-080** — Notification feature flag per tenant — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-081** — Notification per-tenant branding — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-082** — Notification accessibility: aria-live regions — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-083** — Screen-reader notification centre — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-084** — Keyboard notification navigation — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-085** — High-contrast notification states — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-086** — Reduced-motion notification animations — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-087** — Notification copy honesty review (no fake urgency) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-088** — Notification dark-pattern audit (annual) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-089** — Notification compliance review (anti-spam laws) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-090** — CAN-SPAM compliance notes — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-091** — Kenya anti-spam compliance notes — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-092** — Notification data export (own history) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-093** — Notification retention policy display — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-094** — Notification governance owner — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-095** — Notification budget controls (SMS costs) — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-096** — Notification schema-change runbook — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-097** — Notification A/B result archival — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-098** — Notification policy legal refresh — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-099** — Notification queue backlog monitoring — acceptance: notification orchestration respects preferences, caps and quiet hours
+- [ ] **F-WC31-100** — Notification postmortem template — acceptance: notification orchestration respects preferences, caps and quiet hours
+
+## F-WC32 — Email Deliverability Operations
+
+- [ ] **F-WC32-001** — SPF record configuration per domain — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-002** — DKIM key management (rotation policy) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-003** — DMARC policy management (none/quarantine/reject) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-004** — DMARC report monitoring — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-005** — BIMI logo configuration (optional) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-006** — Dedicated sending IP option — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-007** — IP warm-up schedule — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-008** — Domain warm-up schedule — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-009** — Sending-domain reputation monitoring — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-010** — Blacklist monitoring (RBL checks) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-011** — Blacklist delisting runbook — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-012** — Spam-complaint rate monitoring — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-013** — Complaint-feedback-loop processing (FBL) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-014** — Hard-bounce suppression (automatic) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-015** — Soft-bounce retry policy — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-016** — Bounce classification rules — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-017** — Suppression list management — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-018** — Global unsubscribe list — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-019** — List-unsubscribe header (one-click) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-020** — List-unsubscribe-post support — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-021** — Unsubscribe processing SLA (<24h) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-022** — Double opt-in flows (marketing) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-023** — Consent capture records (per subscriber) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-024** — Consent re-confirm cadence (legacy lists) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-025** — Marketing vs transactional stream separation — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-026** — Transactional stream priority — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-027** — Marketing stream throttling rules — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-028** — Send-time throttling (per provider limits) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-029** — Provider rate-limit management — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-030** — ESP rotation config (primary/backup) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-031** — ESP health-check job — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-032** — ESP cost tracking — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-033** — Email content spam-score pre-check — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-034** — Link-reputation checking — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-035** — URL shortener policy (avoid, or reputable) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-036** — Image-text-balance guidance (content QA) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-037** — Email template rendering tests (clients matrix) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-038** — Outlook/Gmail/Apple-Mail rendering QA — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-039** — Mobile email rendering QA — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-040** — Dark-mode email rendering QA — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-041** — AMP-for-email planning note — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-042** — Plain-text alternative always included — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-043** — Email accessibility (semantic HTML) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-044** — Email alt-text enforcement — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-045** — Email font-size minimums — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-046** — Email RTL template variants — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-047** — Email localisation (EN/SW/AR) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-048** — Subject-line A/B testing — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-049** — Send-time optimisation (per engagement history) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-050** — Engagement-based list hygiene job — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-051** — Sunset policy for disengaged subscribers — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-052** — Win-back campaign for lapsed subscribers — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-053** — Deliverability dashboard (internal) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-054** — Inbox-placement testing (seed lists) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-055** — Spam-folder monitoring — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-056** — Open-rate proxy caveats documented (privacy changes) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-057** — Click-tracking domain setup — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-058** — Tracking-domain reputation monitoring — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-059** — Webhook processing (delivered/bounced/complained) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-060** — Webhook signature validation — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-061** — Email event log retention policy — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-062** — Email audit trail (who sent what) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-063** — Campaign approval workflow — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-064** — Campaign send checklist — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-065** — Campaign legal-footer compliance (address, unsubscribe) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-066** — Company-address footer per tenant — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-067** — Email frequency caps (marketing) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-068** — Subscriber preference centre — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-069** — Preference-centre accessibility — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-070** — Transactional-email SLA (dispatch < 60s) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-071** — Critical-email failover (SMS fallback option) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-072** — Email queue monitoring — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-073** — Email backlog alerting — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-074** — Email incident runbook (deliverability drop) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-075** — Email DR: ESP outage failover — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-076** — Email load test (campaign volume) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-077** — Email cost forecasting — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-078** — Email vendor management — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-079** — Email security review (template injection) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-080** — Template variable escaping audit (email) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-081** — Phishing-awareness training (staff sending) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-082** — Brand-impersonation monitoring (lookalike domains) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-083** — DMARC enforcement roadmap — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-084** — Email programme KPI dashboard — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-085** — Deliverability quarterly review — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-086** — Deliverability expert consultation cadence — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-087** — Email data export (subscriber data) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-088** — GDPR email-data deletion — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-089** — Email retention policy display — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-090** — Email feature flag per tenant — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-091** — Email template security headers (tracking pixel policy) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-092** — Email A/B result archival — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-093** — Deliverability incident postmortem template — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-094** — Email queue backlog monitoring — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-095** — Email list-growth quality review — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-096** — Email copy legal refresh cadence — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-097** — Email innovation watch (protocol changes) — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-098** — Email programme budget tracking — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-099** — Email schema-change runbook — acceptance: email deliverability programme keeps sending reputation healthy
+- [ ] **F-WC32-100** — Email governance doc review — acceptance: email deliverability programme keeps sending reputation healthy
+
+## F-WC33 — OTP & Telephony Depth
+
+- [ ] **F-WC33-001** — OTP generation (6-digit, cryptographically random) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-002** — OTP hashing at rest (never plaintext) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-003** — OTP expiry (5 minutes) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-004** — OTP attempt limit (5 tries) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-005** — OTP resend cooldown (60s) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-006** — OTP daily-send cap per user — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-007** — OTP cost cap per account — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-008** — OTP cost cap per tenant (daily budget) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-009** — Voice-call OTP fallback — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-010** — Voice OTP language selection — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-011** — WhatsApp OTP channel option — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-012** — Email OTP channel option — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-013** — Authenticator-app 2FA (TOTP) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-014** — Recovery codes generation (10 codes) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-015** — Recovery code usage tracking — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-016** — Recovery code regeneration flow — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-017** — SMS provider fallback chain (20 providers) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-018** — Provider health-check job — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-019** — Provider cost-per-message tracking — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-020** — Cheapest-provider routing rule (per country) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-021** — Delivery-receipt based provider scoring — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-022** — Sender-ID management per country — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-023** — Sender-ID registration workflows (per market) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-024** — DLT/compliance registration notes (India-style markets) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-025** — Kenya SMS compliance notes — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-026** — Messaging content templates (OTP variants) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-027** — OTP message localisation (EN/SW/AR) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-028** — RTL OTP message rendering — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-029** — OTP input UX (auto-read SMS) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-030** — OTP paste support — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-031** — OTP autofill (one-time-code attribute) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-032** — OTP screen accessibility (screen-reader codes) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-033** — OTP error messaging clarity — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-034** — OTP lockout after repeated failures — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-035** — Lockout notification to user (email) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-036** — Suspicious-OTP-velocity detection (fraud) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-037** — SIM-swap risk signals (provider API hooks) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-038** — SIM-swap cooldown policy (high-value actions) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-039** — Phone-number re-verification flow — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-040** — Phone-number change confirmation (old + new) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-041** — Phone-number uniqueness enforcement — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-042** — VoIP-number detection policy — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-043** — Premium-rate number blocking — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-044** — Short-code management (per market) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-045** — Short-code compliance review — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-046** — Toll-free support number display (per tenant) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-047** — Inbound-call handling policy (support) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-048** — IVR menu for support (optional) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-049** — Call-recording prohibition notice — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-050** — Telephony cost budgeting — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-051** — Telephony spend alerting — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-052** — Telephony usage analytics (per channel) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-053** — OTP delivery-rate analytics — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-054** — OTP failure-rate monitoring — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-055** — Provider failover drill (quarterly) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-056** — Telephony incident runbook — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-057** — Telephony DR: provider outage plan — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-058** — OTP abuse detection (enumeration attempts) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-059** — OTP rate limiting per IP — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-060** — OTP rate limiting per device — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-061** — OTP fraud playbooks (staff) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-062** — OTP security review cadence — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-063** — OTP penetration-test scope — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-064** — 2FA enforcement policy (admin/staff mandatory) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-065** — 2FA enforcement for high-value user actions — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-066** — 2FA prompt timing (risk-based, honest) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-067** — Trusted-device management — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-068** — Device-list management (user-facing) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-069** — Device revocation flow — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-070** — Telephony data retention policy — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-071** — OTP log retention policy — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-072** — GDPR phone-data deletion — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-073** — Phone-data export (own) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-074** — Telephony vendor management — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-075** — Telephony contract review cadence — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-076** — SMS deliverability monitoring — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-077** — Carrier-filtering detection (undelivered patterns) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-078** — Message-content compliance checker — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-079** — Telephony localisation QA — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-080** — Telephony accessibility audit — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-081** — OTP UX research cadence — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-082** — OTP A/B test harness (message copy) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-083** — OTP experiment framework — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-084** — Telephony feature flag per tenant — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-085** — Telephony per-tenant provider config — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-086** — Telephony cost-allocation reporting — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-087** — Telephony SLO: OTP dispatch < 10s — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-088** — Telephony load test (OTP storms) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-089** — Telephony KPI dashboard — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-090** — Annual telephony programme review — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-091** — OTP UX localisation QA per market — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-092** — Telephony template change-control — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-093** — Telephony invoice-audit process — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-094** — OTP security-incident postmortem template — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-095** — Telephony queue backlog monitoring — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-096** — Telephony provider SLA review cadence — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-097** — Telephony compliance calendar — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-098** — Telephony governance doc review — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-099** — Telephony innovation watch (RCS readiness) — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+- [ ] **F-WC33-100** — OTP copy refresh cadence — acceptance: OTP and telephony flows are secure, cost-controlled and multi-provider
+
+## F-WC34 — Push Notifications Depth
+
+- [ ] **F-WC34-001** — Web Push (VAPID) subscription flow — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-002** — VAPID key management — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-003** — Push permission priming UX (contextual) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-004** — Permission-denied fallback (in-app inbox) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-005** — iOS Safari push support verification — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-006** — Android Chrome push support verification — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-007** — PWA install prompt integration with push — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-008** — Push token registration per device — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-009** — Token refresh handling — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-010** — Token cleanup (stale/uninstalled) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-011** — Device-to-token mapping (multi-device) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-012** — Push per-device preferences — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-013** — Rich push (image attachments) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-014** — Action buttons on push (accept/decline) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-015** — Collapse-key usage (update-in-place) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-016** — Time-to-live policy per message type — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-017** — Priority marking (high/normal) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-018** — Quiet-hours push suppression — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-019** — Do-not-disturb schedule respect — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-020** — Push batching (grouped summaries) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-021** — Scheduled push delivery — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-022** — Local notification scheduling (PWA) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-023** — Badge-count management — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-024** — Badge sync across devices — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-025** — Push deep links (to chat, event, etc.) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-026** — Deep-link routing tests (per OS) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-027** — Push template library (admin) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-028** — Push template localisation (EN/SW/AR) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-029** — Push copy character limits per OS — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-030** — Push copy honesty review (no fake counts) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-031** — Push A/B test harness — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-032** — Push experiment framework — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-033** — Push delivery analytics (delivered/dismissed/opened) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-034** — Push-attribution model (honesty notes) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-035** — Opt-out friction-free (one toggle) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-036** — Re-permission prompt policy (rare, respectful) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-037** — Push fatigue scoring — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-038** — Fatigue auto-throttle — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-039** — Segment-based push campaigns (opt-in data) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-040** — Campaign approval workflow (push) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-041** — Campaign frequency caps — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-042** — Emergency push capability (incidents only) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-043** — Emergency push approval (dual-control) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-044** — Push under-load throttling — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-045** — Push queue priority lanes — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-046** — Push retry policy (transient failures) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-047** — Dead-letter queue (push) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-048** — Push provider config (FCM/APNS/web-push) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-049** — Provider failover handling — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-050** — Push cost monitoring — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-051** — Push security: payload encryption option — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-052** — Push privacy: minimal payload mode — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-053** — Push privacy: content-hidden mode (lock screen) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-054** — Push compliance review (anti-spam per market) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-055** — Push data retention policy — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-056** — Push log transparency view (own notifications) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-057** — Push API endpoints (auth-gated) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-058** — Push webhook events (delivery status) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-059** — Push SLO: dispatch < 30s — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-060** — Push load test (holiday traffic) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-061** — Push DR: provider outage plan — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-062** — Push feature flag per tenant — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-063** — Push per-tenant branding (icon/name) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-064** — Push accessibility: aria-live announcements — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-065** — Screen-reader push handling — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-066** — Keyboard push-action equivalents — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-067** — High-contrast push action buttons — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-068** — Reduced-motion push animations — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-069** — Push onboarding tour — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-070** — Push empty-state education — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-071** — Push UX research cadence — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-072** — Push engagement quality review (quarterly) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-073** — Push dark-pattern audit (no manipulative copy) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-074** — Push measurement accuracy audit — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-075** — Push vendor management — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-076** — Push security review cadence — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-077** — Push penetration-test scope — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-078** — Token-leak incident playbook — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-079** — Push governance owner — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-080** — Push KPI dashboard — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-081** — Annual push programme review — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-082** — Push strategy roadmap review — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-083** — Push innovation watch (OS changes) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-084** — OS-update compatibility testing cadence — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-085** — Push-copy refresh cadence — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-086** — Segment-model fairness review — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-087** — Push personalisation transparency note — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-088** — Push data-export (own history) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-089** — GDPR push-data deletion — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-090** — Push template change-control — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-091** — Push incident postmortem template — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-092** — Push queue backlog monitoring — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-093** — Push budget controls (where metered) — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-094** — Push schema-change runbook — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-095** — Push compliance calendar — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-096** — Push legal-copy refresh cadence — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-097** — Push cross-platform parity tests — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-098** — Push analytics pipeline monitoring — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-099** — Push governance doc review — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+- [ ] **F-WC34-100** — Push roadmap transparency note — acceptance: push infrastructure is reliable, privacy-preserving and measurable
+
+## F-WC35 — Member Insights & Analytics
+
+- [ ] **F-WC35-001** — Profile-strength score (transparent formula) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-002** — Profile-completion checklist — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-003** — Photo-quality tips (deterministic checks) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-004** — Photo-count guidance — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-005** — Bio-length guidance — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-006** — Interest-tag completeness guidance — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-007** — Questionnaire-completion insights — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-008** — Verification-suggestion prompts — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-009** — Weekly profile-performance summary (own) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-010** — Profile-view count (own, real) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-011** — Like-received count (own, real) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-012** — Match-rate calculation (own, honest denominators) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-013** — Message-response-rate (own) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-014** — First-reply-time insight (own) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-015** — Conversation-start success rate (own) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-016** — Best-day-to-be-active insight (own data) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-017** — Discovery-impression estimates (approximate, disclosed) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-018** — Insight explanations (how computed) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-019** — Insight honesty labels (approximate vs exact) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-020** — Personalised tips (deterministic rules) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-021** — Tip-library (admin-curated) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-022** — Tip effectiveness tracking — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-023** — Tip dismissal/feedback — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-024** — Insight notification cadence (weekly digest) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-025** — Insight quiet-hours respect — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-026** — Goal-setting (relationship goals tracker) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-027** — Goal progress reflection prompts — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-028** — Journey timeline (joined→verified→first match) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-029** — Milestone celebrations (real milestones) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-030** — Data-visualisation of own activity (charts) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-031** — Activity heatmap (own logins, honest) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-032** — Conversation-quality self-review prompts — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-033** — Date-journal insights (self-reported) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-034** — Reflection prompts (monthly) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-035** — Insight privacy (never shared with others) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-036** — Insight export (PDF summary, own) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-037** — Insight data export (raw, own) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-038** — Insight opt-out toggle — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-039** — Insight methodology page (transparency) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-040** — Insight accuracy feedback button — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-041** — Insight bias-review (aggregate fairness) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-042** — Insight copy localisation (EN/SW/AR) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-043** — RTL insight dashboards — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-044** — Screen-reader insight charts (data tables) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-045** — Keyboard insight navigation — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-046** — High-contrast charts — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-047** — Reduced-motion chart animations — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-048** — Insight dark-pattern audit (no shaming copy) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-049** — Supportive-copy review (no pressure framing) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-050** — Body-image sensitivity review (photo tips) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-051** — Inclusive-language review (insight copy) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-052** — Insight A/B test harness — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-053** — Insight experiment framework — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-054** — Insight engagement analytics (aggregate) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-055** — Insight value-measurement survey cadence — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-056** — Cohort-insight anonymisation (aggregate trends) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-057** — Platform-health insights (public, honest) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-058** — Success-story tie-ins (with consent) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-059** — Insight admin console (content management) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-060** — Insight content review cadence — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-061** — Insight per-tenant configuration — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-062** — Insight feature flag per tenant — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-063** — Insight API endpoints (auth-gated, own data only) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-064** — Insight SLO: dashboard load < 2s — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-065** — Insight load test (chart queries) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-066** — Insight DR: analytics store backup — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-067** — Insight data-retention policy — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-068** — GDPR insight-data deletion — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-069** — Insight anonymisation pipeline review — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-070** — Insight data-minimisation audit — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-071** — Insight research-use policy (opt-in only) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-072** — Insight partner-sharing prohibition (default) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-073** — Insight governance owner — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-074** — Insight KPI dashboard (internal) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-075** — Annual insight programme review — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-076** — Insight methodology external-review option — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-077** — Insight personalisation fairness audit — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-078** — Insight cross-market calibration — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-079** — Insight copy refresh cadence — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-080** — Insight UX research cadence — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-081** — Insight accessibility re-audit — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-082** — Insight onboarding tour — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-083** — Insight empty-state education — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-084** — Insight notification preferences — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-085** — Insight email digest preferences — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-086** — Insight chart colour-blind safe palettes — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-087** — Insight number-formatting per locale — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-088** — Insight methodology changelog — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-089** — Insight incident postmortem template — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-090** — Insight query-performance monitoring — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-091** — Insight cost tracking (analytics infra) — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-092** — Insight schema-change runbook — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-093** — Insight compliance calendar — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-094** — Insight legal-copy refresh cadence — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-095** — Insight cross-device consistency tests — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-096** — Insight pipeline data-quality checks — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-097** — Insight documentation freshness audit — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-098** — Insight stakeholder review cadence — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-099** — Insight budget planning cycle — acceptance: member-facing insights are honest, private and actionable
+- [ ] **F-WC35-100** — Insight innovation watch (viz best practice) — acceptance: member-facing insights are honest, private and actionable
+
+## F-WC36 — Experimentation & Feature Gates
+
+- [ ] **F-WC36-001** — Experiment definition (key, hypothesis, metric) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-002** — Variant configuration (A/B/n) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-003** — Traffic-allocation sliders — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-004** — Deterministic user assignment (hash of user id) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-005** — Assignment stickiness across sessions — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-006** — Holdout group support — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-007** — Mutual-exclusion groups (conflicting tests) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-008** — Targeting rules (plan, country, tenure) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-009** — Feature-flag definition (boolean rollout) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-010** — Percentage rollout ramps (1%→100%) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-011** — Ring-based rollout (staff→beta→all) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-012** — Beta-programme enrolment opt-in — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-013** — Beta cohort management — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-014** — Kill switch per flag — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-015** — Flag defaults (safe defaults) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-016** — Flag dependency declarations — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-017** — Flag lifecycle policy (cleanup after ramp) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-018** — Stale-flag detection job — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-019** — Experiment guardrail metrics (safety) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-020** — Early-stopping rules (harm detection) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-021** — Sequential testing methodology note — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-022** — Sample-size calculator (pre-launch) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-023** — Power analysis documentation — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-024** — Primary-metric definitions registry — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-025** — Secondary-metric definitions registry — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-026** — Metric-instrumentation checklist — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-027** — Event-taxonomy governance — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-028** — Event-naming conventions doc — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-029** — Event-validation job (schema) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-030** — Assignment logging (audit) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-031** — Exposure-event logging — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-032** — Conversion-window configuration — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-033** — Attribution-honesty policy (no double-count) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-034** — Results dashboard (per experiment) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-035** — Statistical-sig display (with caveats) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-036** — Practical-significance framing — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-037** — Results export (CSV) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-038** — Decision-record template (ship/iterate/kill) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-039** — Decision archival (with rationale) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-040** — Experiment review cadence (weekly) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-041** — Experiment backlog prioritisation (RICE) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-042** — Experiment velocity tracking — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-043** — Win-rate tracking (honest) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-044** — Learning repository (searchable) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-045** — Experiment search and filters — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-046** — Experiment tags (surface, team) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-047** — Experiment owner assignment — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-048** — Experiment status workflow (draft→running→done) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-049** — Experiment approval workflow (risky tests) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-050** — Ethics-review trigger (deception risk) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-051** — No-dark-patterns experiment policy — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-052** — Safety-experiment prohibition (fraud/safety systems) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-053** — Fairness-guardrail metric (per test) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-054** — Disparate-impact monitoring (experiments) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-055** — Under-18 exclusion from experiments (default) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-056** — Sensitive-cohort exclusion rules — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-057** — Consent for behavioural research (opt-in panel) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-058** — Per-tenant experiment configuration — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-059** — Experiment localisation (test per locale) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-060** — Cross-market experiment comparability notes — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-061** — Assignment API (internal, fast) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-062** — Flag-evaluation performance budget (<5ms) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-063** — Flag caching strategy — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-064** — Offline flag defaults (PWA) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-065** — Flag sync job (config propagation) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-066** — Experiment webhook events (status) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-067** — Experiment audit log — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-068** — Experiment security review (no leaks) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-069** — Experiment access RBAC — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-070** — Experiment SLO: assignment latency — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-071** — Experiment load test (flag checks) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-072** — Experiment DR: config backup — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-073** — Experiment incident runbook (bad variant) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-074** — Rollback procedure (variant kill) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-075** — Results reproducibility checks — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-076** — Data-quality gates before reading results — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-077** — Novelty-effect detection guidance — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-078** — Seasonality-confound guidance — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-079** — Multiple-comparisons correction policy — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-080** — Results-communication templates — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-081** — Stakeholder-readout cadence — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-082** — Experiment programme KPI dashboard — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-083** — Annual experimentation programme review — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-084** — Methodology-upgrade cadence — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-085** — Tooling-security review cadence — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-086** — Experiment data-retention policy — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-087** — GDPR experiment-data handling — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-088** — Experiment data export (own assignment) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-089** — Experiment documentation freshness audit — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-090** — Experiment glossary (plain language) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-091** — Experiment onboarding training — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-092** — Experiment office-hours cadence — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-093** — Experiment results-archival policy — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-094** — Flag-cleanup automation job — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-095** — Experiment data-pipeline monitoring — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-096** — Experiment template library — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-097** — Experiment postmortem template (failed tests) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-098** — Experiment compliance calendar — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-099** — Experiment budget tracking (tooling) — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+- [ ] **F-WC36-100** — Experiment governance doc review — acceptance: experiment lifecycle (define→assign→measure→decide) is deterministic and audited
+
+## F-WC37 — Fraud Operations Console
+
+- [ ] **F-WC37-001** — Unified fraud dashboard (signals overview) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-002** — Risk-score display per user (transparent factors) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-003** — Risk-factor breakdown panel — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-004** — Fraud case creation (manual + auto) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-005** — Case severity classification — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-006** — Case assignment (fraud analysts) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-007** — Case investigation checklist — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-008** — Evidence panel (linked signals, logs) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-009** — Device-graph visualisation — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-010** — IP-cluster analysis view — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-011** — Payment-instrument fingerprint view — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-012** — Velocity-rule admin editor — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-013** — Rule: signup velocity — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-014** — Rule: payment velocity — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-015** — Rule: message velocity — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-016** — Rule: gift velocity — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-017** — Rule: refund-rate anomaly — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-018** — Rule: chargeback-rate anomaly — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-019** — Rule: multi-account linkage — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-020** — Rule: disposable-email detection — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-021** — Rule: VPN/proxy detection — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-022** — Rule: impossible-travel detection — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-023** — Rule: profile-similarity clustering (assist) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-024** — Rule: payment-pattern anomalies — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-025** — Rule: promo-abuse patterns — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-026** — Rule: referral-abuse patterns (F-WC11) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-027** — Rule dry-run mode — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-028** — Rule precision/recall tracking — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-029** — Rule tuning workflow — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-030** — Rule change-control (dual-control) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-031** — Rule versioning and rollback — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-032** — Auto-action thresholds (review vs block) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-033** — Auto-block appeals link (F-WC26) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-034** — Manual block action (audited) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-035** — Case resolution codes — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-036** — Case outcome tracking (fraud confirmed/false) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-037** — Loss-tracking per case — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-038** — Recovery workflow (chargebacks, clawbacks) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-039** — Chargeback representment evidence pack — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-040** — Chargeback win-rate tracking — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-041** — Fraud-model performance monitoring (if ML used as assist) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-042** — Model-drift alerting (assist-only, human decides) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-043** — Feature-contribution transparency (assist) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-044** — False-positive feedback loop — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-045** — Analyst false-positive review cadence — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-046** — Fraud alert fatigue management — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-047** — Alert prioritisation scoring — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-048** — Alert suppression rules (known-safe) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-049** — Analyst workload dashboard — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-050** — Analyst RBAC (payment data scoping) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-051** — Analyst 2FA enforcement — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-052** — Analyst action audit log — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-053** — Dual-control for large refunds (F-WC38 link) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-054** — Fraud playbooks: stolen-card pattern — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-055** — Fraud playbooks: account-takeover — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-056** — Fraud playbooks: romance-scam signals — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-057** — Fraud playbooks: money-mule signals — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-058** — Fraud playbooks: promo-abuse ring — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-059** — Fraud playbooks: bot-signup wave — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-060** — Escalation to legal (fraud rings) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-061** — Law-enforcement liaison process — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-062** — SAR-style reporting notes (per market) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-063** — Fraud KPI dashboard (loss rate, catch rate) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-064** — Fraud-cost reporting (finance) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-065** — Fraud-trend analytics (weekly) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-066** — Fraud intelligence feeds (external, curated) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-067** — Industry-sharing participation notes (where lawful) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-068** — Fraud-signal privacy review (data minimisation) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-069** — Fraud-data retention policy — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-070** — GDPR fraud-data handling (legitimate interest docs) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-071** — Fraud copy localisation (EN/SW/AR) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-072** — RTL fraud console — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-073** — Screen-reader fraud console — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-074** — Keyboard case navigation — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-075** — High-contrast signal states — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-076** — Fraud console SLO: case load < 2s — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-077** — Fraud load test (signal spikes) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-078** — Fraud DR: case data backup — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-079** — Fraud incident runbook (mass attack) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-080** — Fraud feature flag per tenant — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-081** — Per-tenant fraud thresholds — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-082** — Market-specific fraud packs — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-083** — Fraud API endpoints (admin-gated) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-084** — Fraud webhook events (case status) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-085** — Fraud programme annual review — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-086** — Fraud model fairness audit — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-087** — Fraud analyst training curriculum — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-088** — Fraud analyst certification — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-089** — Fraud analyst wellbeing policy — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-090** — Fraud documentation freshness audit — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-091** — Fraud governance owner — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-092** — Fraud vendor management (tools) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-093** — Fraud budget controls — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-094** — Fraud-case postmortem template — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-095** — Fraud alert-quality review cadence — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-096** — Fraud data-pipeline monitoring — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-097** — Fraud compliance calendar — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-098** — Fraud template library (analyst comms) — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-099** — Fraud governance doc review — acceptance: fraud ops workflows support detection, case management and loss prevention
+- [ ] **F-WC37-100** — Fraud innovation watch (scam typologies) — acceptance: fraud ops workflows support detection, case management and loss prevention
+
+## F-WC38 — Payments Operations & Payouts
+
+- [ ] **F-WC38-001** — Payment ops dashboard (volume, success rate) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-002** — Gateway health monitor (per gateway) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-003** — Gateway latency tracking — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-004** — Gateway error-rate alerting — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-005** — Gateway failover rules (routing config) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-006** — Smart payment routing (cost/health based) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-007** — Transaction search (admin, scoped) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-008** — Transaction detail view (full context) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-009** — Transaction timeline (initiated→webhook→settled) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-010** — Webhook delivery log (per gateway) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-011** — Webhook replay tooling (idempotent) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-012** — Idempotency-key management — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-013** — Reconciliation job (daily automated) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-014** — Reconciliation variance report — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-015** — Manual reconciliation tooling — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-016** — Ledger-vs-gateway matching rules — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-017** — Unmatched-transaction queue — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-018** — Settlement report ingestion — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-019** — Settlement-vs-ledger diff report — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-020** — Payout scheduling (affiliates, creators, hosts) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-021** — Payout batch processing — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-022** — Payout approval workflow (dual-control) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-023** — Payout failure handling (retry, notify) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-024** — Payout method management (bank/mobile money) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-025** — Payout threshold configuration — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-026** — Payout fee transparency (who pays) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-027** — Payout statement generation — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-028** — Payout tax-reporting integration (F-WC39) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-029** — Refund dashboard — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-030** — Refund approval thresholds — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-031** — Partial-refund support — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-032** — Refund-to-wallet option (F-WC10) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-033** — Refund reason codes — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-034** — Refund fraud checks — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-035** — Chargeback intake queue — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-036** — Chargeback evidence assembly — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-037** — Chargeback representment deadlines (alerting) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-038** — Chargeback outcome tracking — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-039** — Dispute-decision appeal (internal review) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-040** — Payment-failure analytics (by reason) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-041** — Retry-recovery campaigns (dunning, honest) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-042** — Dunning email sequence (transparent) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-043** — Involuntary-churn reduction (no dark patterns) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-044** — Payment-method availability matrix (per country) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-045** — M-Pesa operations runbook — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-046** — Card-operations runbook — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-047** — Wallet-operations runbook (gateways) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-048** — Cash-on-delivery prohibition policy — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-049** — FX-rate snapshot management (F-CUR2 link) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-050** — FX-gain/loss reporting — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-051** — Multi-currency settlement reporting — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-052** — Currency-conversion fee transparency — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-053** — Invoice generation pipeline (PDF) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-054** — Invoice numbering continuity checks — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-055** — Credit-note generation — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-056** — Pro-ration calculation verification — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-057** — Subscription billing-ops runbook — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-058** — Proration edge-case test suite — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-059** — Billing-cycle anomaly detection — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-060** — Failed-payment notification policy — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-061** — Payment-failure user communication (clear, kind) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-062** — Payment receipt storage (10y policy) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-063** — Payment data tokenisation (never store PAN) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-064** — PCI-DSS scope documentation — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-065** — PCI-DSS SAQ type guidance (cPanel host) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-066** — PCI vendor-compliance monitoring — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-067** — Payment-security incident playbook — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-068** — Payment-ops RBAC (least privilege) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-069** — Payment-ops dual-control matrix — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-070** — Payment-ops action audit log — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-071** — Payment-ops 2FA enforcement — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-072** — Payment-ops IP allowlist option — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-073** — Payment KPI dashboard (exec) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-074** — Payment cost reporting (gateway fees) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-075** — Payment budget forecasting — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-076** — Payment vendor management — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-077** — Payment contract review cadence — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-078** — Payment SLA reporting (gateway SLAs) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-079** — Payment-ops training curriculum — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-080** — Payment-ops on-call rotation — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-081** — Payment DR: gateway outage plan — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-082** — Payment data-export (own transactions) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-083** — GDPR payment-data handling — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-084** — Payment retention policy (financial records) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-085** — Payment feature flag per tenant — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-086** — Per-tenant gateway configuration (F-PAY3) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-087** — Payment audit-evidence export — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-088** — Annual payment-ops review — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-089** — Payment programme governance owner — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-090** — Payment-ops postmortem template — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-091** — Payment alert-quality review cadence — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-092** — Payment data-pipeline monitoring — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-093** — Payment compliance calendar — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-094** — Payment template library (dunning, receipts) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-095** — Payment governance doc review — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-096** — Payment innovation watch (open banking, CBDC) — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-097** — Payment-ops capacity planning — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-098** — Gateway-contract renewal calendar — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-099** — Payment-testing sandbox strategy — acceptance: payment-ops workflows keep money movement reconciled and auditable
+- [ ] **F-WC38-100** — Payment release-change control — acceptance: payment-ops workflows keep money movement reconciled and auditable
+
+## F-WC39 — Tax, Invoicing & Financial Compliance
+
+- [ ] **F-WC39-001** — Tax-rate configuration per country (DB) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-002** — VAT handling (EU/UK markets) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-003** — Kenya VAT handling — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-004** — Digital-services tax notes (per market) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-005** — Withholding-tax handling (payouts) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-006** — Tax-on-invoice display rules — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-007** — Tax-inclusive vs exclusive price display policy — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-008** — Tax exemption certificates handling — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-009** — Reverse-charge notes (B2B EU) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-010** — Invoice template (per market) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-011** — Invoice legal-footer requirements (per market) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-012** — Invoice numbering (sequential, gap-free) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-013** — Invoice PDF archive — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-014** — Credit-note template and numbering — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-015** — Pro-forma invoice support — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-016** — Receipt generation (B2C) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-017** — Receipt retention policy (10 years) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-018** — Annual tax-report generation (internal) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-019** — 1099-style reporting hooks (US affiliates) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-020** — NTN/tax-ID collection (affiliates, creators) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-021** — Tax-ID validation — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-022** — VAT-registration threshold monitoring — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-023** — Tax-filing calendar (per market) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-024** — Tax-consultant access management — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-025** — Tax audit-support file assembly — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-026** — Transaction tax export (CSV) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-027** — Ledger export for accountants — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-028** — Chart-of-accounts mapping doc — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-029** — Revenue-recognition policy doc — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-030** — Deferred-revenue reporting (subscriptions) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-031** — Refund impact on tax reporting — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-032** — Chargeback impact on tax reporting — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-033** — FX revaluation reporting — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-034** — Multi-entity accounting support (per tenant) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-035** — Inter-company billing notes (tenant model) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-036** — Transfer-pricing documentation (planning) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-037** — Anti-money-laundering policy doc — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-038** — AML transaction-monitoring hooks (F-WC10/37) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-039** — Suspicious-activity escalation (legal) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-040** — Sanctions-screening integration (F-WC22) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-041** — KYC thresholds documentation — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-042** — Record-keeping policy (financial) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-043** — Legal-hold on financial records — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-044** — Financial-data encryption at rest — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-045** — Financial-data access audit — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-046** — Segregation-of-duties matrix (finance) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-047** — Dual-control approval matrix (finance) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-048** — Finance RBAC roles — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-049** — Finance 2FA enforcement — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-050** — Finance action audit log — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-051** — Month-end close checklist — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-052** — Quarter-end close checklist — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-053** — Year-end close checklist — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-054** — Financial-statement export support — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-055** — Management-reporting pack (monthly) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-056** — Cash-flow reporting — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-057** — Revenue-mix analytics (by product) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-058** — Tax-liability forecasting — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-059** — Compliance-calendar owner — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-060** — Regulatory-change monitoring (fintech rules) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-061** — Regulatory-update review cadence — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-062** — Policy-update implementation workflow — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-063** — Compliance training (staff, annual) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-064** — Compliance attestation workflow — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-065** — External-audit readiness checklist — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-066** — Auditor-access management — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-067** — Audit-finding remediation tracking — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-068** — SOC2 control-mapping doc — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-069** — ISO-27001 gap-analysis planning — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-070** — Penetration-test cadence (financial systems) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-071** — Fraud-loss reporting to finance — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-072** — Vendor financial-terms register — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-073** — Insurance-coverage review (cyber, E&O) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-074** — Tax-compliance software integration point — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-075** — E-invoicing mandate readiness (per market) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-076** — Real-time reporting mandate readiness — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-077** — Invoice-language localisation — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-078** — RTL invoice rendering — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-079** — Invoice accessibility (PDF/UA notes) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-080** — Financial data-export (own invoices) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-081** — GDPR financial-data handling — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-082** — Tax data-retention policy — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-083** — Compliance KPI dashboard — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-084** — Annual compliance programme review — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-085** — Compliance governance owner — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-086** — Compliance budget planning — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-087** — Legal-counsel engagement schedule — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-088** — Policy-document versioning — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-089** — Policy acknowledgement tracking (staff) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-090** — Compliance-postmortem template — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-091** — Compliance alert-quality review — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-092** — Tax-data pipeline monitoring — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-093** — Compliance template library (notices) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-094** — Compliance doc-review cadence — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-095** — Compliance innovation watch (e-invoicing mandates) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-096** — Compliance capacity planning — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-097** — Tax-software vendor review — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-098** — Financial-audit calendar automation — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-099** — Complaint-handling register (regulators) — acceptance: tax and compliance artefacts are produced correctly per market
+- [ ] **F-WC39-100** — Regulatory-filing reminder system — acceptance: tax and compliance artefacts are produced correctly per market
+
+## F-WC40 — Accessibility Conformance Programme
+
+- [ ] **F-WC40-001** — WCAG 2.2 AA target statement — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-002** — Accessibility statement page (public) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-003** — Known-issues transparency list — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-004** — Accessibility roadmap (public summary) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-005** — Automated a11y scan pipeline (axe-core) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-006** — A11y scan gating in CI (critical issues block) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-007** — Manual-a11y test cadence per release — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-008** — A11y test-scripts library (per journey) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-009** — Journey: signup a11y test — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-010** — Journey: search a11y test — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-011** — Journey: chat a11y test — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-012** — Journey: payment a11y test — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-013** — Journey: verification a11y test — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-014** — Journey: admin console a11y test — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-015** — Screen-reader test matrix (NVDA/JAWS/VoiceOver/TalkBack) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-016** — Screen-reader test evidence archive — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-017** — Keyboard-only test evidence archive — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-018** — Voice-control test cadence — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-019** — Switch-access consideration doc — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-020** — Magnification testing (200%/400%) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-021** — Reflow testing (320px) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-022** — Contrast-audit automation (tokens) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-023** — Contrast exception register (with rationale) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-024** — Reduced-motion audit (global) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-025** — Forced-colors (HCM) testing — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-026** — Dark-mode contrast audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-027** — Font-resize testing — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-028** — Text-spacing testing (WCAG 1.4.12) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-029** — Focus-visible consistency audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-030** — Focus-order audits (per template) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-031** — Error-identification audits — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-032** — Error-suggestion copy review — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-033** — Label-association audits — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-034** — ARIA-usage correctness audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-035** — Landmark-structure audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-036** — Heading-order audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-037** — Link-purpose clarity audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-038** — Button-name audits — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-039** — Form-instruction clarity review — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-040** — Status-message announcements (aria-live) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-041** — Progress-indicator semantics audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-042** — Modal focus-trap audits — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-043** — Tooltip accessibility audits — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-044** — Chart data-table alternatives (admin) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-045** — Map list-alternative audit (F-WC19) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-046** — Media captions requirement (all video) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-047** — Audio-transcript requirement — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-048** — Autoplay prohibition audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-049** — Time-limit extension support (WCAG 2.2.1) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-050** — Session-timeout warnings (accessible) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-051** — CAPTCHA alternative audit (F-CAP) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-052** — Authentication accessible alternatives — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-053** — Target-size audit (24px min) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-054** — Dragging-gesture alternatives audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-055** — Pointer-gesture alternatives audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-056** — Motion-actuation alternatives note — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-057** — Orientation-lock exemption audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-058** — Consistent-navigation audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-059** — Consistent-identification audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-060** — Sensory-characteristics avoidance audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-061** — Parsing/valid-HTML audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-062** — Name/role/value audit (components) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-063** — A11y component-library certification — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-064** — A11y acceptance criteria in DoD — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-065** — A11y bug SLA (critical=7d) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-066** — A11y bug triage process — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-067** — A11y regression suite (automated journeys) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-068** — A11y QA sign-off workflow — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-069** — Third-party-widget a11y audits — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-070** — Email accessibility checklist — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-071** — PDF accessibility (invoices, reports) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-072** — SMS/push copy accessibility review — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-073** — Accessibility research cadence (users with disabilities) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-074** — Disability-community advisory panel — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-075** — Accessibility feedback channel (public) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-076** — Accessibility complaint SLA — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-077** — VPAT-style report generation — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-078** — A11y training for designers (annual) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-079** — A11y training for engineers (annual) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-080** — A11y training for content authors — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-081** — A11y champion rotation — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-082** — A11y office-hours cadence — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-083** — A11y design-review checklist — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-084** — A11y content-style guide — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-085** — Plain-language standards (reading level) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-086** — Cognitive-load review cadence — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-087** — A11y budget and tooling — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-088** — A11y vendor/audit engagement (annual) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-089** — A11y conformance-gap tracking — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-090** — A11y improvement metrics (trend) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-091** — A11y programme KPI dashboard — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-092** — Annual accessibility audit by specialist — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-093** — A11y documentation freshness audit — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-094** — A11y governance owner — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-095** — A11y postmortem template (regressions) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-096** — A11y alert-quality review — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-097** — A11y pipeline monitoring (scan results) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-098** — A11y compliance calendar — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-099** — A11y template library (statements, reports) — acceptance: accessibility programme produces evidence of conformance improvement
+- [ ] **F-WC40-100** — A11y innovation watch (WCAG 3 draft) — acceptance: accessibility programme produces evidence of conformance improvement
+
+## F-WC41 — Localisation Operations Pipeline
+
+- [ ] **F-WC41-001** — Translation source-of-truth (DB + files sync) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-002** — Key-extraction job (new strings detection) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-003** — Untranslated-string report (per locale) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-004** — Translation coverage gate (95% release rule) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-005** — Translator workflow (claim → translate → review) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-006** — Translator roles (lead/reviewer/contributor) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-007** — Translation memory (TM) store — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-008** — TM fuzzy-match suggestions — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-009** — Glossary management (brand terms locked) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-010** — Glossary enforcement checker — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-011** — Machine-translation draft integration (assist, human approves) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-012** — MT provider config (per tenant) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-013** — MT cost tracking — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-014** — MT quality sampling — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-015** — Human-review requirement (MT output) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-016** — In-context translation review tool note — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-017** — Screenshot-based context for translators — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-018** — String-hardening lint (concatenation ban) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-019** — Interpolation-safe string checks — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-020** — Plural-form completeness checks — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-021** — Placeholder-parity checks (across locales) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-022** — Length-budget checks (UI fit) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-023** — Pseudo-localisation mode (layout stress) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-024** — Text-expansion stress tests (+40% SW) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-025** — RTL layout parity checks — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-026** — Bidi-isolation lint (mixed-direction) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-027** — Locale-aware number/date/currency formatting — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-028** — Locale-aware sorting (collation) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-029** — Locale-aware search normalisation — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-030** — Email-template localisation matrix — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-031** — SMS-segment counting per locale — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-032** — Push-copy localisation matrix — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-033** — Invoice/legal localisation (certified per market) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-034** — Legal-translation certification records — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-035** — Cultural-review checklist per market — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-036** — Imagery cultural-review checklist — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-037** — Inclusive-language lint per locale — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-038** — Offensive-term scanner (all locales) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-039** — Terminology QA checklist — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-040** — Native-speaker QA panel (per market) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-041** — QA sign-off workflow (per locale release) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-042** — Locale-release checklist — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-043** — Locale hotfix process (urgent copy) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-044** — Translation rollback procedure — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-045** — Staged-locale rollout (beta locale flags) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-046** — Locale deprecation policy — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-047** — Locale-addition checklist (new market) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-048** — Locale usage analytics (adoption) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-049** — Locale funnel analytics (conversion by locale) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-050** — Locale error-rate monitoring (runtime) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-051** — Locale content-bug SLA — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-052** — Localisation bug intake form — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-053** — Localisation backlog prioritisation — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-054** — Localisation vendor management — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-055** — Translator payment/credit workflow — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-056** — Translator quality scoring — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-057** — Translator NPS tracking — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-058** — Localisation budget tracking — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-059** — Localisation cost-per-word reporting — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-060** — Localisation tooling security review — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-061** — Localisation data-export (TM/glossary) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-062** — GDPR translator-data handling — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-063** — Localisation retention policy (TM) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-064** — Localisation SLO: coverage gate in CI — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-065** — Localisation load test (string lookups) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-066** — Localisation DR: TM backup — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-067** — Localisation feature flag (locale flags) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-068** — Per-tenant locale configuration — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-069** — Market-pair comparability notes (research) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-070** — Localisation KPI dashboard — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-071** — Annual localisation programme review — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-072** — Localisation governance owner — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-073** — Localisation compliance calendar (per market) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-074** — Localisation postmortem template — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-075** — Localisation doc freshness audit — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-076** — Locale coverage dashboard in admin — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-077** — Translation revision history view — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-078** — Staged translation publish — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-079** — Machine-translation usage transparency note — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-080** — Localisation glossary export for partners — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-081** — Localisation innovation watch (NMT quality) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-082** — Localisation capacity planning — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-083** — Localisation template library (notices) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-084** — Localisation alert-quality review — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-085** — Localisation pipeline monitoring — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-086** — Localisation string-freeze schedule (releases) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-087** — Localisation context-document maintenance — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-088** — Localisation market-launch checklist — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-089** — Localisation retro cadence (per locale release) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-090** — Localisation term-base sync with legal — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-091** — Localisation screenshot-automation (context) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-092** — Localisation pseudo-locale maintenance — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-093** — Localisation reviewer-calibration sessions — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-094** — Localisation metric definitions (coverage, quality) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-095** — Localisation stakeholder readout cadence — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-096** — Localisation ethics review (cultural harm) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-097** — Localisation accessibility (translator tooling) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-098** — Localisation API (translation sync endpoints) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-099** — Localisation change-control (glossary edits) — acceptance: localisation pipeline ships locale releases with QA evidence
+- [ ] **F-WC41-100** — Localisation emergency-copy runbook — acceptance: localisation pipeline ships locale releases with QA evidence
+
+## F-WC42 — Performance Engineering
+
+- [ ] **F-WC42-001** — Performance-budget definition (per template) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-002** — Core Web Vitals targets (LCP/CLS/INP) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-003** — RUM (real-user monitoring) integration — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-004** — RUM sampling policy (privacy-safe) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-005** — Synthetic monitoring (per journey) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-006** — Synthetic check frequency (5 min) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-007** — TTFB monitoring (per route) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-008** — Server-timing header instrumentation — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-009** — Slow-route identification job — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-010** — Slow-query log review cadence — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-011** — Database index-review cadence — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-012** — Query-plan regression tests — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-013** — N+1 query detection (automated) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-014** — Cache-hit-rate monitoring — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-015** — Cache-stampede protection — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-016** — Cache-warming job (popular pages) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-017** — Edge-caching rules (static + HTML) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-018** — CDN configuration management — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-019** — CDN purge tooling — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-020** — Image-CDN pipeline (auto-format, resize) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-021** — AVIF/WebP negotiation — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-022** — Responsive-image srcset audit — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-023** — Lazy-loading audit (images, embeds) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-024** — Critical-CSS extraction pipeline — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-025** — JS bundle-budget enforcement — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-026** — Tree-shaking verification — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-027** — Code-splitting audit (routes) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-028** — Preload/prefetch strategy audit — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-029** — Font-loading optimisation (subset, swap) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-030** — DNS-prefetch for third parties — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-031** — Connection-reuse verification — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-032** — HTTP/2 (or HTTP/3) verification — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-033** — Brotli/gzip compression audit — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-034** — Resource-hint audit per template — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-035** — Third-party-script budget — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-036** — Third-party-script governance (consent) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-037** — Tag-manager policy (if used) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-038** — Waterfall analysis cadence (per release) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-039** — Performance regression gate (CI) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-040** — Performance smoke test (mobile, 3G) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-041** — Low-end-device test matrix — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-042** — PWA performance budget (offline) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-043** — Offline-shell performance — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-044** — API latency budgets (per endpoint) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-045** — API payload-size budgets — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-046** — Pagination performance (cursor tests) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-047** — Search performance budget (<500ms p95) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-048** — Chat send-to-echo latency budget — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-049** — Reverb/websocket latency monitoring — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-050** — Database connection-pool tuning — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-051** — PHP-FPM tuning notes (cPanel) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-052** — OPcache configuration verification — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-053** — Queue-throughput monitoring — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-054** — Queue backlog alerting — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-055** — Job-timeout tuning — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-056** — Memory-leak detection cadence — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-057** — Load-test suite (JMeter/k6 scripts) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-058** — Load-test schedule (pre-launch, quarterly) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-059** — Stress-test thresholds (breaking points) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-060** — Capacity-planning model (traffic growth) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-061** — Auto-scaling notes (where applicable) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-062** — Performance-incident runbook — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-063** — Perf-anomaly alerting rules — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-064** — Perf budget exception register — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-065** — Perf optimisation backlog (prioritised) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-066** — Perf A/B test harness (rendering changes) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-067** — Perf experiment framework — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-068** — Perf metrics dashboard (exec) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-069** — Perf SLO: page TTFB < 400ms — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-070** — Perf SLO: LCP < 2.5s (p75) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-071** — Perf SLO: INP < 200ms (p75) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-072** — Perf cost-efficiency review (CPU per request) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-073** — Perf vendor management (CDN, monitoring) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-074** — Perf tooling security review — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-075** — Perf data-retention policy (RUM data) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-076** — GDPR RUM-data anonymisation — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-077** — Perf doc freshness audit — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-078** — Perf training cadence (engineers) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-079** — Perf office-hours cadence — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-080** — Perf governance owner — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-081** — Perf KPI dashboard — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-082** — Annual perf programme review — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-083** — Perf innovation watch (spec changes) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-084** — Perf postmortem template — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-085** — Perf alert-quality review — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-086** — Perf pipeline monitoring — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-087** — Perf compliance calendar (privacy of telemetry) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-088** — Perf budget planning cycle — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-089** — Mobile-network emerging-market focus tests — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-090** — Data-saver mode performance tests — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-091** — Battery-impact considerations (PWA) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-092** — Perf runbook maintenance cadence — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-093** — Perf metric definitions registry — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-094** — Perf stakeholder readout cadence — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-095** — Perf retro cadence (per release) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-096** — Perf change-control (budget edits) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-097** — Perf emergency-optimisation runbook — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-098** — Perf API instrumentation standards — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-099** — Perf chart-honesty rules (dashboards) — acceptance: performance budgets are enforced and regressions are caught
+- [ ] **F-WC42-100** — Perf ethics review (telemetry privacy) — acceptance: performance budgets are enforced and regressions are caught
+
+## F-WC43 — Reliability & Chaos Engineering
+
+- [ ] **F-WC43-001** — SLO definition per service (availability, latency) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-002** — SLI instrumentation (request success rate) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-003** — Error-budget policy — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-004** — Error-budget burn-rate alerting — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-005** — Multi-window burn-rate alerts — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-006** — Uptime monitoring (external, per endpoint) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-007** — Synthetic-journey uptime checks — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-008** — Health-check endpoint hardening (/up) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-009** — Dependency health checks (gateways, ESPs) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-010** — Dependency-matrix documentation — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-011** — Graceful-degradation patterns (per dependency) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-012** — Feature-degradation toggles (shed load) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-013** — Circuit-breaker implementation (providers) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-014** — Circuit-breaker tuning policy — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-015** — Retry-policy standards (exponential, jitter) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-016** — Idempotency standards (write endpoints) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-017** — Timeout-budget standards (per call) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-018** — Bulkhead isolation (per provider pool) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-019** — Queue-durability verification — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-020** — Queue-failure replay runbook — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-021** — Database-failover runbook — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-022** — Database-replication monitoring — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-023** — Database-backup verification (restore tests) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-024** — Backup schedule (DB + files) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-025** — Backup encryption verification — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-026** — Backup offsite-copy verification — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-027** — RTO/RPO targets per system — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-028** — DR plan document (full) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-029** — DR drill schedule (quarterly) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-030** — DR drill evidence archive — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-031** — Region-failure scenario doc — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-032** — Chaos-experiment catalogue — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-033** — Chaos: provider-outage injection (staging) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-034** — Chaos: latency-injection testing — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-035** — Chaos: queue-backlog simulation — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-036** — Chaos: cache-flush scenario — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-037** — Chaos: DNS-failure scenario — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-038** — Chaos: certificate-expiry scenario — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-039** — Game-day calendar (quarterly) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-040** — Game-day facilitation checklist — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-041** — Game-day findings tracking — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-042** — Incident-severity taxonomy (SEV1–4) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-043** — On-call rotation management — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-044** — On-call handoff checklist — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-045** — Pager routing verification — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-046** — Escalation-policy testing — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-047** — Alert-quality review (fatigue reduction) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-048** — Alert-suppression rules (maintenance) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-049** — Runbook index (all systems) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-050** — Runbook freshness audit — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-051** — Runbook drill verification (spot checks) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-052** — Postmortem process (blameless) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-053** — Postmortem action-item SLA (30d) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-054** — Action-item aging reporting — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-055** — Toil-tracking (manual ops burden) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-056** — Toil-reduction roadmap — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-057** — Capacity review (monthly) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-058** — Traffic-forecast (quarterly) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-059** — Cost review (monthly) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-060** — Cost-alert thresholds — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-061** — Budget-vs-actual reporting — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-062** — Vendor-SLA tracking — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-063** — Uptime-report generation (monthly) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-064** — Reliability scorecard (per service) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-065** — Reliability-incident cost model — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-066** — Reliability investment planning — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-067** — Chaos-tooling management — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-068** — Chaos safety controls (staging only default) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-069** — Production-chaos approval process (rare, guarded) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-070** — Reliability training cadence — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-071** — Reliability office-hours cadence — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-072** — Reliability governance owner — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-073** — Reliability KPI dashboard — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-074** — Annual reliability review — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-075** — Reliability innovation watch — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-076** — Reliability compliance calendar — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-077** — Reliability postmortem template — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-078** — Reliability alert-quality review — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-079** — Reliability pipeline monitoring — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-080** — Reliability budget planning — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-081** — Dependency-vendor outage playbook (each) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-082** — DNS-provider outage playbook — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-083** — Ransomware-response playbook — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-084** — Data-corruption response playbook — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-085** — Legal-request response procedure — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-086** — Data-restore priority ordering (critical first) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-087** — Maintenance-mode procedure + drill — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-088** — Status-page integration (F-WC30) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-089** — Reliability research cadence (industry benchmarks) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-090** — Resilience design-review checklist — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-091** — Failure-mode analysis for new features — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-092** — Reliability acceptance in Definition of Done — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-093** — Reliability metric definitions registry — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-094** — Reliability stakeholder readout cadence — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-095** — Reliability retro cadence (per drill) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-096** — Reliability change-control (SLO edits) — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-097** — Reliability emergency-runbook index — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-098** — Reliability API instrumentation standards — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-099** — Reliability chart-honesty rules — acceptance: reliability programme demonstrates resilience through drills and evidence
+- [ ] **F-WC43-100** — Reliability ethics review (chaos safety) — acceptance: reliability programme demonstrates resilience through drills and evidence
+
+## F-WC44 — Data Platform, Export & Portability
+
+- [ ] **F-WC44-001** — Analytics event-taxonomy registry — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-002** — Event collection pipeline (server-side first) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-003** — Event validation (schema enforcement) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-004** — Event dedupe (idempotency keys) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-005** — Event ordering guarantees (notes) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-006** — Data-warehouse sync pipeline — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-007** — Warehouse schema management (migrations) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-008** — Warehouse cost monitoring — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-009** — Warehouse query-governance (expensive queries) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-010** — ETL/ELT job monitoring — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-011** — Pipeline failure alerting — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-012** — Pipeline backfill tooling — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-013** — Data-quality checks (freshness, volume) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-014** — Data-quality incident process — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-015** — Data-lineage documentation — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-016** — Data-catalogue (datasets registry) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-017** — Data-owner assignment (per dataset) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-018** — PII classification registry — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-019** — PII columns inventory job — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-020** — Data-minimisation review cadence — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-021** — Data-retention schedule (per dataset) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-022** — Automated-data-purge jobs — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-023** — Legal-hold enforcement (no purge) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-024** — Anonymisation pipeline (analytics) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-025** — Pseudonymisation pipeline — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-026** — K-anonymity notes (aggregate reporting) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-027** — Member data-export (full pack, F-WC23) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-028** — Export format: JSON + CSV + media zip — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-029** — Export streaming (large accounts) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-030** — Export integrity checksums — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-031** — Export signed-link delivery (7-day expiry) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-032** — Export password-protection option — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-033** — Portability: import from other services (VCARD/CSV) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-034** — Import data-mapping preview — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-035** — Import dedupe handling — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-036** — Import rollback flow — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-037** — Account-portability standard notes (DSAR) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-038** — Interoperability API planning (open standard) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-039** — Data-sharing register (processors) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-040** — Sub-processor change-notification — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-041** — Cross-border transfer safeguards (SCCs notes) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-042** — Kenya DPA data-residency notes — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-043** — GDPR transfer-impact assessment template — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-044** — Data-breach detection rules (exfiltration patterns) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-045** — Exfiltration-rate alerting — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-046** — DLP policy documentation — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-047** — Staff data-access RBAC (least privilege) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-048** — Just-in-time access elevation (audited) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-049** — Data-access audit log — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-050** — Query-audit logging (warehouse) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-051** — Anomalous-query detection — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-052** — Data-access review cadence (quarterly) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-053** — Vendor-data-flow mapping — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-054** — Data-processing agreements register — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-055** — Consent-management integration (analytics) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-056** — Analytics opt-out enforcement — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-057** — Cookie-consent tie-in (F-WC23) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-058** — First-party-analytics strategy — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-059** — Data visualisation standards (honest charts) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-060** — Chart-truncation honesty rules — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-061** — Metric-definition registry (single source) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-062** — Cohort-analysis tooling (aggregate) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-063** — Funnel-analysis tooling — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-064** — Retention-analysis tooling — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-065** — Experiment-data integration (F-WC36) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-066** — ML-training-data governance (if any models) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-067** — Model-training consent policy (opt-in) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-068** — Data-science sandbox access control — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-069** — Data-platform cost-allocation reporting — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-070** — Data-platform capacity planning — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-071** — Data-platform DR (warehouse backup) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-072** — Data-platform incident runbook — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-073** — Data-platform security review cadence — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-074** — Data-platform penetration-test scope — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-075** — Data-platform KPI dashboard — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-076** — Annual data-platform review — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-077** — Data-platform governance owner — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-078** — Data-platform compliance calendar — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-079** — Data-platform postmortem template — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-080** — Data-platform alert-quality review — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-081** — Data-platform pipeline monitoring — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-082** — Data-platform budget planning — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-083** — Data-glossary maintenance — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-084** — Data-literacy training cadence — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-085** — Data-quality SLA (per dataset) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-086** — Data-catalogue freshness audit — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-087** — Data-portability UX research cadence — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-088** — Export accessibility (documented formats) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-089** — Data-innovation watch (privacy tech) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-090** — Data-platform metric definitions registry — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-091** — Data-platform stakeholder readout cadence — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-092** — Data-platform retro cadence — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-093** — Data-platform change-control (schema) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-094** — Data-platform emergency-runbook index — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-095** — Data-platform API instrumentation standards — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-096** — Data-platform chart-honesty rules — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-097** — Data-platform ethics review (data use) — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-098** — Data-glossary change-control — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-099** — Data-access training completion tracking — acceptance: data platform pipelines and member portability flows are complete and audited
+- [ ] **F-WC44-100** — Data-platform asset-inventory automation — acceptance: data platform pipelines and member portability flows are complete and audited
+
+## F-WC45 — Admin Console Depth & Bulk Ops
+
+- [ ] **F-WC45-001** — Admin global search (users, transactions, tickets) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-002** — Admin command palette (keyboard-first) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-003** — Admin saved-views (per admin) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-004** — Admin saved-view sharing (team) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-005** — Admin column-chooser (tables) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-006** — Admin bulk-user actions (email, tag) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-007** — Admin bulk-user export (CSV, audited) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-008** — Admin bulk-tag management — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-009** — Admin bulk-state change (activate/suspend, dual-control) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-010** — Bulk-action preview (dry-run diff) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-011** — Bulk-action confirmation (typed confirmation) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-012** — Bulk-action undo window (soft actions) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-013** — Bulk-action audit log (per row) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-014** — Admin impersonation (support, audited) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-015** — Impersonation consent policy (transparency) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-016** — Impersonation time-boxing (15 min) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-017** — Impersonation watermark banner — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-018** — Impersonation action audit trail — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-019** — Admin note-taking on entities — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-020** — Admin internal-mentions (@admin) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-021** — Admin task-assignment (follow-ups) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-022** — Admin task reminders — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-023** — Admin dashboard widget library — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-024** — Admin dashboard personalisation — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-025** — Admin KPI drill-down (charts→tables) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-026** — Admin CSV export (every table) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-027** — Admin export scheduling (email delivery) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-028** — Admin report-builder (saved queries) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-029** — Admin report-sharing (links, expiring) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-030** — Admin pivot-view for operations — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-031** — Admin timeline view (user history) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-032** — Admin diff view (setting changes) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-033** — Admin rollback for settings (revision-tracked) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-034** — Admin settings change-control (critical keys) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-035** — Admin dual-control matrix (per action) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-036** — Admin four-eyes approval queue — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-037** — Admin session recording prohibition (privacy) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-038** — Admin action reason-capture (destructive) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-039** — Admin destructive-action cooldown — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-040** — Admin RBAC (roles per console section) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-041** — Admin custom-role builder — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-042** — Admin permission-matrix documentation — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-043** — Admin access-review cadence (quarterly) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-044** — Admin onboarding checklist — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-045** — Admin training curriculum (per role) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-046** — Admin certification programme — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-047** — Admin 2FA enforcement — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-048** — Admin hardware-key support (WebAuthn) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-049** — Admin IP allowlist option — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-050** — Admin VPN-required mode (config) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-051** — Admin session-timeout (short) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-052** — Admin concurrent-session limits — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-053** — Admin alert-fatigue management (ops alerts) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-054** — Admin ops-runbook links (contextual) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-055** — Admin quick-actions (context menus) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-056** — Admin keyboard-shortcuts reference — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-057** — Admin accessibility (WCAG audit included) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-058** — Admin dark-mode support — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-059** — Admin RTL support — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-060** — Admin localisation (EN/SW/AR) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-061** — Admin mobile-responsive layouts — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-062** — Admin PWA install (ops on-the-go) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-063** — Admin notification-centre (ops events) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-064** — Admin shift-handover notes — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-065** — Admin ops-metrics wallboard mode — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-066** — Admin multi-tenant switcher (super-admin) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-067** — Admin tenant-scoped views (default) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-068** — Admin cross-tenant comparison views — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-069** — Admin fraud-console deep-links (F-WC37) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-070** — Admin support-desk deep-links (F-WC27) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-071** — Admin moderation deep-links (F-WC25) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-072** — Admin payments deep-links (F-WC38) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-073** — Admin hardening-panel deep-link (F-SEC2) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-074** — Admin chart-export (PNG/CSV) (F-CHART) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-075** — Admin audit-log search — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-076** — Admin audit-log export (compliance) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-077** — Admin anomaly-detection on admin actions (assist) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-078** — Admin action-rate alerting (insider risk) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-079** — Admin least-privise default (deny-by-default) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-080** — Admin privilege-elevation requests workflow — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-081** — Admin vendor-access management (third parties) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-082** — Admin break-glass procedure (emergencies) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-083** — Admin break-glass usage audit — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-084** — Admin console SLO: page load < 2s — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-085** — Admin console load test — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-086** — Admin console DR (ops continuity) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-087** — Admin console incident runbook — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-088** — Admin console security review cadence — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-089** — Admin console penetration-test scope — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-090** — Admin console KPI dashboard (usage) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-091** — Annual admin-tooling review — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-092** — Admin tooling governance owner — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-093** — Admin tooling compliance calendar — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-094** — Admin tooling postmortem template — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-095** — Admin tooling alert-quality review — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-096** — Admin tooling budget planning — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-097** — Admin metric definitions registry (ops) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-098** — Admin tooling retro cadence — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-099** — Admin tooling change-control (RBAC edits) — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+- [ ] **F-WC45-100** — Admin tooling emergency-runbook index — acceptance: admin tooling supports safe bulk operations with guardrails and audit
+
+## F-WC46 — Public API, Webhooks & SDKs
+
+- [ ] **F-WC46-001** — REST API versioning (v1, /api/v1) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-002** — API token issuance (Sanctum, scoped) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-003** — Token scopes registry (read:profile, write:messages) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-004** — Token expiry and rotation — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-005** — Token revocation flow — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-006** — Per-user token management UI — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-007** — API rate limiting (per token tier) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-008** — Rate-limit headers (X-RateLimit-*) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-009** — 429 retry-after semantics — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-010** — Idempotency-Key support (write endpoints) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-011** — Cursor pagination standard — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-012** — Filtering standard (sparse fieldsets) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-013** — Sorting standard — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-014** — Error envelope standard (RFC 7807 style) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-015** — Validation-error format standard — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-016** — OpenAPI 3.1 specification (generated) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-017** — API reference docs (published) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-018** — Interactive API explorer (sandbox) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-019** — Sandbox environment (test data) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-020** — API key for sandbox vs production — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-021** — Postman collection export — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-022** — SDK: JavaScript client — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-023** — SDK: PHP client — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-024** — SDK: Python client — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-025** — SDK versioning policy — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-026** — SDK changelog maintenance — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-027** — Webhook: endpoint registration (F-WC tables) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-028** — Webhook: event catalogue (documented) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-029** — Webhook: HMAC-SHA256 signature — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-030** — Webhook: timestamp + replay protection — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-031** — Webhook: delivery retry (exponential) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-032** — Webhook: dead-letter queue — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-033** — Webhook: delivery log UI — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-034** — Webhook: test-delivery button — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-035** — Webhook: event filtering per endpoint — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-036** — Webhook: endpoint disable on repeated failures — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-037** — Webhook: secret rotation flow — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-038** — Webhook: IP allowlist option — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-039** — Webhook: timeout policy (10s) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-040** — Webhook payload schema (versioned) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-041** — API deprecation policy (sunset headers) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-042** — Deprecation notice workflow (email, docs) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-043** — Breaking-change policy (major version only) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-044** — API changelog page (public) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-045** — API status integration (F-WC30) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-046** — API SLA documentation (uptime, latency) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-047** — API latency budget (< 300ms p95) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-048** — API caching standards (ETag) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-049** — Conditional-request support (If-None-Match) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-050** — Compression support (gzip) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-051** — CORS policy (explicit origins) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-052** — API security review cadence — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-053** — API penetration-test scope — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-054** — API abuse detection (scraping patterns) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-055** — API token-leak detection (public scanners) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-056** — Token-leak incident playbook — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-057** — Partner-onboarding workflow — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-058** — Partner app-review process (data access) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-059** — Partner terms-of-use acceptance — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-060** — Partner data-processing agreement — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-061** — Partner rate-limit tiers — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-062** — Partner support channel — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-063** — Partner SLA documentation — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-064** — Integration certification checklist — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-065** — Integration listing (marketplace, F-WC47) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-066** — API usage analytics (per token) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-067** — API usage dashboards (partner-facing) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-068** — API cost-allocation reporting — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-069** — API billing tier (if metered, transparent) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-070** — API fair-use policy — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-071** — API acceptable-use policy — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-072** — API content-policy enforcement (reselling bans) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-073** — API export-control notes — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-074** — API GDPR data-handling (partner flows) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-075** — API data-export endpoints (GDPR) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-076** — API deletion endpoints (GDPR) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-077** — API audit-log endpoints (admin-gated) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-078** — API feature-flag exposure (internal only) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-079** — API SLO: availability 99.9% — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-080** — API load test (partner-scale) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-081** — API DR: multi-region planning note — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-082** — API incident runbook — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-083** — API governance owner — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-084** — API KPI dashboard — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-085** — Annual API programme review — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-086** — API innovation watch (spec evolution) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-087** — API compliance calendar — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-088** — API postmortem template — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-089** — API alert-quality review — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-090** — API pipeline monitoring (spec drift) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-091** — API budget planning — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-092** — API docs freshness automation — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-093** — SDK compatibility-matrix maintenance — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-094** — Developer-relations programme (office hours) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-095** — API spec-diff automation (breaking-change gate) — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-096** — Partner-sandbox seed-data refresh — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-097** — API credential-scanning in public repos — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-098** — Webhook schema-registry maintenance — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-099** — API support-escalation matrix — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+- [ ] **F-WC46-100** — Developer-feedback pipeline — acceptance: public API surface is authenticated, rate-limited, versioned and documented
+
+## F-WC47 — Integrations Marketplace
+
+- [ ] **F-WC47-001** — Integration catalogue page (per tenant) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-002** — Integration categories (music, fitness, social) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-003** — Music integration: favourite artists (manual) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-004** — Music integration: Spotify OAuth connect (opt-in) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-005** — Music-taste display on profile (privacy-scoped) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-006** — Shared-playlist creation with match — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-007** — Fitness integration: Strava-style activity (opt-in) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-008** — Fitness badges on profile (honest data) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-009** — Social integration: Instagram link (verified link) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-010** — Social integration: TikTok link (verified link) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-011** — Social-link verification (proof of ownership) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-012** — Social-link moderation (policy) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-013** — Book/reading interests integration (manual) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-014** — Film/taste profile (manual lists) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-015** — Language-exchange integration hooks — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-016** — Event-platform integration (external calendar) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-017** — Restaurant-booking partner deep links (F-WC8) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-018** — Ride-hailing partner deep links (F-WC24) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-019** — Gift-partner catalogue integration (F-WC9) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-020** — Background-check provider integration (F-WC22) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-021** — ID-verification provider integration (F-WC21) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-022** — Coaching-platform integration (F-WC14) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-023** — OAuth connection management UI — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-024** — Connected-scope display (what is shared) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-025** — Scope-minimisation policy (least data) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-026** — Connection revocation (one-click) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-027** — Connection audit log (user-facing) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-028** — Token-storage security (encrypted) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-029** — Token-expiry handling (reconnect prompts) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-030** — Integration data-freshness indicators — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-031** — Integration failure states (honest UX) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-032** — Integration rate-limit handling — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-033** — Partner-API outage handling — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-034** — Integration testing sandbox (partners) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-035** — Integration certification programme (F-WC46) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-036** — Integration review checklist (security) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-037** — Integration privacy-review checklist — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-038** — Integration legal review (terms, data) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-039** — Integration accessibility review — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-040** — Integration localisation review — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-041** — Integration listing approval workflow — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-042** — Integration listing unlisting workflow — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-043** — Integration ratings (user reviews, moderated) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-044** — Integration usage analytics (aggregate) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-045** — Integration health dashboard (admin) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-046** — Integration revenue-share model (if paid) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-047** — Integration revenue reporting — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-048** — Integration contract management — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-049** — Integration renewal calendar — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-050** — Integration incident runbook (partner breach) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-051** — Integration breach-notification requirements — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-052** — Integration data-return/deletion on revoke — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-053** — Integration GDPR handling (controller/processor) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-054** — Integration data-export (own connected data) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-055** — Under-18 integration restrictions — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-056** — Integration consent re-affirmation cadence — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-057** — Integration dark-pattern audit (no forced connects) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-058** — Integration copy honesty review — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-059** — Integration dark-mode rendering tests — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-060** — Integration RTL rendering tests — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-061** — Integration screen-reader support — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-062** — Integration keyboard flows — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-063** — Integration PWA behaviour (deep links) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-064** — Integration API endpoints (auth-gated) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-065** — Integration webhook events (connect/revoke) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-066** — Integration feature flag per tenant — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-067** — Per-tenant integration availability — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-068** — Market-specific integration packs — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-069** — Integration SLO: connect flow < 30s — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-070** — Integration load test (catalogue browsing) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-071** — Integration DR: partner-outage plan — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-072** — Integration KPI dashboard — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-073** — Annual integration programme review — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-074** — Integration governance owner — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-075** — Integration compliance calendar — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-076** — Integration postmortem template — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-077** — Integration alert-quality review — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-078** — Integration pipeline monitoring — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-079** — Integration budget planning — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-080** — Partner NPS tracking — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-081** — Partner satisfaction cadence — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-082** — Integration innovation watch (API trends) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-083** — Integration documentation freshness audit — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-084** — Integration template library (notices) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-085** — Integration change-control (scope edits) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-086** — Integration emergency-revoke runbook — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-087** — Integration ethical-review board note — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-088** — Integration research-use policy (opt-in) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-089** — Integration fairness review (partner bias) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-090** — Integration schema-change runbook — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-091** — Integration template library (partner notices) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-092** — Integration metric definitions registry — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-093** — Integration stakeholder readout cadence — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-094** — Integration retro cadence — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-095** — Integration change-control (data scopes) — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-096** — Integration emergency-runbook index — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-097** — Integration API instrumentation standards — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-098** — Integration chart-honesty rules — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-099** — Integration ethics review cadence — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+- [ ] **F-WC47-100** — Integration budget forecast — acceptance: integration lifecycle (connect→use→revoke) is secure and user-controlled
+
+## F-WC48 — Gamified Onboarding & Profile Strength
+
+- [ ] **F-WC48-001** — Welcome flow (value proposition, honest) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-002** — Signup progress indicator — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-003** — Profile-completion progress ring — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-004** — Step: basics (name, dob, gender) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-005** — Step: location (city picker) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-006** — Step: photos (upload prompts) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-007** — Step: bio (guided prompts) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-008** — Step: interests (tag picker) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-009** — Step: intent (relationship goals) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-010** — Step: preferences (age range, distance) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-011** — Step: verification prompt (optional now) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-012** — Step: notification preferences — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-013** — Step: safety toolkit intro — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-014** — Skippable-step policy (every step) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-015** — Resume-onboarding (incomplete accounts) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-016** — Onboarding checkpoint emails — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-017** — Onboarding checkpoint push — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-018** — Onboarding completion celebration (honest) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-019** — Profile-strength scoring (transparent) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-020** — Strength-factor breakdown (what helps) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-021** — Strength improvement tips (deterministic) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-022** — Weekly strength check-in (opt-in) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-023** — Strength-matched discovery boost note (transparent) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-024** — Photo-quality heuristics (blur/light checks) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-025** — Photo tips library (per check) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-026** — Photo-ordering guidance (which first) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-027** — Photo-diversity guidance (activity shots) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-028** — Photo-policy reminders (solo, recent, real) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-029** — Bio prompt library (iceberg questions) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-030** — Bio length guidance (specific, helpful) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-031** — Bio cliché detection (assist, gentle) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-032** — Headline generator (user-invoked only) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-033** — Interest-tag suggestions (deterministic) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-034** — Intent-alignment guidance — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-035** — Dealbreaker-setup guidance — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-036** — Questionnaire entry-point (F-WC7 link) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-037** — Verification entry-point (F-WC21 link) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-038** — First-like guidance (how discovery works) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-039** — First-message guidance (F-WC6 icebreakers) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-040** — Onboarding tour (product walk-through) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-041** — Tour step-skipping and replay — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-042** — Feature-spotlight nudges (timed, capped) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-043** — New-user checklist widget (dashboard) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-044** — Checklist completion rewards (credits, disclosed) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-045** — No-fake-engagement: checklist tracks real steps only — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-046** — Onboarding A/B test harness — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-047** — Onboarding experiment framework — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-048** — Funnel analytics (step completion) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-049** — Drop-off analytics (per step) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-050** — Drop-off recovery campaigns (email/push) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-051** — Onboarding survey (day 7, micro) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-052** — Time-to-first-value tracking — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-053** — Time-to-first-match tracking (aggregate) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-054** — Activation-definition registry (honesty) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-055** — Onboarding copy localisation (EN/SW/AR) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-056** — RTL onboarding flow — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-057** — Screen-reader onboarding audit — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-058** — Keyboard onboarding flows — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-059** — High-contrast onboarding steps — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-060** — Reduced-motion onboarding animations — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-061** — Onboarding accessibility: alt text prompts — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-062** — Under-18 onboarding restrictions — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-063** — Age-assurance step (F-WC23 link) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-064** — Safety-pledge step (F-WC24 link) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-065** — Onboarding privacy summary (plain language) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-066** — Onboarding data-minimisation audit — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-067** — Onboarding consent capture records — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-068** — Onboarding per-tenant branding — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-069** — Market-specific onboarding packs — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-070** — Onboarding language auto-suggest (locale) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-071** — Onboarding currency display (transparent) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-072** — Onboarding price-transparency (plans shown honestly) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-073** — Free-tier expectations set honestly (limits shown) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-074** — No-dark-patterns onboarding audit (annual) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-075** — Urgency-timer prohibition enforcement — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-076** — Fake-count prohibition enforcement — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-077** — Onboarding empty-state education — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-078** — Onboarding feature flag per tenant — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-079** — Onboarding API endpoints (auth-gated) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-080** — Onboarding SLO: step render < 1s — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-081** — Onboarding load test (signup waves) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-082** — Onboarding DR: step data backup — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-083** — Onboarding KPI dashboard — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-084** — Annual onboarding programme review — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-085** — Onboarding governance owner — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-086** — Onboarding compliance calendar — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-087** — Onboarding postmortem template — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-088** — Onboarding alert-quality review — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-089** — Onboarding pipeline monitoring (funnel data) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-090** — Onboarding budget planning — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-091** — Onboarding UX research cadence — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-092** — Onboarding copy refresh cadence — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-093** — Onboarding innovation watch (best practice) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-094** — Onboarding schema-change runbook — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-095** — Onboarding template library (emails, tips) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-096** — Onboarding metric definitions registry — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-097** — Onboarding stakeholder readout cadence — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-098** — Onboarding retro cadence — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-099** — Onboarding change-control (step edits) — acceptance: onboarding completion flows are honest, skippable and effective
+- [ ] **F-WC48-100** — Onboarding emergency-runbook index — acceptance: onboarding completion flows are honest, skippable and effective
+
+## F-WC49 — Matching Ops & Bias Testing
+
+- [ ] **F-WC49-001** — Ranking-model registry (versions) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-002** — Model-change control (review + rollback) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-003** — Model performance monitoring (match rate) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-004** — Model performance monitoring (message rate) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-005** — Model-latency monitoring (p95 scoring time) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-006** — Feature-store governance (ranking features) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-007** — Feature drift detection — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-008** — Training-data governance (if ML used) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-009** — Training-data consent policy — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-010** — Training-data bias audit — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-011** — Label-quality checks (proxy-label honesty) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-012** — Offline-evaluation harness (holdout sets) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-013** — Online-metrics vs offline-metrics reconciliation — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-014** — Bias audit: gender parity (match rates) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-015** — Bias audit: orientation parity — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-016** — Bias audit: age-group parity — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-017** — Bias audit: ethnicity fairness (aggregate, consented) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-018** — Bias audit: geography parity — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-019** — Bias audit: body-type fairness (self-reported) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-020** — Bias audit: disability fairness — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-021** — Bias audit: faith fairness — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-022** — Bias audit: income fairness (proxy analysis) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-023** — Disparate-impact thresholds (remediation triggers) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-024** — Fairness-constraint experiments (F-WC36) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-025** — Counterfactual-fairness note (methodology) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-026** — Explainability tooling (feature attribution) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-027** — Explanation-correctness sampling (F-WC18 link) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-028** — Match-quality manual-review sampling — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-029** — Member-satisfaction correlation analysis — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-030** — Safety-incident correlation monitoring (ranking) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-031** — Scam-exposure monitoring (ranking impact) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-032** — New-user cold-start strategy review — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-033** — Popularity-bias mitigation (creator visibility) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-034** — Recency-bias calibration — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-035** — Distance-bias calibration (rural members) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-036** — Activity-bias calibration (quiet members) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-037** — Boost-fairness policy (paid visibility rules) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-038** — Ad-equity policy (if ads exist) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-039** — Ranking-transparency report (annual, F-WC18) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-040** — Matching-ethics advisory panel (F-WC18 link) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-041** — User-advisory input to ranking (panel) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-042** — Complaint-handling for ranking (F-WC18) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-043** — Ranking rollback drills — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-044** — Ranking incident runbook (bad model) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-045** — Match-rate SLO (aggregate, honest) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-046** — Scoring latency SLO (< 50ms p95) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-047** — Ranking load test (discovery traffic) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-048** — Ranking DR: model artifact backup — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-049** — Model-card documentation (internal) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-050** — Model-risk register — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-051** — Model-validation sign-off workflow — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-052** — Model-audit evidence archive — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-053** — Ranking query-performance optimisation — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-054** — Discovery-cache strategy (ranking outputs) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-055** — Personalisation opt-out handling (F-WC23) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-056** — Non-personalised baseline (fairness fallback) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-057** — Deterministic-ranking fallback (AI-off mode) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-058** — AI-support-only compliance (ranking assists only) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-059** — Ranking feature-flag per tenant — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-060** — Per-tenant ranking configuration — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-061** — Market-specific ranking calibration — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-062** — Ranking localisation effects review — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-063** — Cross-market comparability notes — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-064** — Ranking KPI dashboard — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-065** — Annual ranking programme review — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-066** — Ranking governance owner — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-067** — Ranking compliance calendar — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-068** — Ranking postmortem template — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-069** — Ranking alert-quality review — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-070** — Ranking pipeline monitoring — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-071** — Ranking budget planning (compute costs) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-072** — Ranking research cadence (literature review) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-073** — Ranking innovation watch (IR best practice) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-074** — Fairness-tooling maintenance — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-075** — Bias-audit report automation — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-076** — Bias-audit external-review option — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-077** — Fairness training for ranking team — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-078** — Ethics-review trigger (new ranking signals) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-079** — Ranking experimentation ethics policy — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-080** — Member-perception survey (fairness, periodic) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-081** — Trust-impact analysis (verification boost effects) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-082** — Safety-first ranking policy (ban evasion visibility) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-083** — Under-18 ranking protections — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-084** — Vulnerable-group protection review (ranking) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-085** — Ranking documentation freshness audit — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-086** — Ranking glossary (plain language) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-087** — Ranking stakeholder readout cadence — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-088** — Ranking retro cadence (per model release) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-089** — Ranking change-control (signal edits) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-090** — Ranking emergency-runbook index — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-091** — Ranking API instrumentation standards — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-092** — Ranking chart-honesty rules — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-093** — Ranking schema-change runbook — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-094** — Ranking template library (notices) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-095** — Ranking change-control automation (audit) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-096** — Ranking ethics review cadence — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-097** — Ranking doc-review cadence — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-098** — Ranking forecast (compute + quality) — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-099** — Ranking fairness-report distribution list — acceptance: matching operations are monitored, fair and explainable
+- [ ] **F-WC49-100** — Ranking external-audit evidence pack — acceptance: matching operations are monitored, fair and explainable
+
+## F-WC50 — Trust & Safety Intelligence
+
+- [ ] **F-WC50-001** — T&S metrics taxonomy (definitions registry) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-002** — T&S KPI dashboard (exec) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-003** — Report-rate monitoring (per category) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-004** — Action-rate monitoring (per category) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-005** — Resolution-time monitoring — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-006** — Recidivism monitoring (repeat offenders) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-007** — Appeal-rate monitoring (system quality proxy) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-008** — False-positive-rate estimation — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-009** — Member-perception-of-safety survey (periodic) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-010** — Safety-sentiment analysis (consented feedback) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-011** — Scam-trend monitoring (typology tracking) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-012** — Emerging-abuse detection (pattern watch) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-013** — Cross-tenant threat intel sharing (aggregate) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-014** — Industry intel feeds (curated) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-015** — Law-enforcement request analytics (aggregate) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-016** — CSAM-report pipeline monitoring (NCMEC) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-017** — CSAM hash-list integration (where lawful) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-018** — Grooming-pattern detection research (assist only) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-019** — Sextortion-pattern monitoring — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-020** — Under-18 safety metrics — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-021** — Youth-safety advisory input — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-022** — Human-trafficking indicator research (partners) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-023** — Self-harm signal response protocol — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-024** — Self-harm resource automation (always human-aware) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-025** — Crisis-response protocol (imminent risk) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-026** — Crisis-team training cadence — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-027** — Crisis-resource accuracy audit (per market) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-028** — Domestic-violence resource accuracy audit — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-029** — Trauma-informed policy review — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-030** — Victim-support outcome tracking — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-031** — T&S staffing model (demand forecasting) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-032** — T&S capacity planning — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-033** — T&S cost tracking — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-034** — T&S vendor management (outsourcing) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-035** — T&S vendor quality audits — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-036** — T&S training curriculum (full) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-037** — T&S certification programme — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-038** — T&S analyst wellbeing programme — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-039** — T&S analyst exposure limits — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-040** — T&S cultural-competency training — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-041** — T&S language-coverage planning — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-042** — T&S market-entry risk assessment — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-043** — T&S policy library (versioned) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-044** — T&S policy change-control — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-045** — T&S policy-communication workflow — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-046** — T&S policy-effectiveness measurement — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-047** — T&S research partnerships (ethics-reviewed) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-048** — T&S research publication policy — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-049** — T&S data governance (sensitive data) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-050** — T&S data-access RBAC (strict) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-051** — T&S data retention policy — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-052** — T&S legal-hold handling — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-053** — T&S transparency reporting (annual) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-054** — T&S regulatory-engagement calendar — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-055** — T&S standards alignment (industry orgs) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-056** — T&S audit programme (internal) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-057** — T&S external-audit option — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-058** — T&S incident postmortem process — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-059** — T&S action-item SLA tracking — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-060** — T&S metric-drift alerting — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-061** — T&S anomaly-detection assist (aggregate) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-062** — T&S early-warning system (trend spikes) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-063** — T&S scenario-planning exercises — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-064** — T&S tabletop drills (quarterly) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-065** — T&S playbook index (all abuse types) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-066** — T&S playbook freshness audit — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-067** — T&S tooling roadmap — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-068** — T&S automation policy (human-in-the-loop always) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-069** — T&S AI-use policy (assist-only, documented) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-070** — T&S model-fairness audits (assist models) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-071** — T&S false-negative analysis cadence — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-072** — T&S member-communication templates — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-073** — T&S member-education programme — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-074** — T&S community-guidelines effectiveness review — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-075** — T&S enforcement-consistency audits — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-076** — T&S cross-market calibration sessions — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-077** — T&S budget planning — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-078** — T&S governance owner — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-079** — T&S compliance calendar — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-080** — T&S KPI review cadence (weekly) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-081** — T&S exec readout cadence (monthly) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-082** — T&S board-report cadence (quarterly) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-083** — T&S innovation watch (abuse typologies) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-084** — T&S documentation freshness audit — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-085** — T&S glossary (plain language) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-086** — T&S ethics review cadence — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-087** — T&S stakeholder-engagement plan — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-088** — T&S programme maturity assessment (annual) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-089** — T&S continuous-improvement backlog — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-090** — T&S schema-change runbook (metrics) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-091** — T&S template library (member comms) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-092** — T&S metric definitions governance — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-093** — T&S stakeholder readout cadence — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-094** — T&S retro cadence (per incident type) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-095** — T&S change-control (policy edits) — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-096** — T&S emergency-runbook index — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-097** — T&S API instrumentation standards — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-098** — T&S chart-honesty rules — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-099** — T&S research-ethics board register — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+- [ ] **F-WC50-100** — T&S annual report distribution plan — acceptance: trust & safety intelligence programme produces actionable, ethical insight
 

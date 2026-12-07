@@ -34,6 +34,26 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        // Sensitive-surface rate limiters (config/security.php → DB overrides later).
+        $limiters = [
+            'login' => 'login',
+            'register' => 'register',
+            'reset' => 'password_reset',
+            'otp' => 'otp',
+            'checkout' => 'checkout',
+            'messages' => 'messages',
+            'search' => 'search',
+            'api' => 'api',
+        ];
+
+        foreach ($limiters as $name => $key) {
+            \Illuminate\Support\Facades\RateLimiter::for($name, function (\Illuminate\Http\Request $request) use ($key) {
+                return \Illuminate\Support\Facades\RateLimiter::perMinute(
+                    (int) config('security.rate_limits.'.$key, 10)
+                );
+            });
+        }
+
         // Force HTTPS links when running behind the cPanel SSL terminator.
         if (str_starts_with((string) config('app.url'), 'https://')) {
             URL::forceScheme('https');

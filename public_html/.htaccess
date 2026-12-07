@@ -1,5 +1,8 @@
 # ---------------------------------------------------------------------------
-# LoveConnect (TrustHeart) — hardened public_html/.htaccess for cPanel/Apache
+# AMOUR.COM — hardened public_html/.htaccess for cPanel/Apache
+# Defence-in-depth: HTTPS, headers, probe blocking, no script execution in
+# static dirs, sensitive-file denial. Mirrored by app/Http/Middleware/
+# SecurityHeaders for non-Apache stacks.
 # ---------------------------------------------------------------------------
 
 <IfModule mod_rewrite.c>
@@ -25,6 +28,14 @@
     # Block hidden/dotfiles (except ACME challenges)
     RewriteRule (^\.|/\.) - [F,L]
 
+    # Block exploit scanner probes (phpMyAdmin, wp-admin, vendor dumps, etc.)
+    RewriteCond %{REQUEST_URI} (phpmyadmin|pma|myadmin|mysql|wp-admin|wp-login|wp-content|xmlrpc\.php|vendor/phpunit|eval-stdin\.php|vendor/phpunit|/\.aws/|/cgi-bin/|/muieblackcat|/manager/html|/solr/|/actuator|/boaform|/hudson) [NC]
+    RewriteRule ^ - [F,L]
+
+    # Block request smuggling / injection payloads in the query string
+    RewriteCond %{QUERY_STRING} (union.*select|base64_decode|<script|javascript:|etc/passwd|/proc/self|concat\(0x) [NC]
+    RewriteRule ^ - [F,L]
+
     # Redirect Trailing Slashes If Not A Folder...
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond %{REQUEST_URI} (.+)/$
@@ -36,31 +47,50 @@
     RewriteRule ^ index.php [L]
 </IfModule>
 
-# --- Never serve sensitive or storage-linked files ---------------------------
-<FilesMatch "^(\.env|\.git|composer\.(json|lock)|package(-lock)?\.json|artisan)$">
+# --- Never serve sensitive files -------------------------------------------
+<FilesMatch "^(\.env|\.git|composer\.(json|lock)|package(-lock)?\.json|artisan|\.user\.ini|\.htaccess|\.htpasswd)$">
     Require all denied
 </FilesMatch>
 
-<FilesMatch "\.(log|sql|bak|ini|sh|md\.lock)$">
+<FilesMatch "\.(log|sql|bak|ini|sh|md\.lock|lock|dist|cfg|yml|yaml|phar|phtml)$">
     Require all denied
 </FilesMatch>
 
 # Deny web access to anything routed through the storage symlink (defence in depth)
 RedirectMatch 404 ^/storage/.*\.(php|phar|phtml|cgi|pl)$
 
+# --- Restrict HTTP methods to what the app uses -----------------------------
+<LimitExcept GET POST HEAD OPTIONS>
+    Require all denied
+</LimitExcept>
+
 # --- Security headers -------------------------------------------------------
 <IfModule mod_headers.c>
     Header always set X-Content-Type-Options "nosniff"
     Header always set X-Frame-Options "SAMEORIGIN"
     Header always set Referrer-Policy "strict-origin-when-cross-origin"
-    Header always set Permissions-Policy "camera=(self), microphone=(self), geolocation=(self)"
-    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
+    Header always set Permissions-Policy "camera=(self), microphone=(self), geolocation=(self), payment=(self), usb=(), interest-cohort=()"
+    Header always set Cross-Origin-Opener-Policy "same-origin-allow-popups"
+    Header always set Cross-Origin-Resource-Policy "same-site"
+    Header always set X-Permitted-Cross-Domain-Policies "none"
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" env=HTTPS
+    # Baseline CSP (SecurityHeaders middleware may tighten per-route).
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' wss: https:; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'"
+    Header always unset X-Powered-By
+    Header always unset Server
+    # Block MIME sniffing of images/JS uploaded anywhere under webroot.
+    Header set X-Content-Type-Options "nosniff" env=!bad_request
 </IfModule>
 
 # --- PHP hardening (ignored gracefully when AllowOverride is limited) -------
 <IfModule mod_php.c>
     php_flag display_errors Off
     php_flag expose_php Off
+    php_flag allow_url_include Off
+    php_flag allow_url_fopen On
+    php_value max_execution_time 60
+    php_value upload_max_filesize 8M
+    php_value post_max_size 12M
 </IfModule>
 
 # --- Caching for static assets ---------------------------------------------
@@ -72,4 +102,15 @@ RedirectMatch 404 ^/storage/.*\.(php|phar|phtml|cgi|pl)$
     ExpiresByType image/svg+xml "access plus 30 days"
     ExpiresByType text/css "access plus 7 days"
     ExpiresByType application/javascript "access plus 7 days"
+</IfModule>
+
+# --- Bad bots / scrapers ----------------------------------------------------
+<IfModule mod_setenvif.c>
+    SetEnvIfNoCase User-Agent "(nikto|sqlmap|nmap|masscan|zgrab|dirbuster|gobuster|wpscan|acunetix|nessus|openvas|havij|netsparker|jaeles|jaeger)" bad_bot
+</IfModule>
+<IfModule mod_authz_core.c>
+    <RequireAll>
+        Require all granted
+        Require not env bad_bot
+    </RequireAll>
 </IfModule>
