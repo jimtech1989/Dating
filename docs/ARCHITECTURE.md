@@ -92,3 +92,47 @@ permission tables, cache/jobs/sessions).
 - Events/listeners decouple fulfilment from payment webhooks.
 - `settings` table (optionally encrypted values) holds runtime configuration so
   most admin toggles never need a deploy.
+
+## Part 2 — "AI as Support Only" Architecture
+
+TrustHeart's core flows are **deterministic Laravel**. AI is an assistive layer
+that can be switched off entirely without degrading any user-facing feature.
+
+### Rules of the architecture
+
+1. **Structure is deterministic.** Auth, payments, chat, matching, verification
+   orchestration, admin and safety rules never depend on an AI response.
+2. **Every AI call has a non-AI fallback** — a rule-based answer, a manual
+   review queue, or a static default. `AiManager::call()` never throws; it
+   returns `['ok' => false, 'degraded' => true]` and the caller falls back.
+3. **Kill switches.** `ai.enabled` (global) and `ai.provider.{id}.enabled`
+   (per provider) live in `settings` — flipping them in the admin console
+   disables AI without a deploy (F-CORE-011/012).
+4. **Rules first, AI second.** Scam/moderation detection runs the local
+   `SafetyRulesEngine` (regex + keyword categories). AI may raise confidence as
+   a "second opinion" but can never suppress a rule hit (F-CORE-007/019).
+5. **Matching is rule-based.** `MatchScoreService` computes compatibility from
+   interests, language, intent, verification and proximity. AI re-rank is an
+   optional, toggleable layer on top (F-CORE-004/021).
+6. **Verification decisions are local.** Liveness and anti-spoof scoring feed a
+   local threshold decision. If face-match AI is unavailable the attempt goes to
+   the manual review queue — it is never silently approved (F-VER2-017).
+7. **Translation is opt-in** and stores the original message untouched
+   (F-CORE-020).
+8. **Cost control.** Per-user daily AI cost ceiling (F-CORE-023) plus per-call
+   latency budget, result caching and full call logging (F-CORE-014/015/016).
+9. **Admin visibility.** Provider health dashboard and degradation notices are
+   admin-only (F-CORE-024/025).
+
+### "AI is support, not structure" — review checklist (F-CORE-030)
+
+Use this in every code review touching AI:
+
+- [ ] Does the feature still work with `ai.enabled = false`? (F-CORE-029)
+- [ ] Is there a declared non-AI fallback (rule, queue, or static default)?
+- [ ] Do local rules run BEFORE any AI call?
+- [ ] Can AI output only add confidence, never make the decision?
+- [ ] Is the AI call logged, cached, time-bounded and cost-capped?
+- [ ] Is AI output validated + sanitised before display?
+- [ ] Is the original user content stored unchanged?
+- [ ] Is there a test that runs with AI disabled? (F-QA-001)

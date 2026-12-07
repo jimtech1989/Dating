@@ -19,8 +19,25 @@
 - `F-NOT` — Notifications (64 items)
 - `F-ADM` — Admin & Ops (343 items)
 - `F-NFR` — Non-functional (656 items)
+- `F-CORE` — Core AI Support-Only Architecture (30 items)
+- `F-AUTH2` — Authentication & Account Security (expanded) (50 items)
+- `F-ONB` — Onboarding & Profile Completion (20 items)
+- `F-VER2` — Verification (expanded) (30 items)
+- `F-PAY2` — Payments & Billing (expanded) (40 items)
+- `F-CHAT2` — Chat & Messaging (expanded) (40 items)
+- `F-SAFE2` — Trust & Safety (expanded) (30 items)
+- `F-NOT2` — Notifications (expanded) (20 items)
+- `F-DISC2` — Discovery & Matching (expanded) (25 items)
+- `F-ADM2` — Admin Console (expanded) (50 items)
+- `F-L10N` — Localisation (EN + SW) (20 items)
+- `F-EML2` — Email Templates (expanded) (20 items)
+- `F-PERF` — Performance & Reliability (30 items)
+- `F-SEC` — Security (expanded) (40 items)
+- `F-LEG` — Legal & Compliance (30 items)
+- `F-OPS` — Operations & Deployment (20 items)
+- `F-QA` — Quality Assurance (20 items)
 
-**Total: 5403 testable features.**
+**Total: 5918 testable features.**
 
 ## F-INS — Installer Wizard
 
@@ -5466,4 +5483,570 @@
 - [ ] **F-NFR-0654** — DR drill "Reverb reconnect after restart" documented + timed — acceptance: runbook executed once per quarter
 - [ ] **F-NFR-0655** — DR drill "cPanel account migration" documented + timed — acceptance: runbook executed once per quarter
 - [ ] **F-NFR-0656** — DR drill "staging refresh from production" documented + timed — acceptance: runbook executed once per quarter
+
+## F-CORE — Core AI Support-Only Architecture
+
+- [ ] **F-CORE-001** — Global AI kill switch (setting `ai.enabled`) — acceptance: flipping it off disables every AI call app-wide
+- [ ] **F-CORE-002** — Per-provider kill switches (`ai.provider.{id}.enabled`) — acceptance: one provider can be disabled at runtime without deploy
+- [ ] **F-CORE-003** — AI-only features inventoried with declared fallbacks — acceptance: doc lists each AI touchpoint + its non-AI fallback
+- [ ] **F-CORE-004** — Rule-based matching is the base layer — acceptance: discovery feed renders and ranks with AI disabled
+- [ ] **F-CORE-005** — Optional AI re-rank layer on top of rule scores — acceptance: re-rank adjusts ordering only when enabled
+- [ ] **F-CORE-006** — Local banned-word/regex scan runs before any AI — acceptance: rule hits recorded with AI off
+- [ ] **F-CORE-007** — Rules are the primary moderation decision-maker — acceptance: a rule flag warns/blocks without AI involvement
+- [ ] **F-CORE-008** — Liveness threshold decision is local config — acceptance: `trustheart.verification.liveness_threshold` governs pass/fail
+- [ ] **F-CORE-009** — AI liveness score is one scoring input only — acceptance: decision combines local rule weights, not the AI verdict
+- [ ] **F-CORE-010** — Verification orchestration is deterministic Laravel — acceptance: attempt→challenge→decision pipeline in plain PHP
+- [ ] **F-CORE-011** — Global kill switch test — acceptance: Pest test sets ai.enabled=false and asserts zero AI adapter invocations
+- [ ] **F-CORE-012** — Per-provider kill switch test — acceptance: disabling a provider routes calls to the next/fallback
+- [ ] **F-CORE-013** — AI failure never blocks a user flow (F-CORE-013) — acceptance: forced AI exception leaves auth/pay/chat/match flows green
+- [ ] **F-CORE-014** — Per-call latency budget with hard timeout (F-CORE-014) — acceptance: slow calls abort and return degraded result
+- [ ] **F-CORE-015** — AI result caching by prompt hash (F-CORE-015) — acceptance: identical prompt hits cache within TTL
+- [ ] **F-CORE-016** — Every AI call logged (F-CORE-016) — acceptance: ai_logs row per call with capability, provider, latency, cost, ok flag
+- [ ] **F-CORE-017** — AI output validated against expected schema (F-CORE-017) — acceptance: malformed output is discarded → fallback
+- [ ] **F-CORE-018** — Prompt-injection hardening — acceptance: user content is delimited/escaped inside prompts
+- [ ] **F-CORE-019** — AI second-opinion is advisory only (F-CORE-019) — acceptance: it can raise confidence but never suppress a rule warning
+- [ ] **F-CORE-020** — Translation is opt-in and stores the original (F-CORE-020) — acceptance: original body never overwritten
+- [ ] **F-CORE-021** — AI re-rank admin toggle (F-CORE-021) — acceptance: admin can switch re-rank off per deployment
+- [ ] **F-CORE-022** — Rule-based fraud scoring is primary (F-CORE-022) — acceptance: fraud score computed entirely from deterministic signals
+- [ ] **F-CORE-023** — Per-user AI cost ceiling (F-CORE-023) — acceptance: ceiling configurable; exceeding it returns fallback for the user
+- [ ] **F-CORE-024** — AI provider health dashboard (F-CORE-024) — acceptance: admin page shows success rate, latency, cost per provider
+- [ ] **F-CORE-025** — Admin-only degradation notice (F-CORE-025) — acceptance: when AI is degraded only admins see the notice
+- [ ] **F-CORE-026** — AI-off test suite (F-CORE-026) — acceptance: suite runs with all providers disabled and passes
+- [ ] **F-CORE-027** — AI output sanitised for display (F-CORE-027) — acceptance: no raw HTML/markdown from AI reaches blades
+- [ ] **F-CORE-028** — Feature flags for every AI extra (F-CORE-028) — acceptance: each AI-assisted extra has its own toggle
+- [ ] **F-CORE-029** — Site fully functional with every AI provider disabled (F-CORE-029) — acceptance: full happy-path test w/ AI off is green
+- [ ] **F-CORE-030** — "AI is support, not structure" review checklist (F-CORE-030) — acceptance: checklist in docs/ARCHITECTURE.md used in code review
+
+## F-AUTH2 — Authentication & Account Security (expanded)
+
+- [ ] **F-AUTH2-001** — Unverified email banner on login — acceptance: banner shows until email_verified_at set
+- [ ] **F-AUTH2-002** — Unverified phone banner on login — acceptance: banner shows until phone verified
+- [ ] **F-AUTH2-003** — Change email flow with confirmation to old address — acceptance: old address must confirm
+- [ ] **F-AUTH2-004** — Change phone flow with OTP re-verification — acceptance: new phone must verify before swap
+- [ ] **F-AUTH2-005** — Email change cancel token — acceptance: user can cancel pending change from either inbox
+- [ ] **F-AUTH2-006** — CSRF token on login form — acceptance: token validated server-side
+- [ ] **F-AUTH2-007** — Login rate limit per email+IP — acceptance: 429 after threshold
+- [ ] **F-AUTH2-008** — Register rate limit per IP — acceptance: 429 after threshold
+- [ ] **F-AUTH2-009** — Account lockout after repeated failures (F-AUTH2-009) — acceptance: lock after configurable failures
+- [ ] **F-AUTH2-010** — Progressive lockout delays (F-AUTH2-010) — acceptance: 5→5min, 10→15min, 15→60min
+- [ ] **F-AUTH2-011** — Lockout notice with remaining time — acceptance: user sees unlock countdown
+- [ ] **F-AUTH2-012** — Password history blocks last 5 reuses (F-AUTH2-012) — acceptance: reuse rejected
+- [ ] **F-AUTH2-013** — Entropy-based password strength meter — acceptance: meter reflects real entropy
+- [ ] **F-AUTH2-014** — Email verification deep link with expiry — acceptance: expired link → resend prompt
+- [ ] **F-AUTH2-015** — Resend verification throttled — acceptance: cooldown between resends
+- [ ] **F-AUTH2-016** — Uniform login errors (no enumeration) (F-AUTH2-016) — acceptance: same message for unknown email vs wrong password
+- [ ] **F-AUTH2-017** — Session regeneration on login — acceptance: session ID rotates
+- [ ] **F-AUTH2-018** — Remember-me with secure cookie — acceptance: cookie HttpOnly+Secure+SameSite
+- [ ] **F-AUTH2-019** — Trusted device recognition (F-AUTH2-019) — acceptance: trusted device skips 2FA step-up
+- [ ] **F-AUTH2-020** — New-country login triggers step-up (F-AUTH2-004) — acceptance: email OTP challenge fires
+- [ ] **F-AUTH2-021** — 2FA setup wizard (secret, confirm code) — acceptance: enabling requires a valid code
+- [ ] **F-AUTH2-022** — 2FA recovery codes (10, one-time) — acceptance: each code works once
+- [ ] **F-AUTH2-023** — Used recovery code is invalidated — acceptance: second use fails
+- [ ] **F-AUTH2-024** — 2FA required for admin roles — acceptance: admin without 2FA is prompted on login
+- [ ] **F-AUTH2-025** — 2FA disable requires password + code — acceptance: both validated
+- [ ] **F-AUTH2-026** — Login from new device notification — acceptance: email on new-device login
+- [ ] **F-AUTH2-027** — Active sessions list (device, IP, last seen) — acceptance: accurate per session
+- [ ] **F-AUTH2-028** — Revoke an individual session — acceptance: revoked session logged out
+- [ ] **F-AUTH2-029** — Logout-all-devices action — acceptance: all sessions invalidated
+- [ ] **F-AUTH2-030** — Suspicious login alert email — acceptance: alert on new-country login
+- [ ] **F-AUTH2-031** — Password reset via emailed token — acceptance: token required to reset
+- [ ] **F-AUTH2-032** — Reset token single-use — acceptance: second use fails
+- [ ] **F-AUTH2-033** — Reset throttled per email — acceptance: cooldown between sends
+- [ ] **F-AUTH2-034** — Password reset logs out all sessions — acceptance: old sessions dead after reset
+- [ ] **F-AUTH2-035** — Referral code field on signup — acceptance: optional code accepted
+- [ ] **F-AUTH2-036** — Referral code validation (case-insensitive) — acceptance: unknown code rejected with message
+- [ ] **F-AUTH2-037** — Referral attribution recorded — acceptance: referred_by set on signup
+- [ ] **F-AUTH2-038** — Referral reward hook (configurable) — acceptance: reward credited per config
+- [ ] **F-AUTH2-039** — Referral stats in settings — acceptance: invites/joined/converted counts
+- [ ] **F-AUTH2-040** — Duplicate email registration message — acceptance: friendly, non-enumerating
+- [ ] **F-AUTH2-041** — Duplicate phone registration message — acceptance: friendly, non-enumerating
+- [ ] **F-AUTH2-042** — Email typo suggestion (gmail.com) — acceptance: "did you mean" hint
+- [ ] **F-AUTH2-043** — Age gate 18+ on registration — acceptance: underage rejected
+- [ ] **F-AUTH2-044** — Terms + privacy + DPA consent checkboxes — acceptance: all required
+- [ ] **F-AUTH2-045** — Consent timestamp + policy version stored — acceptance: consent row per purpose
+- [ ] **F-AUTH2-046** — Honeypot field on auth forms — acceptance: bot submissions rejected
+- [ ] **F-AUTH2-047** — Minimum time-to-submit check — acceptance: instant submits flagged
+- [ ] **F-AUTH2-048** — Localised auth validation messages (EN/SW) — acceptance: messages follow locale
+- [ ] **F-AUTH2-049** — Accessible auth error summary (aria-live) — acceptance: screen readers announce errors
+- [ ] **F-AUTH2-050** — Post-signup redirect into onboarding checklist — acceptance: new users land on wizard
+
+## F-ONB — Onboarding & Profile Completion
+
+- [ ] **F-ONB-001** — Guided profile setup wizard (multi-step) — acceptance: steps complete in order
+- [ ] **F-ONB-002** — Wizard progress persistence — acceptance: half-finished wizard resumable
+- [ ] **F-ONB-003** — Skip-and-complete-later option — acceptance: user can exit and return
+- [ ] **F-ONB-004** — Bio composer with tips + examples — acceptance: tips visible in composer
+- [ ] **F-ONB-005** — Bio length counter + suggestions — acceptance: live counter + prompts
+- [ ] **F-ONB-006** — Interest picker (categorised chips, min 3) — acceptance: min enforced
+- [ ] **F-ONB-007** — Language picker (multi-select) — acceptance: saved to profile.languages
+- [ ] **F-ONB-008** — Intent selector with explanation — acceptance: each intent explained
+- [ ] **F-ONB-009** — Distance-preference slider with km/mi unit — acceptance: unit follows preference
+- [ ] **F-ONB-010** — Age-range slider with adult-range validation — acceptance: range within 18–99
+- [ ] **F-ONB-011** — Show-me (gender/orientation) selector — acceptance: drives discovery filters
+- [ ] **F-ONB-012** — Notification preferences onboarding step — acceptance: channels default sensibly
+- [ ] **F-ONB-013** — Privacy toggles explained (online status, distance, receipts) — acceptance: plain-language copy
+- [ ] **F-ONB-014** — Photo upload prompt with quality tips — acceptance: tips shown before upload
+- [ ] **F-ONB-015** — First-photo face-visibility checklist — acceptance: checklist displayed
+- [ ] **F-ONB-016** — Verification nudge step (why verify) — acceptance: CTA to verification
+- [ ] **F-ONB-017** — Live completeness meter % — acceptance: updates as fields fill
+- [ ] **F-ONB-018** — Completeness reward hook at 100% — acceptance: badge/credit awarded per config
+- [ ] **F-ONB-019** — Home checklist widget (dismissable) — acceptance: persists dismissal
+- [ ] **F-ONB-020** — First-run product tour (coach tips) — acceptance: tour skippable + non-repeating
+
+## F-VER2 — Verification (expanded)
+
+- [ ] **F-VER2-001** — Verification status card in settings — acceptance: current status + badge shown
+- [ ] **F-VER2-002** — Status states: unverified/processing/approved/rejected/expired — acceptance: each state renders correctly
+- [ ] **F-VER2-003** — Badge expiry reminders (30/7/1 days) — acceptance: notifications scheduled
+- [ ] **F-VER2-004** — Re-verify CTA when expired — acceptance: expired badge prompts re-verification
+- [ ] **F-VER2-005** — Verification attempt history list — acceptance: user sees prior attempts
+- [ ] **F-VER2-006** — Attempt detail view (scores, decision, times) — acceptance: transparent per attempt
+- [ ] **F-VER2-007** — Randomised head-move challenge calibration — acceptance: challenge sequence varies
+- [ ] **F-VER2-008** — Challenge timeout handling — acceptance: expired challenge → retake
+- [ ] **F-VER2-009** — Camera-permission-denied guidance screen — acceptance: helpful recovery copy
+- [ ] **F-VER2-010** — Low-light detection → retake prompt — acceptance: LivenessAnalyzer flag triggers guidance
+- [ ] **F-VER2-011** — Blurry-frame detection → retake prompt — acceptance: frame-quality check enforced
+- [ ] **F-VER2-012** — Multiple faces in frame → reject attempt — acceptance: deterministic rejection
+- [ ] **F-VER2-013** — Face-size guidance (too small/large) — acceptance: on-screen guidance shown
+- [ ] **F-VER2-014** — Anti-spoof thresholds configurable — acceptance: settings-driven
+- [ ] **F-VER2-015** — Replay-attack detection (frame-hash dedupe) — acceptance: repeated frames rejected
+- [ ] **F-VER2-016** — Duplicate-face cross-account detection — acceptance: hash collision → manual review
+- [ ] **F-VER2-017** — AI-unavailable path → manual review (never auto-approve) (F-VER2-017) — acceptance: degraded AI queues review
+- [ ] **F-VER2-018** — Manual review queue with evidence — acceptance: admin sees attempt evidence
+- [ ] **F-VER2-019** — Review decision actions (approve/reject/retake) + notes — acceptance: each action recorded
+- [ ] **F-VER2-020** — Review SLA timer + escalation flag — acceptance: overdue items highlighted
+- [ ] **F-VER2-021** — Approval email (badge unlocked) — acceptance: email sent on approve
+- [ ] **F-VER2-022** — Rejection email (reason + retake link) — acceptance: actionable rejection email
+- [ ] **F-VER2-023** — Queued-for-review email — acceptance: expectations set with user
+- [ ] **F-VER2-024** — Verified tick on profile cards — acceptance: badge rendered in discovery
+- [ ] **F-VER2-025** — Badge count (face/ID/phone/email) on profile — acceptance: count accurate
+- [ ] **F-VER2-026** — Verified-only inbox enforcement (deterministic) — acceptance: unverified senders blocked
+- [ ] **F-VER2-027** — Verified bonus message quota enforcement — acceptance: quota bumped after approval
+- [ ] **F-VER2-028** — Verification data minimisation (frames purged) — acceptance: raw frames deleted after decision
+- [ ] **F-VER2-029** — Audit event per verification decision — acceptance: audit row per outcome
+- [ ] **F-VER2-030** — Verification stats dashboard — acceptance: approval rate + avg review time
+
+## F-PAY2 — Payments & Billing (expanded)
+
+- [ ] **F-PAY2-001** — Itemised checkout order summary — acceptance: lines, discounts, totals correct
+- [ ] **F-PAY2-002** — Coupon input on checkout — acceptance: code applies to total
+- [ ] **F-PAY2-003** — Coupon validation (expiry, limit, min amount) — acceptance: invalid codes rejected with reason
+- [ ] **F-PAY2-004** — Coupon discount applied everywhere (checkout/receipt/invoice) — acceptance: consistent totals
+- [ ] **F-PAY2-005** — Coupon misuse prevention (per-user limits) — acceptance: over-use blocked
+- [ ] **F-PAY2-006** — Final confirm step with exact charge + currency — acceptance: no surprise amounts
+- [ ] **F-PAY2-007** — M-Pesa STK push flow with wait screen — acceptance: push initiated + status tracked
+- [ ] **F-PAY2-008** — M-Pesa timeout → retry/other-method prompt — acceptance: recovery path offered
+- [ ] **F-PAY2-009** — Pesapal redirect + return handling — acceptance: return reconciles payment
+- [ ] **F-PAY2-010** — Paystack hosted checkout return handling — acceptance: return reconciles payment
+- [ ] **F-PAY2-011** — PCI-safe card form (tokenised) — acceptance: raw card data never touches server
+- [ ] **F-PAY2-012** — PayPal redirect return handling — acceptance: return reconciles payment
+- [ ] **F-PAY2-013** — SnapCashPay redirect return handling — acceptance: return reconciles payment
+- [ ] **F-PAY2-014** — Payment status polling page — acceptance: processing→paid updates live
+- [ ] **F-PAY2-015** — "Payment taking longer" help panel — acceptance: guidance after N seconds
+- [ ] **F-PAY2-016** — Gateway-coded failure explanations — acceptance: actionable error text
+- [ ] **F-PAY2-017** — Retry failed payment (new idempotency key) — acceptance: retry works exactly once per attempt
+- [ ] **F-PAY2-018** — Alternative-method prompt on failure — acceptance: other gateways offered
+- [ ] **F-PAY2-019** — Payment receipt email with sequential number — acceptance: LC-YYYY-NNNNNN format
+- [ ] **F-PAY2-020** — Invoice PDF download from history — acceptance: PDF matches purchase
+- [ ] **F-PAY2-021** — Purchase history table — acceptance: date/item/amount/status/receipt
+- [ ] **F-PAY2-022** — Purchase detail page — acceptance: full breakdown + gateway reference
+- [ ] **F-PAY2-023** — Admin full refund action — acceptance: refund + credit reversal
+- [ ] **F-PAY2-024** — Admin partial refund action — acceptance: proportional reversal
+- [ ] **F-PAY2-025** — Refund policy display + confirmation — acceptance: policy shown before refund
+- [ ] **F-PAY2-026** — Refund email notification — acceptance: user notified
+- [ ] **F-PAY2-027** — Chargeback/dispute flag on purchase — acceptance: flagged purchases surfaced in admin
+- [ ] **F-PAY2-028** — Webhook idempotency test — acceptance: duplicate delivery processed once
+- [ ] **F-PAY2-029** — Webhook replay-protection window — acceptance: stale timestamps rejected
+- [ ] **F-PAY2-030** — FX snapshot displayed on receipt — acceptance: rate + KES base shown
+- [ ] **F-PAY2-031** — Sequential receipt numbering per year (F-PAY2-031) — acceptance: atomic under concurrency
+- [ ] **F-PAY2-032** — Saved payment methods view — acceptance: masked display only
+- [ ] **F-PAY2-033** — Subscription status card — acceptance: active/expiring/cancelled states
+- [ ] **F-PAY2-034** — Subscription cancel flow (to period end) — acceptance: access retained until end
+- [ ] **F-PAY2-035** — Subscription resume before expiry — acceptance: resume works pre-expiry
+- [ ] **F-PAY2-036** — Subscription expiry warnings (7/3/1 days) — acceptance: notifications scheduled
+- [ ] **F-PAY2-037** — Auto-renew toggle per subscription — acceptance: toggle persists
+- [ ] **F-PAY2-038** — Currency switcher reflects on all prices — acceptance: consistent conversion
+- [ ] **F-PAY2-039** — Tax note per jurisdiction (config-driven) — acceptance: note rendered on receipts
+- [ ] **F-PAY2-040** — Payment support flow with reference pre-filled — acceptance: support request carries purchase ref
+
+## F-CHAT2 — Chat & Messaging (expanded)
+
+- [ ] **F-CHAT2-001** — Message reactions (emoji set, toggle) — acceptance: react/unreact persists
+- [ ] **F-CHAT2-002** — Reaction list per message — acceptance: who-reacted shown
+- [ ] **F-CHAT2-003** — Reply-to with quoted context — acceptance: quote renders in thread
+- [ ] **F-CHAT2-004** — Unsend within 15 minutes — acceptance: window enforced server-side
+- [ ] **F-CHAT2-005** — Delete for me — acceptance: hides for actor only
+- [ ] **F-CHAT2-006** — Delete for everyone — acceptance: tombstone on both sides
+- [ ] **F-CHAT2-007** — Deleted-message tombstone — acceptance: "message deleted" placeholder
+- [ ] **F-CHAT2-008** — Message edit with history — acceptance: prior bodies kept in message_edits
+- [ ] **F-CHAT2-009** — Edited indicator — acceptance: "(edited)" marker shown
+- [ ] **F-CHAT2-010** — Optimistic send + rollback on failure — acceptance: failed sends restore composer
+- [ ] **F-CHAT2-011** — Spam heuristics (link velocity, copy-paste bursts) (F-CHAT2-011) — acceptance: heuristics flag without AI
+- [ ] **F-CHAT2-012** — Slow-mode cooldown for flagged senders — acceptance: cooldown enforced
+- [ ] **F-CHAT2-013** — Rate limit per conversation — acceptance: 429 with friendly message
+- [ ] **F-CHAT2-014** — Photo attachment with size/type validation — acceptance: invalid uploads rejected
+- [ ] **F-CHAT2-015** — Attachment moderation hook — acceptance: attachments scanned by rules
+- [ ] **F-CHAT2-016** — Voice note record/play with duration limit — acceptance: max length enforced
+- [ ] **F-CHAT2-017** — Conversation text search — acceptance: results scoped to participant
+- [ ] **F-CHAT2-018** — In-chat translation toggle (opt-in) — acceptance: original preserved (F-CORE-020)
+- [ ] **F-CHAT2-019** — Auto-translate preference (off by default) — acceptance: per-user setting respected
+- [ ] **F-CHAT2-020** — Read receipts toggle — acceptance: privacy respected both ways
+- [ ] **F-CHAT2-021** — Typing indicator — acceptance: presence-driven, transient
+- [ ] **F-CHAT2-022** — Online indicator on chat header — acceptance: matches presence
+- [ ] **F-CHAT2-023** — Last-seen respecting privacy toggle — acceptance: hidden when disabled
+- [ ] **F-CHAT2-024** — Mute conversation — acceptance: mutes notifications only
+- [ ] **F-CHAT2-025** — Pin conversation — acceptance: pinned floats to top
+- [ ] **F-CHAT2-026** — Archive conversation — acceptance: moves to archived view
+- [ ] **F-CHAT2-027** — Archived inbox view — acceptance: restore action available
+- [ ] **F-CHAT2-028** — Unmatch from chat — acceptance: both sides informed via system message
+- [ ] **F-CHAT2-029** — Report from chat (pre-filled context) — acceptance: report carries message refs
+- [ ] **F-CHAT2-030** — Block from chat — acceptance: immediate messaging block
+- [ ] **F-CHAT2-031** — System message for match event — acceptance: rendered in thread
+- [ ] **F-CHAT2-032** — System message for unmatch — acceptance: rendered in thread
+- [ ] **F-CHAT2-033** — System message for payment/unlock — acceptance: rendered in thread
+- [ ] **F-CHAT2-034** — Credit balance shown in chat — acceptance: live balance visible
+- [ ] **F-CHAT2-035** — Out-of-credits inline purchase CTA — acceptance: CTA in composer area
+- [ ] **F-CHAT2-036** — Low-credit warning before send — acceptance: warning at threshold
+- [ ] **F-CHAT2-037** — Message delivery states (sent/delivered/read) — acceptance: states accurate
+- [ ] **F-CHAT2-038** — Failed-message retry button — acceptance: retry resends once
+- [ ] **F-CHAT2-039** — Conversation export (email/download) — acceptance: export delivered securely
+- [ ] **F-CHAT2-040** — Offline queue + reconnect sync — acceptance: queued sends flush on reconnect
+
+## F-SAFE2 — Trust & Safety (expanded)
+
+- [ ] **F-SAFE2-001** — Configurable safety rules engine (regex/keyword) (F-SAFE2-001) — acceptance: rules editable at runtime
+- [ ] **F-SAFE2-002** — Rules versioning + history (F-SAFE2-002) — acceptance: prior versions retained
+- [ ] **F-SAFE2-003** — Rule category scores (money/gift cards/crypto/romance/sextortion) (F-SAFE2-004) — acceptance: per-category weights
+- [ ] **F-SAFE2-004** — Admin rule editor UI — acceptance: editor writes versioned rules
+- [ ] **F-SAFE2-005** — Rule test sandbox (paste text, see hits) — acceptance: instant feedback
+- [ ] **F-SAFE2-006** — External-link detection in messages — acceptance: links flagged in first messages
+- [ ] **F-SAFE2-007** — External-link detection in bios/captions — acceptance: flagged on save
+- [ ] **F-SAFE2-008** — Report reasons taxonomy (configurable) — acceptance: admin-editable reasons
+- [ ] **F-SAFE2-009** — Report submission flow — acceptance: report created with case number
+- [ ] **F-SAFE2-010** — Report evidence capture (message refs) — acceptance: evidence attached
+- [ ] **F-SAFE2-011** — Report acknowledgement + case number — acceptance: reporter sees confirmation
+- [ ] **F-SAFE2-012** — Report status tracking for reporter — acceptance: status updates visible
+- [ ] **F-SAFE2-013** — Report triage queue with priority — acceptance: priority ordering
+- [ ] **F-SAFE2-014** — Strike system (1 warn → 2 restrict → 3 shadow-ban → 4 ban) — acceptance: ladder enforced
+- [ ] **F-SAFE2-015** — Strike notification + appeal CTA — acceptance: user informed with appeal link
+- [ ] **F-SAFE2-016** — Shadow-ban stealth enforcement — acceptance: shadow-banned users unaware
+- [ ] **F-SAFE2-017** — Appeal submission flow — acceptance: appeal recorded with text
+- [ ] **F-SAFE2-018** — Appeal review with evidence — acceptance: reviewer sees context
+- [ ] **F-SAFE2-019** — Appeal decision + reinstatement — acceptance: approval restores access
+- [ ] **F-SAFE2-020** — One-time appeal limit — acceptance: second appeal blocked
+- [ ] **F-SAFE2-021** — Auto-ban on severe categories — acceptance: sextortion terms trigger ban path
+- [ ] **F-SAFE2-022** — Emergency per-user rate limit — acceptance: rules can throttle a user
+- [ ] **F-SAFE2-023** — Safety centre page (helplines by country) — acceptance: Kenya + diaspora resources
+- [ ] **F-SAFE2-024** — First-message money-phrase warning — acceptance: warning before send
+- [ ] **F-SAFE2-025** — Conversation-start scam warning (deterministic) — acceptance: warning shown for flagged profiles
+- [ ] **F-SAFE2-026** — Photo moderation queue (manual) — acceptance: photos reviewed before public
+- [ ] **F-SAFE2-027** — Photo rejection feedback — acceptance: user told why + retake guidance
+- [ ] **F-SAFE2-028** — Bio moderation scan on save — acceptance: rule scan runs on save
+- [ ] **F-SAFE2-029** — Blocked words for names/usernames — acceptance: registration rejects them
+- [ ] **F-SAFE2-030** — Safety metrics dashboard — acceptance: reports/week + resolution time
+
+## F-NOT2 — Notifications (expanded)
+
+- [ ] **F-NOT2-001** — Notification centre (grouped, paginated) — acceptance: grouping by day/type
+- [ ] **F-NOT2-002** — Unread count badge (nav + title) — acceptance: counts accurate
+- [ ] **F-NOT2-003** — Per-type read/unread toggling — acceptance: toggles persist
+- [ ] **F-NOT2-004** — Mark-all-read — acceptance: clears counts
+- [ ] **F-NOT2-005** — Notification preferences page (type × channel) — acceptance: matrix saved
+- [ ] **F-NOT2-006** — Email digest settings (off/daily/weekly) — acceptance: digest respects schedule
+- [ ] **F-NOT2-007** — Quiet hours (no push in window) — acceptance: push deferred
+- [ ] **F-NOT2-008** — Web push subscription storage — acceptance: token per device
+- [ ] **F-NOT2-009** — Push: new message — acceptance: delivered when opted in
+- [ ] **F-NOT2-010** — Push: new match/like — acceptance: delivered when opted in
+- [ ] **F-NOT2-011** — Push: payment events — acceptance: receipt/payment alerts
+- [ ] **F-NOT2-012** — Push: verification result — acceptance: badge alerts
+- [ ] **F-NOT2-013** — Push: moderation actions — acceptance: strike/ban alerts
+- [ ] **F-NOT2-014** — Deep links from notification to entity — acceptance: click lands on context
+- [ ] **F-NOT2-015** — Notification history retention (90 days) — acceptance: purge job exists
+- [ ] **F-NOT2-016** — Fallback email when push fails — acceptance: email sent for critical events
+- [ ] **F-NOT2-017** — SMS preference limited to critical (security, payments) — acceptance: SMS never used for marketing by default
+- [ ] **F-NOT2-018** — Localised notification content (EN/SW) — acceptance: content follows locale
+- [ ] **F-NOT2-019** — Notification frequency caps (anti-spam) — acceptance: caps configurable
+- [ ] **F-NOT2-020** — Admin broadcast composer (audience filters) — acceptance: filtered sends
+
+## F-DISC2 — Discovery & Matching (expanded)
+
+- [ ] **F-DISC2-001** — Explore filters persist across sessions — acceptance: filters survive logout
+- [ ] **F-DISC2-002** — Recently-active sort — acceptance: last_seen ordering
+- [ ] **F-DISC2-003** — Newest sort — acceptance: created_at ordering
+- [ ] **F-DISC2-004** — Nearby sort (distance) — acceptance: distance ordering when coords present
+- [ ] **F-DISC2-005** — Compatibility-score sort — acceptance: rule-score ordering
+- [ ] **F-DISC2-006** — Filter chips summary + clear-all — acceptance: chips reflect state
+- [ ] **F-DISC2-007** — Show-me filters respected both sides — acceptance: orientation-safe feeds
+- [ ] **F-DISC2-008** — Hide-profiles-without-photos toggle — acceptance: filter works
+- [ ] **F-DISC2-009** — Hide-unverified toggle — acceptance: filter works
+- [ ] **F-DISC2-010** — Blocked users never re-appear — acceptance: block list filtered out
+- [ ] **F-DISC2-011** — Undo last skip (credit-gated) — acceptance: undo restores card
+- [ ] **F-DISC2-012** — Mutual-likes page — acceptance: list of mutual likes
+- [ ] **F-DISC2-013** — New-matches strip on home — acceptance: recent matches surfaced
+- [ ] **F-DISC2-014** — Report + block entry points on profile detail — acceptance: actions reachable
+- [ ] **F-DISC2-015** — Shared-interests highlight — acceptance: overlap displayed
+- [ ] **F-DISC2-016** — Compatibility reasons (rule-based) — acceptance: human-readable reasons (F-CORE-004)
+- [ ] **F-DISC2-017** — Distance per card (privacy-aware) — acceptance: hidden when privacy off
+- [ ] **F-DISC2-018** — Online-now section — acceptance: presence-filtered
+- [ ] **F-DISC2-019** — Promoted/standout slot (paid) — acceptance: slot labelled as promoted
+- [ ] **F-DISC2-020** — Daily pick (deterministic rotation) — acceptance: stable per day
+- [ ] **F-DISC2-021** — Explore empty-state with suggestions — acceptance: guidance shown
+- [ ] **F-DISC2-022** — Load-more pagination without duplicates — acceptance: no repeats across pages
+- [ ] **F-DISC2-023** — Feed stability window (60s) — acceptance: refresh keeps order briefly
+- [ ] **F-DISC2-024** — Age-range + distance hard filters — acceptance: enforced server-side
+- [ ] **F-DISC2-025** — Discovery analytics events (impression/like) — acceptance: events recorded
+
+## F-ADM2 — Admin Console (expanded)
+
+- [ ] **F-ADM2-001** — Dashboard KPIs (users, revenue, verification, reports) — acceptance: accurate tiles
+- [ ] **F-ADM2-002** — User search (email/name/phone/id) — acceptance: search works across fields
+- [ ] **F-ADM2-003** — User detail (profile, badges, strikes, purchases) — acceptance: single view
+- [ ] **F-ADM2-004** — Read-only impersonation (logged) — acceptance: impersonation audited
+- [ ] **F-ADM2-005** — Force-verify user (manual, logged) — acceptance: audit event recorded
+- [ ] **F-ADM2-006** — Revoke verification — acceptance: badge removed
+- [ ] **F-ADM2-007** — Ban user (reason required) — acceptance: reason stored
+- [ ] **F-ADM2-008** — Unban user — acceptance: access restored
+- [ ] **F-ADM2-009** — Shadow-ban toggle — acceptance: stealth state applied
+- [ ] **F-ADM2-010** — Send password reset link — acceptance: link emailed
+- [ ] **F-ADM2-011** — Unlock locked account — acceptance: lock cleared
+- [ ] **F-ADM2-012** — Force logout all sessions — acceptance: sessions invalidated
+- [ ] **F-ADM2-013** — Delete user (GDPR workflow) — acceptance: routes to deletion flow
+- [ ] **F-ADM2-014** — Manage packages (price/currency/credits) — acceptance: CRUD + audit
+- [ ] **F-ADM2-015** — Manage subscriptions list + cancel — acceptance: admin can cancel
+- [ ] **F-ADM2-016** — Process refund UI — acceptance: refund flow with confirm
+- [ ] **F-ADM2-017** — Manual payment record (bank/cash) — acceptance: offline payment recorded
+- [ ] **F-ADM2-018** — Reconciliation table (gateway vs ledger) — acceptance: totals matched
+- [ ] **F-ADM2-019** — Discrepancy alerts — acceptance: mismatch surfaced
+- [ ] **F-ADM2-020** — FX rate management (view/refresh/override) — acceptance: rates manageable
+- [ ] **F-ADM2-021** — Grouped typed settings editor — acceptance: typed inputs per setting
+- [ ] **F-ADM2-022** — Settings audit diff — acceptance: before/after captured
+- [ ] **F-ADM2-023** — Feature-flag toggles (AI switches) — acceptance: kill switches in UI (F-CORE-011/012)
+- [ ] **F-ADM2-024** — AI provider enable/disable + priority order — acceptance: routing editable
+- [ ] **F-ADM2-025** — SMS provider test-send — acceptance: test message delivered
+- [ ] **F-ADM2-026** — Email provider test-send — acceptance: test email delivered
+- [ ] **F-ADM2-027** — Provider health dashboard (AI/SMS/email) — acceptance: live health view (F-CORE-024)
+- [ ] **F-ADM2-028** — Provider cost report (monthly) — acceptance: costs per provider
+- [ ] **F-ADM2-029** — Verification review queue — acceptance: queue actions work
+- [ ] **F-ADM2-030** — Verification bulk actions — acceptance: bulk approve/reject logged
+- [ ] **F-ADM2-031** — Report queue with filters — acceptance: filters by reason/status
+- [ ] **F-ADM2-032** — Report resolution actions — acceptance: resolutions recorded
+- [ ] **F-ADM2-033** — Strike management (add/remove) — acceptance: strikes adjust access
+- [ ] **F-ADM2-034** — Appeal queue + decisions — acceptance: decisions recorded
+- [ ] **F-ADM2-035** — Content moderation queue (photos/bios) — acceptance: queue actionable
+- [ ] **F-ADM2-036** — Audit log viewer (filters, export) — acceptance: exportable
+- [ ] **F-ADM2-037** — Every admin action emits an audit event (F-ADM2-037) — acceptance: verified by test
+- [ ] **F-ADM2-038** — Login history viewer (all users) — acceptance: filters by user/outcome
+- [ ] **F-ADM2-039** — Fraud-score leaderboard — acceptance: sorted suspicious users
+- [ ] **F-ADM2-040** — Suspicious accounts panel (velocity, chargebacks) — acceptance: signals listed
+- [ ] **F-ADM2-041** — Announcements composer — acceptance: announcement publishes
+- [ ] **F-ADM2-042** — Email broadcast composer — acceptance: broadcast sends to segment
+- [ ] **F-ADM2-043** — Broadcast scheduling — acceptance: scheduled sends fire
+- [ ] **F-ADM2-044** — Broadcast results (sent/failed) — acceptance: results reported
+- [ ] **F-ADM2-045** — Coupon manager (create/expire/limit) — acceptance: lifecycle managed
+- [ ] **F-ADM2-046** — Country/gateway routing manager — acceptance: per-country routing editable
+- [ ] **F-ADM2-047** — RBAC role management — acceptance: role changes audited
+- [ ] **F-ADM2-048** — Two-person approval for large refunds — acceptance: threshold enforced
+- [ ] **F-ADM2-049** — Admin 2FA enforced — acceptance: non-2FA admins blocked
+- [ ] **F-ADM2-050** — Re-auth for destructive actions — acceptance: password re-entry required
+
+## F-L10N — Localisation (EN + SW)
+
+- [ ] **F-L10N-001** — Language switcher in header + footer — acceptance: switcher works site-wide
+- [ ] **F-L10N-002** — Persisted locale preference — acceptance: locale survives sessions
+- [ ] **F-L10N-003** — Locale-aware validation messages — acceptance: errors localised
+- [ ] **F-L10N-004** — Locale-aware email templates — acceptance: emails follow locale
+- [ ] **F-L10N-005** — Locale-aware SMS templates — acceptance: SMS follows locale
+- [ ] **F-L10N-006** — Locale-aware notifications — acceptance: notification text localised
+- [ ] **F-L10N-007** — Date/number localisation — acceptance: formats follow locale
+- [ ] **F-L10N-008** — Currency display localisation — acceptance: symbol/format correct
+- [ ] **F-L10N-009** — Layout resilience for longer SW strings — acceptance: no overflow/clipping
+- [ ] **F-L10N-010** — Missing-translation fallback to EN — acceptance: graceful fallback
+- [ ] **F-L10N-011** — Translation coverage report (admin) — acceptance: coverage visible
+- [ ] **F-L10N-012** — Admin glossary for brand terms — acceptance: LoveConnect terms locked
+- [ ] **F-L10N-013** — Swahili natural-phrasing review pass — acceptance: reviewed copy doc
+- [ ] **F-L10N-014** — Locale recorded in audit logs — acceptance: locale field present
+- [ ] **F-L10N-015** — Locale on receipts/invoices — acceptance: document language matches user
+- [ ] **F-L10N-016** — Accept-Language auto-detection — acceptance: first-visit locale sensible
+- [ ] **F-L10N-017** — Localised error pages (404/419/429/500) — acceptance: errors localised
+- [ ] **F-L10N-018** — Locale-aware help centre content — acceptance: help pages translated
+- [ ] **F-L10N-019** — RTL-readiness note (future) — acceptance: doc notes RTL plan
+- [ ] **F-L10N-020** — Language preference in analytics events — acceptance: locale tagged
+
+## F-EML2 — Email Templates (expanded)
+
+- [ ] **F-EML2-001** — Welcome email (brand + next steps) — acceptance: sent on signup
+- [ ] **F-EML2-002** — Email verification email (throttled resend) — acceptance: resend cooldown
+- [ ] **F-EML2-003** — Password reset email — acceptance: token link works
+- [ ] **F-EML2-004** — Password changed alert — acceptance: sent on change
+- [ ] **F-EML2-005** — New device login alert — acceptance: sent on new device
+- [ ] **F-EML2-006** — Two-factor enabled alert — acceptance: sent on enable
+- [ ] **F-EML2-007** — New match email — acceptance: sent on mutual like
+- [ ] **F-EML2-008** — New message email (digest-friendly) — acceptance: respects digest settings
+- [ ] **F-EML2-009** — Payment receipt email — acceptance: receipt number included
+- [ ] **F-EML2-010** — Refund processed email — acceptance: sent on refund
+- [ ] **F-EML2-011** — Subscription expiring email — acceptance: schedule fires
+- [ ] **F-EML2-012** — Verification approved email — acceptance: badge CTA included
+- [ ] **F-EML2-013** — Verification rejected email — acceptance: reason + retake link
+- [ ] **F-EML2-014** — Moderation action email (strike/ban) — acceptance: appeal link included
+- [ ] **F-EML2-015** — Appeal decision email — acceptance: outcome explained
+- [ ] **F-EML2-016** — Weekly activity digest (opt-in) — acceptance: digest respects opt-in
+- [ ] **F-EML2-017** — Re-engagement email (30-day inactive, opt-in) — acceptance: frequency capped
+- [ ] **F-EML2-018** — One-click unsubscribe honoured — acceptance: list-unsubscribe works
+- [ ] **F-EML2-019** — Email preference centre link in footer — acceptance: link present in all emails
+- [ ] **F-EML2-020** — Bounce/complaint webhook handling — acceptance: bounces suppress future sends
+
+## F-PERF — Performance & Reliability
+
+- [ ] **F-PERF-001** — Homepage weight budget (<2MB) — acceptance: measured under budget
+- [ ] **F-PERF-002** — Hero image optimised + responsive srcset — acceptance: mobile serves small asset
+- [ ] **F-PERF-003** — Lazy-load below-fold images — acceptance: loading=lazy present
+- [ ] **F-PERF-004** — Minified CSS/JS in production — acceptance: minified build
+- [ ] **F-PERF-005** — Cache headers for static assets — acceptance: immutable assets cached
+- [ ] **F-PERF-006** — ETag/304 support for assets — acceptance: revalidation works
+- [ ] **F-PERF-007** — Database index audit (FKs + filters) — acceptance: indexes cover hot queries
+- [ ] **F-PERF-008** — Query-count budget per page (N+1 guard) — acceptance: counts within budget
+- [ ] **F-PERF-009** — Pagination on all lists — acceptance: no unbounded queries
+- [ ] **F-PERF-010** — Reverb presence scalability config — acceptance: documented + tuned
+- [ ] **F-PERF-011** — Queues for heavy work (email/SMS/webhooks) — acceptance: jobs queued, not inline
+- [ ] **F-PERF-012** — Rate limiting on all POST endpoints — acceptance: limits enforced
+- [ ] **F-PERF-013** — Rate-limit headers (X-RateLimit-*) — acceptance: headers returned
+- [ ] **F-PERF-014** — Health endpoint (/up + detail) — acceptance: monitoring-ready
+- [ ] **F-PERF-015** — Metrics endpoint (counters) — acceptance: basic counters exposed
+- [ ] **F-PERF-016** — Slow-query log configuration — acceptance: documented for cPanel MySQL
+- [ ] **F-PERF-017** — Config/route cache friendly code — acceptance: artisan optimize works
+- [ ] **F-PERF-018** — Session driver guidance (redis on prod) — acceptance: doc covers setup
+- [ ] **F-PERF-019** — Image pipeline (resize on upload) — acceptance: uploads resized
+- [ ] **F-PERF-020** — Avatar thumbnails (multiple sizes) — acceptance: sizes generated
+- [ ] **F-PERF-021** — Feed query optimisation (prefetch) — acceptance: single-digit query counts
+- [ ] **F-PERF-022** — Hot-path caching (settings, packages) — acceptance: cache hit path exists
+- [ ] **F-PERF-023** — CDN-friendly asset URLs — acceptance: configurable asset base
+- [ ] **F-PERF-024** — Compression guidance (gzip/br) for cPanel — acceptance: doc + .htaccess rules
+- [ ] **F-PERF-025** — TTFB budget documented (<500ms p95) — acceptance: budget recorded
+- [ ] **F-PERF-026** — Load-test script (k6 or PHP bench) — acceptance: script shipped
+- [ ] **F-PERF-027** — Uptime check script (cron curl) — acceptance: script + cron line
+- [ ] **F-PERF-028** — Backup verification job — acceptance: restores spot-checked
+- [ ] **F-PERF-029** — Log rotation guidance — acceptance: rotation configured
+- [ ] **F-PERF-030** — Performance regression checklist — acceptance: checklist in docs
+
+## F-SEC — Security (expanded)
+
+- [ ] **F-SEC-001** — CSRF on all POST forms — acceptance: tokens validated
+- [ ] **F-SEC-002** — XSS escaping audit ({{ }} everywhere) — acceptance: no unescaped output
+- [ ] **F-SEC-003** — SQL injection audit (no raw user-input queries) — acceptance: bindings used
+- [ ] **F-SEC-004** — Mass-assignment protection audit — acceptance: fillable whitelists
+- [ ] **F-SEC-005** — File upload validation (mime, size, ext) — acceptance: invalid files rejected
+- [ ] **F-SEC-006** — Private media outside webroot / signed URLs — acceptance: no direct exposure
+- [ ] **F-SEC-007** — Webhook signature verification (all gateways) — acceptance: unsigned rejected
+- [ ] **F-SEC-008** — Webhook IP allowlist option — acceptance: allowlist configurable
+- [ ] **F-SEC-009** — Sanctum API tokens with scopes — acceptance: scoped access enforced
+- [ ] **F-SEC-010** — API rate limiting per token — acceptance: 429 on excess
+- [ ] **F-SEC-011** — Secrets in .env only — acceptance: no hardcoded credentials
+- [ ] **F-SEC-012** — Installer self-lock + post-install check — acceptance: reinstall blocked
+- [ ] **F-SEC-013** — Debug-mode guard in production — acceptance: app.debug=false enforced
+- [ ] **F-SEC-014** — Secure cookie flags (HttpOnly/Secure) — acceptance: flags set
+- [ ] **F-SEC-015** — SameSite cookie policy — acceptance: Lax/Strict configured
+- [ ] **F-SEC-016** — Security headers (CSP, X-Frame-Options, XCTO, Referrer-Policy) — acceptance: headers returned
+- [ ] **F-SEC-017** — HSTS guidance — acceptance: documented for HTTPS hosts
+- [ ] **F-SEC-018** — Session fixation defence — acceptance: ID rotates on privilege change
+- [ ] **F-SEC-019** — Password policy (min length, complexity, common-password block) — acceptance: policy enforced
+- [ ] **F-SEC-020** — Account enumeration defences — acceptance: uniform responses
+- [ ] **F-SEC-021** — Brute-force throttling (global + per-user) — acceptance: throttles active
+- [ ] **F-SEC-022** — Timing-safe token comparisons (hash_equals) — acceptance: used for secrets
+- [ ] **F-SEC-023** — Signed URLs for private media — acceptance: expiry enforced
+- [ ] **F-SEC-024** — Camera frames never leave device (verification) — acceptance: no upload of selfie
+- [ ] **F-SEC-025** — Data minimisation in logs — acceptance: no secrets/PII in logs
+- [ ] **F-SEC-026** — PII masking in admin lists — acceptance: masked by default
+- [ ] **F-SEC-027** — Two-person rule for destructive actions — acceptance: enforced via config
+- [ ] **F-SEC-028** — Audit completeness (admin actions) — acceptance: coverage test green
+- [ ] **F-SEC-029** — Dependency audit documented (composer audit) — acceptance: runbook exists
+- [ ] **F-SEC-030** — Vulnerability disclosure policy page — acceptance: policy published
+- [ ] **F-SEC-031** — security.txt — acceptance: file served at /.well-known/security.txt
+- [ ] **F-SEC-032** — Backup encryption guidance — acceptance: doc covers encryption
+- [ ] **F-SEC-033** — Disaster-recovery runbook — acceptance: runbook linked from ops docs
+- [ ] **F-SEC-034** — Pen-test checklist — acceptance: checklist shipped
+- [ ] **F-SEC-035** — OWASP Top 10 mapping doc — acceptance: mapping documented
+- [ ] **F-SEC-036** — Session invalidation on password change — acceptance: old sessions dead
+- [ ] **F-SEC-037** — Idle session timeout (config) — acceptance: timeout enforced
+- [ ] **F-SEC-038** — Re-auth for sensitive changes (email/password) — acceptance: password re-entry
+- [ ] **F-SEC-039** — Security contact (security@) — acceptance: contact published
+- [ ] **F-SEC-040** — Security review gate in PR checklist — acceptance: checklist used
+
+## F-LEG — Legal & Compliance
+
+- [ ] **F-LEG-001** — Terms of Service (versioned) — acceptance: version + date shown
+- [ ] **F-LEG-002** — Privacy Policy (versioned) — acceptance: version + date shown
+- [ ] **F-LEG-003** — Cookie Policy — acceptance: policy page exists
+- [ ] **F-LEG-004** — Kenya DPA compliance section — acceptance: DPA rights covered
+- [ ] **F-LEG-005** — GDPR rights section (access/rectify/erase/port) — acceptance: rights listed
+- [ ] **F-LEG-006** — Data export (JSON) request flow — acceptance: export generated
+- [ ] **F-LEG-007** — Export verification (email confirm) — acceptance: verified before delivery
+- [ ] **F-LEG-008** — Account deletion flow (soft → hard 30 days) — acceptance: schedule enforced
+- [ ] **F-LEG-009** — Deletion confirmation + undo window — acceptance: undo works in window
+- [ ] **F-LEG-010** — Consent log (version, timestamp, purpose) — acceptance: consent rows kept
+- [ ] **F-LEG-011** — Consent withdrawal flow — acceptance: withdrawal recorded
+- [ ] **F-LEG-012** — Age assurance statement (18+) — acceptance: policy states requirement
+- [ ] **F-LEG-013** — Safety policy page — acceptance: published
+- [ ] **F-LEG-014** — Community guidelines page — acceptance: published
+- [ ] **F-LEG-015** — Acceptable use (no solicitation) enforcement link — acceptance: report path linked
+- [ ] **F-LEG-016** — Refund policy page — acceptance: published + linked at checkout
+- [ ] **F-LEG-017** — Subscription terms — acceptance: published
+- [ ] **F-LEG-018** — Payment terms (currencies, FX) — acceptance: published
+- [ ] **F-LEG-019** — DPO/complaint contact channels — acceptance: contact published
+- [ ] **F-LEG-020** — Data retention schedule (documented + jobs) — acceptance: schedule + purge jobs
+- [ ] **F-LEG-021** — Third-party processor list (AI/SMS/email/payments) — acceptance: list maintained
+- [ ] **F-LEG-022** — AI-use disclosure ("AI supports moderation…") — acceptance: disclosed in policy
+- [ ] **F-LEG-023** — Automated-decision disclosure (verification) — acceptance: disclosed
+- [ ] **F-LEG-024** — Policy version history accessible — acceptance: prior versions reachable
+- [ ] **F-LEG-025** — Policy change notification hook — acceptance: users notified on material change
+- [ ] **F-LEG-026** — Localised legal pages (EN/SW) — acceptance: both languages served
+- [ ] **F-LEG-027** — Lawful-basis register per purpose — acceptance: register documented
+- [ ] **F-LEG-028** — Cross-border transfer safeguards note — acceptance: safeguards documented
+- [ ] **F-LEG-029** — Breach notification procedure (72h) — acceptance: procedure documented
+- [ ] **F-LEG-030** — Records of processing activities (ROPA) — acceptance: ROPA doc shipped
+
+## F-OPS — Operations & Deployment
+
+- [ ] **F-OPS-001** — Install self-test (8 steps + post-install check) — acceptance: checklist executable
+- [ ] **F-OPS-002** — .env validator command — acceptance: artisan command flags missing keys
+- [ ] **F-OPS-003** — Health check endpoint + monitoring doc — acceptance: endpoint + doc
+- [ ] **F-OPS-004** — DB backup script (mysqldump wrapper) — acceptance: script runs on cron
+- [ ] **F-OPS-005** — Storage backup/sync script — acceptance: media included in backups
+- [ ] **F-OPS-006** — Restore runbook — acceptance: tested restore steps
+- [ ] **F-OPS-007** — Cron scheduler documented (schedule:list) — acceptance: crontab line documented
+- [ ] **F-OPS-008** — Queue worker runbook (supervisor sample) — acceptance: sample config shipped
+- [ ] **F-OPS-009** — Log aggregation guidance — acceptance: doc covers collection
+- [ ] **F-OPS-010** — Error alerting channel (email/webhook) — acceptance: alerts configurable
+- [ ] **F-OPS-011** — Deployment runbook (pull → composer → migrate → cache) — acceptance: runbook tested
+- [ ] **F-OPS-012** — Rollback runbook — acceptance: rollback steps documented
+- [ ] **F-OPS-013** — Maintenance mode guide — acceptance: artisan down/up documented
+- [ ] **F-OPS-014** — Quick AI-off runbook (feature-flag kill switch) — acceptance: runbook tested (F-CORE-011)
+- [ ] **F-OPS-015** — Incident response template — acceptance: template shipped
+- [ ] **F-OPS-016** — Status page content (static) — acceptance: status page exists
+- [ ] **F-OPS-017** — Capacity planning notes (users/day, messages/day) — acceptance: estimates documented
+- [ ] **F-OPS-018** — Cost controls (AI ceiling, SMS caps) — acceptance: caps configured (F-CORE-023)
+- [ ] **F-OPS-019** — Provider failover runbook (SMS/email/payment) — acceptance: failover documented
+- [ ] **F-OPS-020** — Release checklist — acceptance: checklist used per release
+
+## F-QA — Quality Assurance
+
+- [ ] **F-QA-001** — Test: site fully functional with AI disabled (F-CORE-029) — acceptance: green suite w/ AI off
+- [ ] **F-QA-002** — Test: kill switch flips mid-flow safely — acceptance: mid-flow flip tolerated
+- [ ] **F-QA-003** — Test: liveness fallback → manual review — acceptance: degraded AI queues review
+- [ ] **F-QA-004** — Test: moderation rules fire without AI — acceptance: rule hits recorded
+- [ ] **F-QA-005** — Test: matching feed renders without AI — acceptance: feed functional
+- [ ] **F-QA-006** — Test: payment happy paths (6 gateways mocked) — acceptance: each gateway green
+- [ ] **F-QA-007** — Test: webhook idempotency + signature rejection — acceptance: both covered
+- [ ] **F-QA-008** — Test: credit consume + refund — acceptance: ledger consistent
+- [ ] **F-QA-009** — Test: message gate (quota/credits/verified-only) — acceptance: gate cases green
+- [ ] **F-QA-010** — Test: block/report/strike lifecycle — acceptance: ladder covered
+- [ ] **F-QA-011** — Test: registration + verification emails — acceptance: notifications asserted
+- [ ] **F-QA-012** — Test: password reset + history reuse block — acceptance: reuse rejected
+- [ ] **F-QA-013** — Test: lockout progression — acceptance: delays escalate
+- [ ] **F-QA-014** — Test: GDPR export + deletion — acceptance: flows covered
+- [ ] **F-QA-015** — Test: admin RBAC boundaries — acceptance: role denials covered
+- [ ] **F-QA-016** — Test: rate limits kick in — acceptance: 429 asserted
+- [ ] **F-QA-017** — Test: locale switch affects validation + templates — acceptance: EN/SW covered
+- [ ] **F-QA-018** — Test: installer self-lock + split-install guard — acceptance: guards verified
+- [ ] **F-QA-019** — Visual regression checklist (design match) — acceptance: checklist against reference
+- [ ] **F-QA-020** — Accessibility sweep (keyboard, contrast, labels) — acceptance: sweep recorded
 

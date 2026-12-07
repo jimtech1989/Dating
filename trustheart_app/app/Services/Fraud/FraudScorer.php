@@ -70,16 +70,22 @@ class FraudScorer
             $factors['scam_phrases'] = $flagged;
         }
 
-        // AI-assisted profile fraud scoring (best-effort, non-blocking).
+        // AI-assisted profile fraud scoring — SECONDARY signal only
+        // (F-CORE-022): the deterministic score above is the primary score;
+        // AI can add at most +25 and is skipped entirely when the kill switch
+        // is off or the provider layer is degraded (best-effort, non-blocking).
         try {
-            $ai = $this->ai->call('fraud_score', [
-                'prompt' => 'Profile bio: '.mb_substr((string) $user->profile?->bio, 0, 500),
-            ]);
-            if (isset($ai['text'])) {
-                $decoded = json_decode((string) $ai['text'], true);
-                if (is_array($decoded) && isset($decoded['score'])) {
-                    $score += (int) round($decoded['score'] / 4);
-                    $factors['ai_score'] = $decoded['score'];
+            if ($this->ai->isEnabled()) {
+                $ai = $this->ai->call('fraud_score', [
+                    'prompt' => 'Profile bio: '.mb_substr((string) $user->profile?->bio, 0, 500),
+                    'user_id' => $user->id,
+                ]);
+                if (($ai['ok'] ?? false) && isset($ai['text'])) {
+                    $decoded = json_decode((string) $ai['text'], true);
+                    if (is_array($decoded) && isset($decoded['score'])) {
+                        $score += min(25, (int) round($decoded['score'] / 4));
+                        $factors['ai_score'] = $decoded['score'];
+                    }
                 }
             }
         } catch (\Throwable) {

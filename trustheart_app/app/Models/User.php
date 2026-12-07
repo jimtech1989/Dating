@@ -55,6 +55,13 @@ class User extends Authenticatable
         'shadow_banned_at',
         'fraud_score',
         'onboarding_step',
+        'failed_login_count',
+        'locked_until',
+        'password_changed_at',
+        'onboarding_completed_at',
+        'preferences',
+        'new_email',
+        'new_phone',
     ];
 
     protected $hidden = [
@@ -73,12 +80,16 @@ class User extends Authenticatable
             'last_seen_at' => 'datetime',
             'banned_at' => 'datetime',
             'shadow_banned_at' => 'datetime',
+            'locked_until' => 'datetime',
+            'password_changed_at' => 'datetime',
+            'onboarding_completed_at' => 'datetime',
             'dob' => 'date',
             'is_banned' => 'boolean',
             'gender' => Gender::class,
             'orientation' => Orientation::class,
             'fraud_score' => 'float',
             'password' => 'hashed',
+            'preferences' => 'array',
         ];
     }
 
@@ -109,6 +120,16 @@ class User extends Authenticatable
     public function loginHistory(): HasMany
     {
         return $this->hasMany(LoginHistory::class);
+    }
+
+    public function trustedDevices(): HasMany
+    {
+        return $this->hasMany(TrustedDevice::class);
+    }
+
+    public function passwordHistory(): HasMany
+    {
+        return $this->hasMany(PasswordHistory::class);
     }
 
     public function blocks(): HasMany
@@ -230,5 +251,11 @@ class User extends Authenticatable
             : 0;
 
         return $base + $bonus;
+    }
+
+    /** F-AUTH2-043 — per-channel notification preference (default true). */
+    public function wantsNotification(string $channel): bool
+    {
+        return (bool) data_get($this->preferences, "notifications.{$channel}", true);
     }
 }

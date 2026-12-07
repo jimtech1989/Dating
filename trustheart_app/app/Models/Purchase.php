@@ -24,6 +24,7 @@ class Purchase extends Model
         'idempotency_key',
         'coupon_discount_kes',
         'notes',
+        'receipt_number',
     ];
 
     protected function casts(): array

@@ -2,37 +2,34 @@
 
 namespace App\Services\Fraud;
 
+use App\Services\Safety\SafetyRulesEngine;
+
 /**
  * Deterministic scam-phrase and external-link detection for messages and bios.
- * (The ML layer runs on top via AiManager::call('moderate').)
+ *
+ * Thin wrapper over SafetyRulesEngine (kept for back-compatibility with the
+ * F-SAFE call sites and tests). Purely rule-based — works with AI disabled.
+ * The optional AI "second opinion" lives in MessageGate, never here.
  */
 class ScamPhraseFilter
 {
+    public function __construct(protected SafetyRulesEngine $engine) {}
+
     /** @return array{flagged: bool, matches: list<string>, external_link: bool} */
     public function scan(?string $text): array
     {
-        if (blank($text)) {
-            return ['flagged' => false, 'matches' => [], 'external_link' => false];
-        }
-
-        $lower = mb_strtolower($text);
-        $matches = [];
-
-        foreach ((array) config('trustheart.safety.scam_phrases', []) as $phrase) {
-            if (str_contains($lower, mb_strtolower($phrase))) {
-                $matches[] = $phrase;
-            }
-        }
-
-        $externalLink = (bool) preg_match(
-            (string) config('trustheart.safety.external_link_pattern', '/https?:\/\//i'),
-            $text
-        );
+        $result = $this->engine->scan($text);
 
         return [
-            'flagged' => $matches !== [] || $externalLink,
-            'matches' => $matches,
-            'external_link' => $externalLink,
+            'flagged' => $result['flagged'] || $result['external_link'],
+            'matches' => $result['matches'],
+            'external_link' => $result['external_link'],
         ];
+    }
+
+    /** Full rule-engine result including category scores (F-SAFE2-004). */
+    public function inspect(?string $text): array
+    {
+        return $this->engine->scan($text);
     }
 }

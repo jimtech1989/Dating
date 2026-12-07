@@ -38,7 +38,7 @@ class ChatService
                 'attachment_path' => $attachmentPath,
                 'sent_at' => now(),
                 'scam_flagged' => (bool) $decision['warning'],
-                'moderation_flags' => $this->scamFilter->scan($body),
+                'moderation_flags' => $decision['flags'] ?? $this->scamFilter->scan($body),
                 'credits_used' => $decision['consumes_credit'] ? 1 : 0,
             ]);
 

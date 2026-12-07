@@ -857,8 +857,11 @@ const adminModules = ['dashboard', 'users', 'verification queue', 'fraud console
 }
 
 // ---------------------------------------------------------------------------
-// Emit
+// Emit (Part 1 uses 4-digit IDs, Part 2 uses 3-digit IDs per spec)
 // ---------------------------------------------------------------------------
+import { part2Modules } from './features-part2.mjs';
+
+const allModules = [...modules, ...part2Modules];
 let total = 0;
 const lines = [];
 lines.push('# TrustHeart (LoveConnect) — Feature Checklist');
@@ -868,7 +871,7 @@ lines.push('> Every item is ID-d, testable and carries an acceptance criterion.'
 lines.push('');
 lines.push('## Module index');
 lines.push('');
-for (const m of modules) {
+for (const m of allModules) {
     lines.push(`- \`${m.code}\` — ${m.name} (${m.items.length} items)`);
     total += m.items.length;
 }
@@ -876,11 +879,12 @@ lines.push('');
 lines.push(`**Total: ${total} testable features.**`);
 lines.push('');
 
-for (const m of modules) {
+for (const m of allModules) {
     lines.push(`## ${m.code} — ${m.name}`);
     lines.push('');
+    const pad = m.pad ?? 4;
     m.items.forEach((item, i) => {
-        const id = `${m.code}-${String(i + 1).padStart(4, '0')}`;
+        const id = `${m.code}-${String(i + 1).padStart(pad, '0')}`;
         lines.push(`- [ ] **${id}** — ${item}`);
     });
     lines.push('');

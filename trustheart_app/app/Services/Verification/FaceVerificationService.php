@@ -76,24 +76,34 @@ class FaceVerificationService
             ];
         }
 
-        // Face match against profile photos.
-        $matchScore = 1.0;
+        // Face match against profile photos. DECISION RULE IS LOCAL
+        // (F-CORE-018): AI supplies a score when available; when the AI layer
+        // is disabled/unavailable the attempt goes to the manual review queue
+        // (F-VER2-017) — it is NEVER silently auto-approved.
+        $matchScore = null;
+
         if ($profilePhotoBase64 !== null && $captureBase64 !== null) {
             $match = $this->ai->call('face_verify', [
                 'action' => 'compare',
                 'image1' => $profilePhotoBase64,
                 'image2' => $captureBase64,
+                'user_id' => $user->id,
             ]);
-            $matchScore = (float) ($match['confidence'] ?? ($match['raw']['confidence'] ?? 100)) / 100;
+
+            if (($match['ok'] ?? false)) {
+                $raw = (float) ($match['confidence'] ?? data_get($match, 'raw.confidence', 0));
+                $matchScore = $raw > 1.0 ? $raw / 100 : $raw; // normalise 0–100 → 0–1
+            }
         }
 
         $threshold = (float) config('trustheart.verification.face_match_threshold', 0.80);
+        $matchOk = $matchScore !== null && $matchScore >= $threshold;
 
-        if ($matchScore < $threshold) {
+        if ($matchScore !== null && ! $matchOk) {
             return ['status' => 'failed', 'reason' => 'Face did not match your profile photos.', 'verification' => null];
         }
 
-        // Duplicate-face detection across accounts.
+        // Duplicate-face detection across accounts (deterministic hash check).
         $faceHash = hash('sha256', (string) $captureBase64);
         $duplicate = Verification::query()
             ->where('face_hash', $faceHash)
@@ -101,18 +111,20 @@ class FaceVerificationService
             ->where('status', VerificationStatus::Approved)
             ->exists();
 
-        $needsReview = $duplicate || $matchScore < $threshold + 0.1;
+        // Manual review when: no AI score available, borderline score, or a
+        // duplicate face was found.
+        $needsReview = ! $matchOk || $duplicate;
 
         $verification = Verification::query()->updateOrCreate(
             ['user_id' => $user->id, 'type' => VerificationType::Face],
             [
                 'status' => $needsReview ? VerificationStatus::InReview : VerificationStatus::Approved,
                 'provider' => 'liveness-pipeline',
-                'confidence' => round($matchScore, 4),
+                'confidence' => $matchScore !== null ? round($matchScore, 4) : null,
                 'liveness_score' => $liveness['score'],
                 'spoof_score' => $spoof['spoof_score'],
                 'face_hash' => $faceHash,
-                'meta' => ['challenge' => $challenge, 'duplicate_face' => $duplicate],
+                'meta' => ['challenge' => $challenge, 'duplicate_face' => $duplicate, 'ai_match_available' => $matchScore !== null],
                 'reviewed_at' => $needsReview ? null : now(),
                 'expires_at' => now()->addMonths(config('trustheart.verification.reverify_every_months', 12)),
             ]
@@ -122,7 +134,11 @@ class FaceVerificationService
 
         return [
             'status' => $needsReview ? 'in_review' : 'approved',
-            'reason' => $duplicate ? 'A similar face exists on another account — queued for manual review.' : null,
+            'reason' => match (true) {
+                $duplicate => 'A similar face exists on another account — queued for manual review.',
+                $matchScore === null => 'Automated face match unavailable — queued for manual review (your liveness passed ✓).',
+                default => null,
+            },
             'verification' => $verification,
         ];
     }

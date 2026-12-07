@@ -5,6 +5,7 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Message extends Model
 {
@@ -38,6 +39,7 @@ class Message extends Model
         'moderation_flags',
         'scam_flagged',
         'credits_used',
+        'ulid',
     ];
 
     protected function casts(): array
@@ -62,9 +64,22 @@ class Message extends Model
         return $this->belongsTo(Conversation::class);
     }
 
+    protected static function booted(): void
+    {
+        // F-CHAT2-005 — client-safe sortable message keys.
+        static::creating(function (Message $message) {
+            $message->ulid ??= (string) \Illuminate\Support\Str::ulid();
+        });
+    }
+
     public function sender(): BelongsTo
     {
         return $this->belongsTo(User::class, 'sender_id');
+    }
+
+    public function edits(): HasMany
+    {
+        return $this->hasMany(MessageEdit::class);
     }
 
     public function replyTo(): BelongsTo
