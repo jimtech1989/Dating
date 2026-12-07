@@ -10,7 +10,13 @@ import { fileURLToPath } from 'node:url';
 import parser from 'php-parser';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const root = resolve(__dirname, '..', 'trustheart_app');
+// Scan the app tree, the webroot (front controller + install-check), and the
+// repo-root deploy shim — every PHP file that ships must parse.
+const roots = [
+    resolve(__dirname, '..', 'trustheart_app'),
+    resolve(__dirname, '..', 'public_html'),
+];
+const standalone = [resolve(__dirname, '..', 'index.php')];
 
 const engine = new parser.Engine({
     parser: { php7: true, suppressErrors: false },
@@ -38,7 +44,15 @@ function walk(dir) {
     }
 }
 
-walk(root);
+for (const root of roots) walk(root);
+for (const file of standalone) {
+    checked++;
+    try {
+        engine.parseCode(readFileSync(file, 'utf8'), file);
+    } catch (e) {
+        errors.push({ file, message: e.message });
+    }
+}
 
 console.log(`Parsed ${checked} PHP files.`);
 if (errors.length === 0) {

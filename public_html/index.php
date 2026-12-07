@@ -53,10 +53,10 @@ if (file_exists($maintenance = TRUSTHEART_BASE_PATH.'/storage/framework/maintena
 // Composer autoloader (outside the webroot in split-install mode)
 // ---------------------------------------------------------------------------
 if (! file_exists($autoload = TRUSTHEART_BASE_PATH.'/vendor/autoload.php')) {
-    http_response_code(503);
-    header('Content-Type: text/plain; charset=UTF-8');
-    echo "LoveConnect is not fully installed yet.\n";
-    echo "Missing vendor/autoload.php — run `composer install` inside trustheart_app/.\n";
+    // Dependencies are not installed yet — render a self-diagnosing check page
+    // (plain PHP, no framework) so the layout/requirements can be verified
+    // before `composer install` has ever run. See docs/DEPLOYMENT_CPANEL.md.
+    require __DIR__.'/install-check.php';
     exit(1);
 }
 

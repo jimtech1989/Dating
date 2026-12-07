@@ -118,3 +118,37 @@ jobs:
           "
             exit "$code"
           fi
+
+  vendor-package:
+    name: Package deployable vendor/ (no SSH install)
+    runs-on: ubuntu-latest
+    needs: [platform-tests]
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: bcmath, curl, dom, exif, fileinfo, gd, intl, mbstring, openssl, pdo_sqlite, tokenizer, xml, xmlwriter, zip
+          tools: composer:v2
+          coverage: none
+      - name: Build production vendor/ (no dev packages)
+        working-directory: trustheart_app
+        run: composer install --no-dev --no-interaction --prefer-dist --no-progress --optimize-autoloader
+      - name: Strip development artifacts from vendor/
+        run: |
+          rm -rf trustheart_app/vendor/composer/installed.json.bak
+          cd trustheart_app && zip -qr ../vendor-no-dev.zip vendor
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: vendor-no-dev
+          path: vendor-no-dev.zip
+          retention-days: 30
+      - name: Publish rolling GitHub Release asset (vendor-latest)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view vendor-latest >/dev/null 2>&1 || gh release create vendor-latest --title "vendor-latest (production dependencies)" --notes "Ready-made trustheart_app/vendor/ for cPanel deployment (composer install --no-dev). Upload vendor-no-dev.zip into trustheart_app/ and extract. Regenerated on every green CI run." || true
+          gh release upload vendor-latest vendor-no-dev.zip --clobber

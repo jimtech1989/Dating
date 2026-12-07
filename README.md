@@ -94,6 +94,28 @@ npm install && npx tailwindcss -c tools/tailwind.config.js \
 
 Deployment to cPanel: **[docs/DEPLOYMENT_CPANEL.md](docs/DEPLOYMENT_CPANEL.md)**.
 
+## Part 18 — Pre-install check page + no-SSH vendor/ packaging ✅ (2026-12-07)
+
+After the 403 fix, the front controller correctly reached PHP but reported
+"Missing vendor/autoload.php" — the server has never run Composer, and Laravel
+(including the /install wizard) cannot boot without `vendor/`.
+
+- `public_html/install-check.php` — dependency-free, branded environment check
+  rendered automatically while `vendor/` is missing: PHP version, extensions,
+  both candidate app roots (split vs full install), `.env`, storage writability,
+  webroot entry files — with the exact paths it probed. It replaces the old
+  one-line 503 text and links straight to `/install` afterwards.
+- **CI now packages production dependencies**: new `vendor-package` job builds
+  `composer install --no-dev --optimize-autoloader`, zips `vendor/` and publishes
+  it as `vendor-no-dev.zip` — on every green run (Artifacts, 30-day retention)
+  and as a rolling **GitHub Release `vendor-latest`** asset. Hostinger users
+  with no SSH and no local PHP just download, upload into `trustheart_app/`
+  via File Manager, and extract.
+- `tools/lint-php.mjs` now also lints `public_html/` and the repo-root shim
+  (428 PHP files total) so the front controller and check page can never ship
+  with syntax errors.
+- `docs/DEPLOYMENT_CPANEL.md` §2 leads with the zip route.
+
 ## Part 17 — 403 root-cause fix: deploy paths, .htaccess & rewrites ✅ (2026-12-07)
 
 Audited every deploy-surface file (5 .htaccess layers, front controller,

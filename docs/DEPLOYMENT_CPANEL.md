@@ -25,13 +25,22 @@ cpanel-home/
 
 ## 2. Install dependencies (no SSH?)
 
+**Easiest — ready-made `vendor/` from this repository (no SSH, no local PHP):**
+download **`vendor-no-dev.zip`** from **GitHub → Releases → `vendor-latest`**
+(also attached to every green CI run under *Artifacts → vendor-no-dev*).
+In **cPanel → File Manager** open `trustheart_app/`, upload the zip, right-click
+→ **Extract**. Done — `trustheart_app/vendor/autoload.php` now exists.
+If anything is still missing, `public_html/install-check.php` renders a live
+environment check (it appears automatically while `vendor/` is absent).
+
 - **With Terminal (cPanel → Terminal):**
   ```bash
   cd ~/trustheart_app
   composer install --no-dev --optimize-autoloader
   ```
-- **Without SSH:** run `composer install` locally on your machine (PHP 8.2+),
-  then upload the generated `vendor/` folder into `trustheart_app/`.
+- **Without SSH and without the release zip:** run `composer install --no-dev`
+  locally on your machine (PHP 8.2+), then upload the generated `vendor/`
+  folder into `trustheart_app/`.
 
 ## 3. Permissions
 
