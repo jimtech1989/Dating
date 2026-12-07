@@ -30,22 +30,14 @@ return new class extends Migration
             $table->timestamps();
         });
 
-        Schema::create('gifts', function (Blueprint $table) {
-            $table->id();
-            $table->foreignId('sender_id')->constrained('users')->cascadeOnDelete();
-            $table->foreignId('recipient_id')->constrained('users')->cascadeOnDelete();
-            $table->string('gift_code', 64);
-            $table->string('gift_name');
-            $table->unsignedInteger('coin_cost')->default(0);
-            $table->string('message')->nullable();
-            $table->timestamps();
-        });
+        // gifts catalogue + gift sends live in 2024_03_03_000001_world_class_feature_tables
+        // (catalog: gifts, sends ledger: gift_sends) — removed a duplicate legacy
+        // "gifts" sends table here that collided with the catalogue schema.
     }
 
     public function down(): void
     {
         Schema::dropIfExists('likes');
         Schema::dropIfExists('boosts');
-        Schema::dropIfExists('gifts');
     }
 };
