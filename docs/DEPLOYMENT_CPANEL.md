@@ -65,6 +65,11 @@ environment check (it appears automatically while `vendor/` is unresolvable).
   locally on your machine (PHP 8.2+), then upload the generated `vendor/`
   folder into `trustheart_app/`.
 
+> **Autoloader note (Part 22):** the in-tree `trustheart_app/vendor/` shipped
+> in the repo is preferred; a vendor copy in `trustheart_shared/` is used only
+> as a fallback and is automatically re-pointed at the real app root at load
+> time (Composer resolves `App\` relative to the vendor parent directory).
+
 ## 3. Permissions
 
 ```bash

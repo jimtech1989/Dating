@@ -93,13 +93,17 @@ if (! function_exists('trustheart_shared_target')) {
 }
 
 if (! function_exists('trustheart_vendor_autoload')) {
-    /** Resolve vendor/autoload.php — shared (durable) first, in-tree second. */
+    /**
+     * Resolve vendor/autoload.php — prefer the in-tree vendor (shipped in the
+     * repo since Part 21; its classmap resolves App\ against the real app
+     * root), then the durable shared copy.
+     */
     function trustheart_vendor_autoload(): ?string
     {
         $shared = trustheart_shared_root();
         $candidates = array_filter([
-            $shared !== null ? $shared.'/vendor/autoload.php' : null,
             trustheart_deploy_base().'/vendor/autoload.php',
+            $shared !== null ? $shared.'/vendor/autoload.php' : null,
         ]);
 
         foreach ($candidates as $path) {
@@ -109,6 +113,76 @@ if (! function_exists('trustheart_vendor_autoload')) {
         }
 
         return null;
+    }
+}
+
+if (! function_exists('trustheart_repair_app_autoload')) {
+    /**
+     * Repair a vendor autoloader that lives OUTSIDE the app root (shared-dir
+     * fallback). Composer resolves the app's own namespaces (App\, Database\,
+     * Tests\) relative to the vendor dir's parent, so a tree at
+     * trustheart_shared/vendor looks for code at trustheart_shared/app/... —
+     * which does not exist (the real code is in trustheart_app/app/...).
+     * Re-point missing classmap/PSR-4 targets at the real app root. No-op for
+     * a normal in-tree vendor.
+     */
+    function trustheart_repair_app_autoload(object $loader, string $vendorAutoloadPath): void
+    {
+        $realBase = rtrim(trustheart_deploy_base(), '/');
+        $staleBase = rtrim(dirname(dirname($vendorAutoloadPath)), '/'); // parent of vendor/
+        if ($staleBase === $realBase) {
+            return;
+        }
+        $stalePrefix = $staleBase.'/';
+
+        if (method_exists($loader, 'getPrefixesPsr4') && method_exists($loader, 'addPsr4')) {
+            foreach ($loader->getPrefixesPsr4() as $prefix => $dirs) {
+                foreach ($dirs as $dir) {
+                    if (str_starts_with($dir, $stalePrefix)) {
+                        $fixed = $realBase.'/'.substr($dir, strlen($stalePrefix));
+                        if (is_dir($fixed)) {
+                            $loader->addPsr4($prefix, $fixed);
+                        }
+                    }
+                }
+            }
+        }
+
+        if (method_exists($loader, 'getClassMap') && method_exists($loader, 'addClassMap')) {
+            $fixes = [];
+            foreach ($loader->getClassMap() as $class => $path) {
+                if (! is_file($path) && str_starts_with($path, $stalePrefix)) {
+                    $fixed = $realBase.'/'.substr($path, strlen($stalePrefix));
+                    if (is_file($fixed)) {
+                        $fixes[$class] = $fixed;
+                    }
+                }
+            }
+            if ($fixes !== []) {
+                $loader->addClassMap($fixes);
+            }
+        }
+    }
+}
+
+if (! function_exists('trustheart_load_autoloader')) {
+    /**
+     * Require the best available vendor autoloader, repair it when it lives
+     * in the shared dir, and return the loaded path (null = none found).
+     */
+    function trustheart_load_autoloader(?string $fallback = null): ?string
+    {
+        $path = trustheart_vendor_autoload() ?? $fallback;
+        if ($path === null || ! is_file($path)) {
+            return null;
+        }
+
+        $loader = require_once $path;
+        if (is_object($loader)) {
+            trustheart_repair_app_autoload($loader, $path);
+        }
+
+        return $path;
     }
 }
 

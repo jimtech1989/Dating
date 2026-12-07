@@ -94,6 +94,22 @@ npm install && npx tailwindcss -c tools/tailwind.config.js \
 
 Deployment to cPanel: **[docs/DEPLOYMENT_CPANEL.md](docs/DEPLOYMENT_CPANEL.md)**.
 
+## Part 22 — Autoloader repair: shared vendor can now load the app ✅ (2026-12-07)
+
+Field-debugging via the new log-tail card found the true root of the masked
+boot error: Composer resolves the app's own namespaces (`App\`, `Database\`)
+relative to the **vendor dir's parent** — so the shared fallback at
+`trustheart_shared/vendor/` looked for code at `trustheart_shared/app/…`
+(nonexistent) and provider registration died. Fixes:
+
+- **In-tree `vendor/` is preferred** (it ships in the repo since Part 21 and
+  maps paths correctly); the shared copy is the fallback only.
+- A shared (or otherwise out-of-tree) autoloader is **repaired at load time**:
+  missing classmap entries and PSR-4 dirs are re-pointed to the real app root
+  via the Composer `ClassLoader` API — no generated files are patched.
+- `artisan` and the web front controller both go through
+  `trustheart_load_autoloader()` so every entry point gets the repair.
+
 ## Part 21 — Complete-app deploys (vendor ships in repo) + boot fixes ✅ (2026-12-07)
 
 "Add the vendor on the app — don't give a half-complete application": the CI

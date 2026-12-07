@@ -79,7 +79,7 @@ if (file_exists($maintenance = trustheart_storage_root().'/framework/maintenance
 }
 
 // ---------------------------------------------------------------------------
-// Composer autoloader (shared/durable first, in-tree second)
+// Composer autoloader (in-tree first — shipped in the repo — shared fallback)
 // ---------------------------------------------------------------------------
 $autoload = trustheart_vendor_autoload();
 
@@ -100,7 +100,7 @@ if ($autoload === null) {
     exit(1);
 }
 
-require $autoload;
+trustheart_load_autoloader();
 
 // ---------------------------------------------------------------------------
 // Bootstrap Laravel and handle the request
