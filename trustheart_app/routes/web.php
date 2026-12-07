@@ -83,6 +83,12 @@ Route::middleware(['installed', 'guest'])->group(function () {
 
     Route::get('/verify-email/{id}/{hash}', [App\Http\Controllers\Auth\OtpController::class, 'verifyEmail'])
         ->middleware(['signed'])->name('verification.verify');
+
+    // Staff console login (distinct path: /admin/login).
+    Route::prefix('admin')->name('admin.')->group(function () {
+        Route::get('/login', [App\Http\Controllers\Auth\AdminLoginController::class, 'create'])->name('login');
+        Route::post('/login', [App\Http\Controllers\Auth\AdminLoginController::class, 'store'])->middleware('throttle:login')->name('login.store');
+    });
 });
 
 // ---------------------------------------------------------------------------
@@ -169,7 +175,7 @@ Route::prefix('webhooks')->name('webhooks.')->group(function () {
 // ---------------------------------------------------------------------------
 // Admin console
 // ---------------------------------------------------------------------------
-Route::prefix('admin')->name('admin.')->middleware(['installed', 'auth', 'admin'])->group(function () {
+Route::prefix('admin')->name('admin.')->middleware(['installed', 'admin.access'])->group(function () {
     Route::get('/', [AdminDashboardController::class, 'index'])->name('dashboard');
     Route::get('/users', [AdminUsersController::class, 'index'])->name('users');
     Route::get('/users/{user}', [AdminUsersController::class, 'show'])->name('users.show');

@@ -94,6 +94,24 @@ npm install && npx tailwindcss -c tools/tailwind.config.js \
 
 Deployment to cPanel: **[docs/DEPLOYMENT_CPANEL.md](docs/DEPLOYMENT_CPANEL.md)**.
 
+## Part 26 — Fluid mobile UI + /admin/login + login-500 fix ✅ (2026-12-07)
+
+- **Login 500 fix:** failed logins recorded `login_history.user_id = NULL`
+  against a NOT NULL column — every wrong password crashed with an integrity
+  violation. The column is now nullable (migration, guarded for existing DBs).
+- **Mobile-first overhaul:** hamburger drawer nav (the old CSS just HID the
+  whole navigation below 900px), fluid clamp() typography for hero/brand,
+  16px inputs on phones (stops iOS zoom), 42–44px tap targets, wrapped
+  headers, condensed hero/footer on small screens — rebuilt
+  `public_html/css/app.css` via the Tailwind pipeline.
+- **Auth pages styled at last:** `.auth-wrap/.auth-card/.alert-*` were used by
+  the login/register/admin views but never defined in the stylesheet; they now
+  have a proper card design with fluid padding.
+- **`/admin/login`:** dedicated staff console sign-in (role-checked, rejects
+  non-staff with a friendly error), admin guests land there instead of the
+  member login, and the console is gated by `admin.access` (role + 2FA
+  enrolment rules preserved).
+
 ## Part 25 — CI parity: tests run on MariaDB like production ✅ (2026-12-07)
 
 The catalog seeder parsed `credits-100` as `-100` (substr off-by-one) — and CI

@@ -50,6 +50,7 @@ $app = Application::configure(basePath: dirname(__DIR__))
 
         $middleware->alias([
             'installed' => EnsureInstalled::class,
+            'admin.access' => \App\Http\Middleware\AdminAccess::class,
             'admin' => EnsureUserIsAdmin::class,
             '2fa.confirm' => EnsureTwoFactorPassed::class,
             'sensitive' => \Illuminate\Routing\Middleware\ThrottleRequests::class.':sensitive',

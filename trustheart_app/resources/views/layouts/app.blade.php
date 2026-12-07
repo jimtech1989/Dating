@@ -45,6 +45,13 @@
             <a href="{{ route('contact') }}" class="nav-link">Contact Us</a>
         </nav>
 
+        <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"
+                onclick="var n=this.previousElementSibling;var open=n.classList.toggle('open');this.setAttribute('aria-expanded',open?'true':'false');">
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+        </button>
+
         <div class="header-actions">
             @auth
                 <a href="{{ route('discover') }}" class="btn btn-outline-red btn-sm">Dashboard</a>
