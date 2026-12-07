@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
@@ -9,6 +10,8 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 /** Community event (F-WC3): publish → RSVP → check-in lifecycle. */
 class Event extends Model
 {
+    use HasFactory;
+
     protected $fillable = [
         'tenant_id', 'host_id', 'title', 'description', 'type', 'category',
         'venue', 'city', 'country', 'lat', 'lng', 'starts_at', 'ends_at',

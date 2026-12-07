@@ -51,4 +51,11 @@ class UserFactory extends Factory
             'banned_at' => now(),
         ]);
     }
+
+    public function shadowBanned(): static
+    {
+        return $this->state(fn (array $attributes) => [
+            'shadow_banned_at' => now(),
+        ]);
+    }
 }

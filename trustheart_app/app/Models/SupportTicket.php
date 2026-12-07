@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
@@ -9,6 +10,8 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 /** Support ticket (F-WC27) with SLA timers and message thread. */
 class SupportTicket extends Model
 {
+    use HasFactory;
+
     protected $fillable = [
         'user_id', 'subject', 'category', 'priority', 'status',
         'first_response_at', 'resolved_at',

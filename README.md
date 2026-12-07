@@ -94,6 +94,13 @@ npm install && npx tailwindcss -c tools/tailwind.config.js \
 
 Deployment to cPanel: **[docs/DEPLOYMENT_CPANEL.md](docs/DEPLOYMENT_CPANEL.md)**.
 
+## Part 15 — Mira Test Fixtures (deterministic Pest data)
+
+- **`tests/Fixtures/MiraFixtureSet.php`** — one-call deterministic fixture ecosystem (`MiraFixtureSet::install(): MiraFixtureBag`): 8 fixed personas on the reserved `mira.test` domain (alice verified subscriber, bob matched + wallet holder, carol unverified/sparse, david banned, erin shadow-banned, farida support tickets, grace verification + appeal, host event owner) + package, purchase→transaction→subscription chain, mutual match, conversation with a flagged scam message, verification ×3, appeals ×2, support tickets (one SLA-breaching), event + RSVP, wallet + ledger, gift + send, loyalty ledger, moderation case, story.
+- **`tests/Fixtures/MiraFixtureBag.php`** — typed references to every fixture entity for assertions.
+- **Factories + states**: new `ProfileFactory` (complete/sparse/hidden), `MessageFactory` (unread/flagged/paid), `LikeFactory` (super/matched), `PurchaseFactory`, `TransactionFactory` (pending/failed/refunded/mpesa), `SubscriptionFactory` (trial/expiring/cancelled/pastDue), `VerificationFactory` (pending/rejected), `AppealFactory` (resolved/denied), `SupportTicketFactory` (resolved/breachingSla), `EventFactory` (published/online/full); `UserFactory` + `shadowBanned()`; `HasFactory` added to SupportTicket + Event.
+- **`tests/Feature/MiraFixturesTest.php`** — 16 Pest specs covering fixture invariants: deterministic identities, ban/shadow-ban/verification states, mutual match + conversation, F-CHAT5 never-delete guard, purchase→transaction→subscription chain with idempotency keys, SLA-breach detection, wallet ledger sums to balance, gift idempotent reference, event capacity enforcement, moderation case linkage, loyalty balance, factory states, deterministic profile-strength scoring.
+
 ## Part 14 — +1,000 Features & F-WC Completion in Code
 
 - **FEATURES.md: 17,193 items** — 1,000 more all-new (F-WC51…F-WC60): Wellness & Self-Care, Relationship Health (Couples), Family & Cultural Mediation, Accessibility-First Modes, Mobile Money & Emerging-Market Depth, Telco/ISP Partnerships, Campus & Community Programmes, Professional & Career Mode, Faith & Values Matching, Life-Stage & Inclusive Matching.
