@@ -151,28 +151,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Reveal configuration key names (values never printed)
-        env:
-          VARS_JSON: ${{ toJSON(vars) }}
-          SECRETS_JSON: ${{ toJSON(secrets) }}
-        run: |
-          python3 - <<'PY' > /tmp/cfg.txt
-          import json, os
-          for label, raw in (("VARS", os.environ.get("VARS_JSON") or "{}"),
-                             ("SECRETS", os.environ.get("SECRETS_JSON") or "{}")):
-              try:
-                  keys = sorted(json.loads(raw).keys())
-              except Exception:
-                  keys = ["<parse-error>"]
-              print(f"{label} keys: {', '.join(keys) if keys else '(none)'}")
-          PY
-          cat /tmp/cfg.txt
-          python3 - <<'PY'
-          txt = open('/tmp/cfg.txt', errors='replace').read().replace('\n', '%0A')
-          print(f'::notice::CFG_OUTPUT%0A{txt}')
-          PY
-
-      - name: Resolve credentials (accept common naming variants) and mask them
+      - name: Resolve credentials (presence check, common naming variants, masked)
         env:
           H1: ${{ vars.FTP_HOST || secrets.FTP_HOST }}
           H2: ${{ vars.FTP_SERVER || secrets.FTP_SERVER }}
@@ -190,6 +169,14 @@ jobs:
         run: |
           for v in "$H1" "$H2" "$H3" "$H4" "$U1" "$U2" "$U3" "$U4" "$P1" "$P2" "$P3" "$PORT" "$ROOT"; do
             [ -n "$v" ] && echo "::add-mask::$v"
+          done
+          # Presence-only report — values are masked and never printed.
+          for pair in "FTP_HOST=$H1" "FTP_SERVER=$H2" "FTP_ADDRESS=$H3" "HOSTINGER_FTP_HOST=$H4" \
+                      "FTP_USER=$U1" "FTP_USERNAME=$U2" "FTP_LOGIN=$U3" "HOSTINGER_FTP_USER=$U4" \
+                      "FTP_PASSWORD=$P1" "FTP_PASS=$P2" "HOSTINGER_FTP_PASSWORD=$P3" \
+                      "FTP_PORT=$PORT" "FTP_ROOT=$ROOT"; do
+            k="${pair%%=*}"
+            if [ -n "${pair#*=}" ]; then echo "::notice::$k is SET"; else echo "::notice::$k is (not set)"; fi
           done
           {
             echo "FTP_HOST=${H1:-${H2:-${H3:-$H4}}}"
