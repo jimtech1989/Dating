@@ -2,37 +2,21 @@
 
 namespace App\Models;
 
-use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 
+/** Virtual gift catalogue item (F-WC9): upload-only art, credit-priced. */
 class Gift extends Model
 {
-    use HasFactory;
-
-    protected $fillable = [
-        'sender_id',
-        'recipient_id',
-        'gift_code',
-        'gift_name',
-        'coin_cost',
-        'message',
-    ];
+    protected $fillable = ['tenant_id', 'name', 'category', 'price_credits', 'media_id', 'active'];
 
     protected function casts(): array
     {
-        return [
-            'coin_cost' => 'integer',
-        ];
+        return ['price_credits' => 'integer', 'active' => 'boolean'];
     }
 
-    public function sender(): BelongsTo
+    public function sends(): HasMany
     {
-        return $this->belongsTo(User::class, 'sender_id');
-    }
-
-    public function recipient(): BelongsTo
-    {
-        return $this->belongsTo(User::class, 'recipient_id');
+        return $this->hasMany(GiftSend::class);
     }
 }

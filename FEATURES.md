@@ -229,8 +229,18 @@
 - `F-WC48` — Gamified Onboarding & Profile Strength (100 items)
 - `F-WC49` — Matching Ops & Bias Testing (100 items)
 - `F-WC50` — Trust & Safety Intelligence (100 items)
+- `F-WC51` — Wellness & Self-Care for Daters (100 items)
+- `F-WC52` — Relationship Health Tools (Couples) (100 items)
+- `F-WC53` — Family & Cultural Mediation (100 items)
+- `F-WC54` — Accessibility-First Modes (100 items)
+- `F-WC55` — Mobile Money & Emerging-Market Depth (100 items)
+- `F-WC56` — Telco, ISP & Channel Partnerships (100 items)
+- `F-WC57` — Campus & Community Programmes (100 items)
+- `F-WC58` — Professional & Career Mode (100 items)
+- `F-WC59` — Faith & Values Matching Depth (100 items)
+- `F-WC60` — Life-Stage & Inclusive Matching (100 items)
 
-**Total: 16193 testable features.**
+**Total: 17193 testable features.**
 
 ## F-INS — Installer Wizard
 
@@ -17096,4 +17106,1034 @@
 - [ ] **F-WC50-098** — T&S chart-honesty rules — acceptance: trust & safety intelligence programme produces actionable, ethical insight
 - [ ] **F-WC50-099** — T&S research-ethics board register — acceptance: trust & safety intelligence programme produces actionable, ethical insight
 - [ ] **F-WC50-100** — T&S annual report distribution plan — acceptance: trust & safety intelligence programme produces actionable, ethical insight
+
+## F-WC51 — Wellness & Self-Care for Daters
+
+- [ ] **F-WC51-001** — Dating-burnout self-assessment quiz — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-002** — Burnout score trend tracking (own) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-003** — Break-mode activation (pause discovery) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-004** — Break-mode scheduled return date — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-005** — Break-mode transparency to matches (opt-in note) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-006** — Mindfulness minute (guided breathing widget) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-007** — Breathing-exercise accessibility (reduced motion) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-008** — Daily intention setting (dating goals) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-009** — Intention reflection prompts (evening) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-010** — Gratitude journal (private) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-011** — Journal entry moods tagging — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-012** — Journal mood trend visualisation — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-013** — Journal export (own data) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-014** — Journal encryption at rest — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-015** — Journal retention/deletion controls — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-016** — Rejection-resilience micro-course — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-017** — Ghosting-coping guide (editorial) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-018** — Attachment-anxiety education series — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-019** — Avoidant-pattern education series — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-020** — Secure-attachment practices checklist — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-021** — Self-esteem affirmations library — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-022** — Affirmation push cadence (opt-in, gentle) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-023** — Screen-time awareness dashboard (own usage) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-024** — Healthy-usage nudges (no shaming copy) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-025** — Night-time wind-down reminder (opt-in) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-026** — Quiet-evening mode (auto-DND) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-027** — Stress-check-in (daily micro-survey) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-028** — Stress trend insights (own) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-029** — Coping-strategy library (curated) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-030** — Grounding-exercise library (5-4-3-2-1) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-031** — Sleep-hygiene tips (dating-related) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-032** — Nutrition/mood connection notes (general, non-medical) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-033** — Movement prompts (walk-and-talk date ideas link) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-034** — Outdoor-activity date tie-in (F-WC8) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-035** — Nature-therapy date collection — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-036** — Pet-companionship wellbeing note — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-037** — Loneliness-check-in prompt (careful copy) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-038** — Loneliness resource links (per market) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-039** — Professional-help signposting (always present) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-040** — Therapy-affordability resources (per market) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-041** — Crisis-resources persistent footer link — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-042** — Wellness content review cadence (clinical advisor) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-043** — Wellness claims policy (no medical claims) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-044** — Wellness copy sensitivity review — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-045** — Wellness localisation (EN/SW/AR) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-046** — RTL wellness UI — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-047** — Screen-reader wellness widgets — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-048** — Keyboard journal flow — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-049** — High-contrast mood visuals — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-050** — Wellness data privacy (never shared to matches) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-051** — Wellness data export (own) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-052** — GDPR wellness-data deletion — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-053** — Wellness opt-out toggle — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-054** — Wellness notification preferences — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-055** — Wellness quiet-hours respect — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-056** — Wellness feature flag per tenant — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-057** — Wellness per-tenant content packs — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-058** — Wellness programme advisor (licensed clinician) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-059** — Wellness content evidence-citations (links) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-060** — Wellness research cadence (literature) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-061** — Wellness A/B test harness (copy tone) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-062** — Wellness engagement analytics (aggregate) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-063** — Wellness effectiveness survey cadence — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-064** — Wellness safety review (triggering content) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-065** — Trauma-informed copy review (wellness) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-066** — Under-18 wellness restrictions — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-067** — Wellness crisis-escalation protocol — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-068** — Wellness moderator guidance (posts referencing self-harm) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-069** — Wellness partner integrations (meditation apps links) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-070** — Partner-offer transparency (disclosed) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-071** — Wellness PWA offline journal — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-072** — Wellness push cadence caps — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-073** — Wellness email digest (opt-in) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-074** — Wellness API endpoints (own data only) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-075** — Wellness SLO: journal save < 500ms — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-076** — Wellness load test (journal writes) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-077** — Wellness DR: journal backup (encrypted) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-078** — Wellness incident runbook (crisis reports) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-079** — Wellness KPI dashboard (aggregate) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-080** — Annual wellness programme review — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-081** — Wellness governance owner — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-082** — Wellness compliance calendar — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-083** — Wellness postmortem template — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-084** — Wellness alert-quality review — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-085** — Wellness pipeline monitoring — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-086** — Wellness budget planning — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-087** — Wellness doc freshness audit — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-088** — Wellness ethics review cadence — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-089** — Wellness accessibility re-audit — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-090** — Wellness UX research cadence — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-091** — Wellness copy refresh cadence — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-092** — Wellness innovation watch (digital wellbeing) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-093** — Wellness template library (prompts) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-094** — Wellness metric definitions registry — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-095** — Wellness stakeholder readout cadence — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-096** — Wellness change-control (content edits) — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-097** — Wellness emergency-runbook index — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-098** — Wellness template change-control — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-099** — Wellness crisis-content review board — acceptance: wellness features support members without replacing professional care
+- [ ] **F-WC51-100** — Wellness partner-terms register — acceptance: wellness features support members without replacing professional care
+
+## F-WC52 — Relationship Health Tools (Couples)
+
+- [ ] **F-WC52-001** — Couple-space creation (both opt-in) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-002** — Couple-space invitation flow — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-003** — Couple-space acceptance/decline — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-004** — Shared relationship timeline — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-005** — Shared milestone tracker (dates, trips) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-006** — Weekly couple check-in (2 questions) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-007** — Check-in mood comparison view — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-008** — Check-in streak (honest, gentle) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-009** — Relationship satisfaction trend (self-reported) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-010** — Conversation-starter decks for couples — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-011** — Deep-question deck (36 questions) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-012** — Gratitude exchange (send thanks) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-013** — Appreciation streak — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-014** — Conflict-resolution guide (step-by-step) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-015** — Repair-conversation template — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-016** — Fair-fight rules card (ground rules) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-017** — Time-out protocol tool (pause + resume) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-018** — Cool-down timer with reflection prompt — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-019** — Needs-expressiveness worksheet — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-020** — Love-language refresher quiz (couples) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-021** — Shared-goal setting (moving in, travel) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-022** — Goal progress tracker (shared) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-023** — Shared calendar (dates, anniversaries) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-024** — Anniversary reminders (both, opt-in) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-025** — Gift-exchange history (F-WC9 link) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-026** — Shared bucket-list board — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-027** — Shared playlist link board — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-028** — Shared photo album (mutual consent) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-029** — Album consent management (either revokes) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-030** — Shared notes (groceries, plans) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-031** — Decision-making helper (pros/cons board) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-032** — Money-conversation guide (non-judgemental) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-033** — Family-planning conversation guide — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-034** — Parenting-values discussion prompts — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-035** — Faith-practice alignment discussion prompts — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-036** — In-law boundary guide — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-037** — Long-distance relationship toolkit — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-038** — LDR visit-planning board — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-039** — LDR communication-agreement template — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-040** — LDR time-zone planner — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-041** — Reunion-planning checklist — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-042** — Couples-counselling referral flow (F-WC14) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-043** — Couples-course enrolment (shared progress) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-044** — Therapy-attendance tracker (self-reported, private) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-045** — Relationship-health score (transparent, self-data) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-046** — Health-score factor breakdown — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-047** — Gentle insight prompts (no scoring pressure) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-048** — No-judgement copy policy (couples tools) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-049** — Privacy: couples data never used for ads — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-050** — Couples-data export (both partners) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-051** — Couples-data deletion (either partner triggers review) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-052** — Break-up flow (graceful space closure) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-053** — Break-up resource links (supportive) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-054** — Post-break-up data handling policy — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-055** — Mutual-consent for all shared features — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-056** — Single-sided-consent safeguards (no forced sharing) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-057** — Under-18 couples tools prohibition — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-058** — Safety: abuse-signature resources (always linked) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-059** — Safety: coercive-control awareness content — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-060** — Safety: exit-safety guide (discreet) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-061** — Couples tools localisation (EN/SW/AR) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-062** — RTL couples UI — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-063** — Screen-reader couples flows — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-064** — Keyboard shared-board navigation — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-065** — High-contrast shared timelines — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-066** — Couples PWA offline shared notes — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-067** — Couples push cadence caps — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-068** — Couples notification preferences — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-069** — Couples feature flag per tenant — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-070** — Per-tenant couples content packs — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-071** — Couples programme clinical advisor — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-072** — Couples content evidence citations — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-073** — Couples research cadence — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-074** — Couples A/B test harness (check-in wording) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-075** — Couples engagement analytics (aggregate) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-076** — Couples effectiveness survey cadence — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-077** — Couples safety review cadence — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-078** — Couples copy sensitivity review — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-079** — Couples API endpoints (auth-gated, both-consent) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-080** — Couples SLO: shared-board sync < 1s — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-081** — Couples load test (shared writes) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-082** — Couples DR: shared-data backup — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-083** — Couples incident runbook — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-084** — Couples KPI dashboard (aggregate) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-085** — Annual couples programme review — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-086** — Couples governance owner — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-087** — Couples compliance calendar — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-088** — Couples postmortem template — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-089** — Couples alert-quality review — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-090** — Couples pipeline monitoring — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-091** — Couples budget planning — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-092** — Couples doc freshness audit — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-093** — Couples ethics review cadence — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-094** — Couples accessibility re-audit — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-095** — Couples UX research cadence — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-096** — Couples copy refresh cadence — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-097** — Couples change-control (tool edits) — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-098** — Couples emergency-runbook index — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-099** — Couples metric definitions registry — acceptance: couple tools support healthy relationships with consent from both partners
+- [ ] **F-WC52-100** — Couples stakeholder readout cadence — acceptance: couple tools support healthy relationships with consent from both partners
+
+## F-WC53 — Family & Cultural Mediation
+
+- [ ] **F-WC53-001** — Family-introduction feature (member-initiated only) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-002** — Guardian-chaperone mode (opt-in, per market) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-003** — Chaperone account type (limited view) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-004** — Chaperone consent-management (member revokes anytime) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-005** — Family-approval status field (self-reported) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-006** — Family-values profile section — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-007** — Family-expectations questionnaire — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-008** — Match family-compatibility note (values aligned) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-009** — Cultural-match preference filters — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-010** — Ethnicity/tribe preference (optional, respectful framing) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-011** — Language-preference family filter — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-012** — Diaspora-matchmaking mode (home + abroad) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-013** — Home-country vs abroad preference fields — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-014** — Relocation-family-consultation prompts — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-015** — Arranged-introduction flow (families connect first) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-016** — Family profile cards (opt-in, curated) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-017** — Family-meeting scheduler — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-018** — Family-meeting etiquette guides (per culture) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-019** — Dowry/mahr conversation guidance (sensitive, policy-bound) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-020** — Cultural-prohibition policy (no coercion features) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-021** — Autonomy-guardrail audit (anti-pressure design) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-022** — Elder-respect UX conventions (markets) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-023** — Senior-family-member accessibility (large text) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-024** — Family-invite link (limited, expiring) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-025** — Family-privacy scope (minimal data shared) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-026** — Family-member data deletion flow — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-027** — Cultural-mediation resource library — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-028** — Interfaith-relationship guide — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-029** — Interfaith conversation prompts — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-030** — Interethnic-relationship guide — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-031** — Caste-sensitive policy review (per market) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-032** — Tribal-sensitivity review (Kenya markets) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-033** — Arab-family customs guide (Gulf) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-034** — Swahili-coast wedding customs guide — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-035** — Nigerian-introduction customs guide — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-036** — South-Asian-family customs guide (diaspora) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-037** — Caribbean-diaspora customs guide — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-038** — Faith-leader partnership programme — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-039** — Faith-leader solemnisation resources — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-040** — Pre-marital counselling referrals (F-WC14) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-041** — Family-counselling referrals — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-042** — Mediation-service partner directory (per market) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-043** — Mediation booking flow — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-044** — Mediation confidentiality policy — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-045** — Family-conflict safety resources — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-046** — Forced-marriage concern protocol (safety) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-047** — Forced-marriage helplines (per market) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-048** — Honour-based-abuse resources (per market) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-049** — Under-18 family features prohibition — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-050** — Age-gap cultural review (copy sensitivity) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-051** — Family-mediation content clinical review — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-052** — Cultural-content review board (per market) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-053** — Cultural feature consent re-affirmation — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-054** — Family-feature localisation (EN/SW/AR) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-055** — RTL family flows — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-056** — Screen-reader family features — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-057** — Keyboard family-board navigation — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-058** — High-contrast family cards — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-059** — Family-feature privacy audit — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-060** — Family-data export (own participation) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-061** — GDPR family-data handling — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-062** — Family-feature opt-out toggle — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-063** — Family-feature notification preferences — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-064** — Family-feature quiet-hours respect — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-065** — Family-feature flag per tenant — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-066** — Per-tenant cultural packs — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-067** — Market-entry cultural checklist — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-068** — Cultural-harm reporting flow — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-069** — Cultural-harm review cadence — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-070** — Cultural research cadence (anthropological review) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-071** — Cultural A/B test harness (copy) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-072** — Cultural engagement analytics (aggregate) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-073** — Cultural effectiveness survey cadence — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-074** — Family-feature safety review cadence — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-075** — Family-feature copy sensitivity review — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-076** — Family-feature API endpoints (consent-gated) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-077** — Family-feature SLO: invite delivery < 1min — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-078** — Family-feature load test — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-079** — Family-feature DR plan — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-080** — Family-feature incident runbook — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-081** — Family-feature KPI dashboard — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-082** — Annual family programme review — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-083** — Family-feature governance owner — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-084** — Family-feature compliance calendar — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-085** — Family-feature postmortem template — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-086** — Family-feature alert-quality review — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-087** — Family-feature pipeline monitoring — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-088** — Family-feature budget planning — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-089** — Family-feature doc freshness audit — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-090** — Family-feature ethics review cadence — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-091** — Family-feature accessibility re-audit — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-092** — Family-feature UX research cadence — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-093** — Family-feature copy refresh cadence — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-094** — Family-feature innovation watch — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-095** — Family-feature change-control (cultural packs) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-096** — Family-feature emergency-runbook index — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-097** — Family-feature metric definitions registry — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-098** — Family-feature stakeholder readout cadence — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-099** — Family-feature template library (guides) — acceptance: family-involvement flows respect member autonomy and cultural norms
+- [ ] **F-WC53-100** — Family-feature partner-terms register — acceptance: family-involvement flows respect member autonomy and cultural norms
+
+## F-WC54 — Accessibility-First Modes
+
+- [ ] **F-WC54-001** — Senior mode (simplified UI, larger targets) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-002** — Senior mode onboarding (guided, patient) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-003** — Low-literacy mode (icon-led UI) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-004** — Voice-first navigation mode — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-005** — Voice-command grammar (search, message) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-006** — Voice dictation for messages — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-007** — Voice dictation for profile bio — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-008** — Voice profile summaries (screen-reader friendly) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-009** — Audio-cue navigation (optional sounds) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-010** — Haptic-cue navigation (optional) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-011** — Single-switch access compatibility note — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-012** — Eye-tracking compatibility testing — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-013** — Keyboard-only complete-journey mode — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-014** — Focus-highlight enhancement mode — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-015** — Large-text mode (up to 200%) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-016** — Extra-large touch-target mode — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-017** — High-contrast palette options (3 themes) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-018** — Colour-blind safe palette (all charts) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-019** — Reduced-motion global switch — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-020** — Animation-off mode — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-021** — Flash-reduction safeguards — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-022** — Reading-guidance overlays (highlight text) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-023** — Dyslexia-friendly font option (OpenDyslexic-style) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-024** — Line-spacing/letter-spacing controls — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-025** — Justified-text disable (dyslexia guidance) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-026** — Plain-language mode (simplified copy) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-027** — Easy-read content variants (core journeys) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-028** — Symbol-supported communication cards (AAC) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-029** — AAC card library (date planning) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-030** — Translation-to-sign-language video links (per market) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-031** — Sign-language interpreter booking (events) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-032** — Caption-quality standards (all media) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-033** — Live-captioning integration point (calls) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-034** — Transcript-first media policy — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-035** — Screen-reader verbosity preferences — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-036** — Screen-reader landmark shortcuts doc — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-037** — VoiceOver gesture cheat-sheet — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-038** — TalkBack gesture cheat-sheet — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-039** — NVDA shortcut cheat-sheet — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-040** — Assistive-tech compatibility matrix (maintained) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-041** — AT regression-test cadence — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-042** — AT bug SLA (critical=48h) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-043** — Disability-community beta panel — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-044** — Disability-community office hours — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-045** — Accessibility-first design review (new features) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-046** — Inclusive-design principles doc — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-047** — Cognitive-accessibility checklist — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-048** — Memory-support features (context reminders) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-049** — Task-resumption prompts (after interruption) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-050** — Error-prevention (confirm destructive actions) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-051** — Forgiving-input (formatting tolerance) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-052** — Timeout-extension controls (universal) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-053** — Session-restore across devices — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-054** — Offline-compatibility for core journeys — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-055** — Low-bandwidth mode (text-first) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-056** — Data-cost indicator (per feature) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-057** — Device-lab testing (low-end Android) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-058** — Feature-phone fallback flows (USSD hooks) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-059** — Accessibility mode preferences sync (cross-device) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-060** — Accessibility onboarding tour — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-061** — Accessibility preference centre (unified) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-062** — Caregiver-assist mode (shared control, consented) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-063** — Caregiver data-scope limitation — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-064** — Under-18 accessibility safeguards — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-065** — Accessibility safety features parity (SOS etc.) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-066** — Accessibility mode localisation (EN/SW/AR) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-067** — RTL alternative modes — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-068** — Screen-reader alternative-mode audit — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-069** — Keyboard alternative-mode audit — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-070** — High-contrast alternative-mode audit — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-071** — Accessibility-first PWA behaviour — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-072** — Accessibility-first push alternatives — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-073** — Accessibility-first API endpoints (assist mode) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-074** — Accessibility-first SLO: mode switch < 500ms — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-075** — Accessibility-first load test (AT agents) — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-076** — Accessibility-first DR plan — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-077** — Accessibility-first incident runbook — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-078** — Accessibility-first KPI dashboard — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-079** — Annual accessibility-first review — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-080** — Accessibility-first governance owner — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-081** — Accessibility-first compliance calendar — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-082** — Accessibility-first postmortem template — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-083** — Accessibility-first alert-quality review — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-084** — Accessibility-first pipeline monitoring — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-085** — Accessibility-first budget planning — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-086** — Accessibility-first doc freshness audit — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-087** — Accessibility-first ethics review cadence — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-088** — Accessibility-first research cadence — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-089** — Accessibility-first innovation watch — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-090** — Accessibility-first template library — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-091** — Accessibility-first metric registry — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-092** — Accessibility-first stakeholder readout — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-093** — Accessibility-first change-control — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-094** — Accessibility-first emergency-runbook index — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-095** — Accessibility-first AT-matrix maintenance — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-096** — Accessibility-first partner-terms register — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-097** — Accessibility-first mode-parity tests — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-098** — Accessibility-first QA sign-off workflow — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-099** — Accessibility-first user-panel compensation policy — acceptance: alternative interaction modes work fully with assistive technology
+- [ ] **F-WC54-100** — Accessibility-first mode default review — acceptance: alternative interaction modes work fully with assistive technology
+
+## F-WC55 — Mobile Money & Emerging-Market Depth
+
+- [ ] **F-WC55-001** — M-Pesa STK push checkout deepening — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-002** — M-Pesa till/paybill per tenant config — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-003** — M-Pesa transaction-status polling — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-004** — M-Pesa reversal workflow (failed payments) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-005** — M-Pesa statement reconciliation (daily) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-006** — M-Pesa cost-per-transaction reporting — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-007** — MTN Mobile Money integration point — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-008** — Airtel Money integration point — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-009** — Orange Money integration point — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-010** — Vodafone Cash integration point (Ghana) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-011** — EcoCash integration point (Zimbabwe) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-012** — Tigo Pesa integration point — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-013** — Halopesa integration point (Somaliland) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-014** — Agent-cash-in guidance (nearest agent links) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-015** — Cash-in error-code glossary (per provider) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-016** — USSD menu design (balance, buy pass) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-017** — USSD session management — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-018** — USSD localisation (EN/SW) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-019** — USSD accessibility (feature phones) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-020** — USSD rate limiting (anti-fraud) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-021** — SMS-command purchases (BUY PASS) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-022** — SMS command parsing security — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-023** — SMS command confirmation flow — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-024** — Airtime-billing integration point (carrier) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-025** — Carrier-billing compliance notes — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-026** — Zero-rating partnership framework (telcos) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-027** — Zero-rated domain configuration — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-028** — Zero-rating legal review (net-neutrality notes) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-029** — Data-bundle partnership offers (disclosed) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-030** — Bundle redemption flow — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-031** — Bundle terms display (transparent) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-032** — Offline-first PWA (low-connectivity) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-033** — Offline message queue + sync — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-034** — Offline profile viewing cache — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-035** — Sync-conflict resolution policy — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-036** — Data-saver image quality tiers — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-037** — Data-saver auto-enable (metered networks) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-038** — Data-usage dashboard (own usage) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-039** — Data-cost warnings before heavy actions — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-040** — Lite-app strategy note (Android Go) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-041** — Low-RAM device optimisation — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-042** — Slow-network progressive loading — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-043** — 2G fallback UX standards — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-044** — Network-type detection (graceful degradation) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-045** — Payment-retry on flaky networks (idempotent) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-046** — Payment resumability (pending → poll) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-047** — Mobile-money fraud patterns (SIM-swap tie-in) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-048** — Agent-float-fraud awareness (education) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-049** — Social-engineering scam education (per market) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-050** — Scam-vocabulary localised blocklists — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-051** — Market-specific payment regulations doc — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-052** — Kenya CBK compliance notes — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-053** — Nigeria CBN compliance notes — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-054** — Ghana BoG compliance notes — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-055** — SA Reserve Bank compliance notes — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-056** — Tax-withholding on mobile money (per market) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-057** — Transaction-limit compliance (per provider) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-058** — KYC-tier awareness (provider tiers) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-059** — Financial-inclusion metrics (aggregate) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-060** — Under-banked onboarding flow — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-061** — Cash-based member guidance (agent flow) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-062** — Currency-display localisation (UGX, TZS, RWF…) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-063** — Round-number pricing conventions (per market) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-064** — Pricing-psychology honesty review — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-065** — Promo-code entry via USSD — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-066** — Referral via USSD (codes) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-067** — Balance inquiry via USSD — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-068** — Mini-statement via USSD — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-069** — Support via USSD callback request — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-070** — Emergency balance-advance policy (transparent, optional partner) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-071** — Mobile-money support macros — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-072** — Mobile-money dispute workflow — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-073** — Mobile-money chargeback equivalents (reversals) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-074** — Mobile-money reconciliation dashboard — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-075** — Mobile-money ops runbook (per provider) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-076** — Mobile-money incident runbook — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-077** — Mobile-money DR plan (provider outage) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-078** — Mobile-money SLO: STK push < 5s — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-079** — Mobile-money load test (salary-week spikes) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-080** — Mobile-money feature flag per tenant — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-081** — Per-tenant payment-rail configuration — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-082** — Mobile-money KPI dashboard — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-083** — Annual mobile-money programme review — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-084** — Mobile-money governance owner — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-085** — Mobile-money compliance calendar — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-086** — Mobile-money postmortem template — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-087** — Mobile-money alert-quality review — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-088** — Mobile-money pipeline monitoring — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-089** — Mobile-money budget planning — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-090** — Mobile-money doc freshness audit — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-091** — Mobile-money innovation watch (CBDC, open rails) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-092** — Mobile-money change-control (rail edits) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-093** — Mobile-money emergency-runbook index — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-094** — Mobile-money metric definitions registry — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-095** — Mobile-money stakeholder readout cadence — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-096** — Mobile-money template library (USSD/SMS copy) — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-097** — Mobile-money partner-terms register — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-098** — Mobile-money regulator-liaison calendar — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-099** — Mobile-money user-education programme — acceptance: mobile-money and low-connectivity flows are complete per market
+- [ ] **F-WC55-100** — Mobile-money accessibility (USSD voice IVR) — acceptance: mobile-money and low-connectivity flows are complete per market
+
+## F-WC56 — Telco, ISP & Channel Partnerships
+
+- [ ] **F-WC56-001** — Telco partnership framework (per market) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-002** — Co-branded landing pages (per partner) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-003** — Co-branded onboarding flows (white-label skins) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-004** — Carrier-billing offer integration point — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-005** — Bundle-inclusion deals (voice+data+dating) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-006** — Partner offer eligibility rules — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-007** — Partner offer redemption flow — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-008** — Partner attribution tracking (codes, links) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-009** — Partner revenue-share reporting — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-010** — Partner invoice reconciliation — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-011** — Partner settlement schedule — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-012** — Partner contract register — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-013** — Partner renewal calendar — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-014** — Partner SLA documentation — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-015** — Partner data-processing agreements — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-016** — Partner security-assessment cadence — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-017** — Partner breach-notification terms — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-018** — ISP zero-rating technical guide — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-019** — Zero-rating consent disclosure (net-neutrality) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-020** — Cafe/wifi hotspot partnership (venue codes) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-021** — Venue-code redemption flow — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-022** — Retail voucher distribution (print codes) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-023** — Voucher activation flow — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-024** — Voucher fraud detection — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-025** — Voucher reconciliation reporting — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-026** — Agent-network reseller programme — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-027** — Reseller onboarding and KYC — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-028** — Reseller commission structure (transparent) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-029** — Reseller dashboard — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-030** — Reseller fraud monitoring — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-031** — Corporate partnership programme (EAP-style) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-032** — Corporate wellness tie-in (F-WC51) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-033** — Employee-benefit enrolment flow — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-034** — Corporate invoice handling (B2B) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-035** — University partnership programme (F-WC57) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-036** — NGO partnership programme (safety education) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-037** — Charity partnership (F-WC9 charity gifts) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-038** — Government digital-inclusion alignment notes — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-039** — Regulatory engagement per market — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-040** — Partnership press-kit — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-041** — Partner announcement templates — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-042** — Partner NPS tracking — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-043** — Partner satisfaction cadence — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-044** — Partner quality audits — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-045** — Partner unlisting workflow — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-046** — Partner dispute-resolution flow — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-047** — Partner terms transparency page (public) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-048** — Anti-bribery partner policy — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-049** — Conflict-of-interest register (partnerships) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-050** — Partner gift/hospitality policy — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-051** — Partnership pipeline CRM (internal) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-052** — Partnership lead-scoring model — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-053** — Partnership forecasting — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-054** — Partnership budget tracking — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-055** — Partnership ROI analytics — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-056** — Partner campaign analytics (per campaign) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-057** — Attribution-honesty policy (no double-count) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-058** — UTM governance standard — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-059** — Partner link-health monitoring — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-060** — Partner creative review workflow — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-061** — Partner brand-guidelines enforcement — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-062** — Co-brand accessibility audit — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-063** — Co-brand localisation review — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-064** — Co-brand RTL rendering tests — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-065** — Partner-feature flag per tenant — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-066** — Per-tenant partner configuration — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-067** — Partner-feature SLO: redemption < 5s — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-068** — Partner-feature load test — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-069** — Partner-feature DR plan — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-070** — Partner-feature incident runbook — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-071** — Partner-feature KPI dashboard — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-072** — Annual partnership programme review — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-073** — Partnership governance owner — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-074** — Partnership compliance calendar — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-075** — Partnership postmortem template — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-076** — Partnership alert-quality review — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-077** — Partnership pipeline monitoring — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-078** — Partnership doc freshness audit — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-079** — Partnership ethics review cadence — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-080** — Partnership innovation watch (channel trends) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-081** — Partnership template library (contracts) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-082** — Partnership metric definitions registry — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-083** — Partnership stakeholder readout cadence — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-084** — Partnership change-control (offer edits) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-085** — Partnership emergency-runbook index — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-086** — Partner onboarding checklist — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-087** — Partner exit/offboarding checklist — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-088** — Partner data-return/deletion process — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-089** — Partner API access management — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-090** — Partner sandbox environment — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-091** — Partner certification programme — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-092** — Partner tier system (silver/gold) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-093** — Partner benefit matrix (transparent) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-094** — Partner review cadence (quarterly business reviews) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-095** — Partner scorecard (performance metrics) — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-096** — Partner escalation matrix — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-097** — Partner-comms calendar — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-098** — Partner-confidentiality policy — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-099** — Partner IP/licensing terms — acceptance: partnership programmes operate with transparent terms and clean attribution
+- [ ] **F-WC56-100** — Partner annual summit programme — acceptance: partnership programmes operate with transparent terms and clean attribution
+
+## F-WC57 — Campus & Community Programmes
+
+- [ ] **F-WC57-001** — Campus verification (student email) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-002** — Campus badge display — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-003** — Campus-only discovery mode — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-004** — Campus event programme (socials) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-005** — Campus ambassador programme — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-006** — Ambassador recruitment (per campus) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-007** — Ambassador training curriculum — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-008** — Ambassador toolkit (brand assets) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-009** — Ambassador code tracking — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-010** — Ambassador rewards (credits, disclosed) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-011** — Ambassador leaderboards (opt-in) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-012** — Campus safety programme (bystander training) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-013** — Campus safety partnerships (security offices) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-014** — Consent-education workshop kit — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-015** — Workshop facilitation guide — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-016** — Workshop attendance tracking — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-017** — Workshop feedback surveys — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-018** — Student-wellness tie-ins (F-WC51) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-019** — Exam-period quiet-mode (reduced notifications) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-020** — Term-time vs vacation UX adjustments — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-021** — Graduation-year matching preferences — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-022** — Alumni network mode (post-graduation) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-023** — Alumni verification (alumni email) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-024** — Society/club group pages (F-WC4 tie-in) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-025** — Club-event promotion tools — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-026** — Student-budget pricing (verified discount) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-027** — Discount verification flow — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-028** — Discount abuse prevention — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-029** — Under-18 campus safeguards (age-gate) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-030** — Parental-information page (transparency) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-031** — Campus-community guidelines addendum — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-032** — Campus moderation team (student reps, trained) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-033** — Campus escalation matrix (to central T&S) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-034** — Harassment-reporting fast-lane (campus) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-035** — Title-IX-style resource links (US campuses) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-036** — Local-equivalent protections (per country) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-037** — Community-programme tie-ins (NGOs) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-038** — Faith-community programme tie-in (F-WC59) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-039** — Neighbourhood-community events (F-WC3) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-040** — Community clean-up date ideas (F-WC8) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-041** — Volunteer-programme partnerships — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-042** — Volunteer-hour tracking (honest) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-043** — Community-impact reporting (aggregate) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-044** — Campus-ambassador analytics — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-045** — Campus-programme analytics (enrolment) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-046** — Programme-effectiveness surveys — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-047** — Campus-programme copy localisation — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-048** — RTL campus UI — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-049** — Screen-reader campus flows — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-050** — Keyboard campus navigation — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-051** — High-contrast campus badges — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-052** — Campus-feature flag per tenant — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-053** — Per-tenant campus configuration — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-054** — Campus-feature SLO: verification < 5min — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-055** — Campus-feature load test (freshers week) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-056** — Campus-feature DR plan — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-057** — Campus-feature incident runbook — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-058** — Campus-feature KPI dashboard — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-059** — Annual campus programme review — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-060** — Campus governance owner — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-061** — Campus compliance calendar (term dates) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-062** — Campus postmortem template — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-063** — Campus alert-quality review — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-064** — Campus pipeline monitoring — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-065** — Campus budget planning — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-066** — Campus doc freshness audit — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-067** — Campus ethics review cadence (student welfare) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-068** — Campus innovation watch (edtech) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-069** — Campus template library (workshops) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-070** — Campus metric definitions registry — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-071** — Campus stakeholder readout cadence — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-072** — Campus change-control (programme edits) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-073** — Campus emergency-runbook index — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-074** — Campus partner-terms register — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-075** — Campus safeguarding officer role — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-076** — Campus DBS/background-check policy (staff) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-077** — Campus complaint process (students) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-078** — Campus programme accessibility audit — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-079** — Campus-representative code of conduct — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-080** — Campus-representative exit process — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-081** — Campus data-sharing policy (no student lists) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-082** — Campus programme insurance review — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-083** — Campus event safety checklist — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-084** — Campus venue-risk assessment template — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-085** — Campus emergency-procedure card — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-086** — Campus programme legal review (per country) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-087** — Campus parental-communication policy — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-088** — Campus programme photo-consent rules — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-089** — Campus sponsor disclosure rules — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-090** — Campus budget-approval workflow — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-091** — Campus equipment/asset register — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-092** — Campus programme calendar (term-based) — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-093** — Campus alumni-magazine contributions — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-094** — Campus cross-university events — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-095** — Campus programme maturity model — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-096** — Campus partnership pipeline — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-097** — Campus research collaboration policy — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-098** — Campus programme translation needs — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-099** — Campus feedback-to-product pipeline — acceptance: campus and community programmes are safe, verified and age-gated
+- [ ] **F-WC57-100** — Campus programme handover-notes template — acceptance: campus and community programmes are safe, verified and age-gated
+
+## F-WC58 — Professional & Career Mode
+
+- [ ] **F-WC58-001** — Professional mode toggle (career-first profile) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-002** — Career-profile section (role, industry) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-003** — Professional verification (work email) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-004** — LinkedIn-style badge (verified employer) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-005** — Industry preference filters — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-006** — Profession preference filters — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-007** — Education-level preference filters — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-008** — Ambition-alignment indicator (questionnaire tie-in) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-009** — Work-style questions (hours, travel) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-010** — Career-goals profile fields — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-011** — Mentorship-mode matching (professional growth) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-012** — Mentorship boundaries policy (no hiring bias) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-013** — Networking-mode matching (platonic) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-014** — Networking-mode explicit consent gates — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-015** — Networking vs dating mode separation enforcement — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-016** — Workplace-dating policy guidance (editorial) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-017** — Conflict-of-interest awareness content — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-018** — Power-dynamic awareness content — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-019** — Professional-headshot guidance (photo tips) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-020** — Professional-headshot verification option — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-021** — Workplace-privacy controls (hide employer) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-022** — Colleague-avoidance detection assist (opt-in) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-023** — Industry-event tie-ins (F-WC3) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-024** — Professional-community groups (F-WC4) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-025** — Conference-meetup planning (F-WC8) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-026** — Professional-etiquette message templates — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-027** — Professional icebreaker deck — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-028** — Career-coaching referrals (F-WC14) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-029** — Professional-development date ideas — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-030** — Work-balance compatibility meter — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-031** — Relocation-career questions (F-WC20 tie-in) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-032** — Dual-career planning prompts — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-033** — Professional-misconduct reporting fast-lane — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-034** — Recruiter/hiring misuse detection — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-035** — Solicitation-prohibition enforcement — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-036** — Professional-mode moderation pack — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-037** — Under-18 professional-mode prohibition — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-038** — Professional-mode localisation (EN/SW/AR) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-039** — RTL professional UI — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-040** — Screen-reader professional flows — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-041** — Keyboard professional navigation — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-042** — High-contrast professional cards — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-043** — Professional-mode privacy audit — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-044** — Professional-data export (own) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-045** — GDPR professional-data handling — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-046** — Professional-mode opt-out toggle — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-047** — Professional-mode notification preferences — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-048** — Professional-mode flag per tenant — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-049** — Per-tenant professional packs — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-050** — Professional-mode SLO: verification < 24h — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-051** — Professional-mode load test — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-052** — Professional-mode DR plan — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-053** — Professional-mode incident runbook — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-054** — Professional-mode KPI dashboard — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-055** — Annual professional-mode review — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-056** — Professional-mode governance owner — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-057** — Professional-mode compliance calendar — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-058** — Professional-mode postmortem template — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-059** — Professional-mode alert-quality review — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-060** — Professional-mode pipeline monitoring — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-061** — Professional-mode budget planning — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-062** — Professional-mode doc freshness audit — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-063** — Professional-mode ethics review cadence — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-064** — Professional-mode innovation watch — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-065** — Professional-mode template library — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-066** — Professional-mode metric registry — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-067** — Professional-mode stakeholder readout — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-068** — Professional-mode change-control — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-069** — Professional-mode emergency-runbook index — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-070** — Professional-mode partner-terms register — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-071** — Professional-mode research cadence — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-072** — Professional-mode UX research cadence — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-073** — Professional-mode copy refresh cadence — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-074** — Professional-mode safety review cadence — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-075** — Professional-mode fairness audit (hiring misuse) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-076** — Professional credential-expiry monitoring — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-077** — Professional badge-revocation flow — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-078** — Professional impostor reporting fast-lane — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-079** — Professional-mode A/B test harness — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-080** — Professional-mode engagement analytics — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-081** — Professional-mode conversion analytics — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-082** — Professional-content moderation pack — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-083** — Professional image-guideline enforcement — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-084** — Professional-mode onboarding tour — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-085** — Professional-mode empty-state education — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-086** — Professional-mode support macros — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-087** — Professional-mode dispute resolution — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-088** — Professional-mode legal review (per market) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-089** — Professional-mode training (moderators) — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-090** — Professional-mode research partnerships — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-091** — Professional-mode publication policy — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-092** — Professional-mode data minimisation audit — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-093** — Professional-mode cost tracking — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-094** — Professional-mode forecasting — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-095** — Professional-mode vendor management — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-096** — Professional-mode security review — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-097** — Professional-mode penetration-test scope — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-098** — Professional-mode innovation budget — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-099** — Professional-mode quarterly business review — acceptance: professional mode operates with verified credentials and clear boundaries
+- [ ] **F-WC58-100** — Professional-mode accessibility re-audit — acceptance: professional mode operates with verified credentials and clear boundaries
+
+## F-WC59 — Faith & Values Matching Depth
+
+- [ ] **F-WC59-001** — Faith-profile section (tradition, practice level) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-002** — Practice-level scale (observant→cultural) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-003** — Denomination/tradition sub-fields — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-004** — Faith-preference filters (match) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-005** — Values-alignment score (F-WC7 tie-in) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-006** — Halal-mode (modest features preset) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-007** — Halal-mode chaperone integration (F-WC53) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-008** — Halal-mode photo policies (blur default) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-009** — Christian-courtship mode preset — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-010** — Interfaith-dialogue mode — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-011** — Faith-leader solemnisation directory (F-WC53) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-012** — Prayer-time notification respect (MENA) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-013** — Ramadan-mode (fasting-aware scheduling) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-014** — Ramadan greeting templates — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-015** — Eid/Christmas greeting templates (opt-in) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-016** — Sabbath-observance scheduling preferences — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-017** — Dietary-practice filters (halal, kosher, veg) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-018** — Faith-community events (F-WC3 tie-in) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-019** — Faith-study-group tie-ins (F-WC4) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-020** — Scripture-study date ideas — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-021** — Volunteer-faith date ideas — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-022** — Faith-values conversation decks — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-023** — Family-faith expectation prompts (F-WC53) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-024** — Faith-counselling referrals (F-WC14) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-025** — Faith-specific pre-marital programmes — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-026** — Conversion-sensitivity policy (no coercion features) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-027** — Proselytisation-prohibition enforcement — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-028** — Faith-abuse reporting fast-lane — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-029** — Blasphemy-sensitivity review per market — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-030** — Religious-holiday calendar per market — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-031** — Faith-copy review board (scholars per tradition) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-032** — Faith-content citations policy — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-033** — Under-18 faith-feature restrictions — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-034** — Faith-mode localisation (EN/SW/AR) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-035** — RTL faith features (Arabic) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-036** — Screen-reader faith flows — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-037** — Keyboard faith navigation — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-038** — High-contrast faith badges — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-039** — Faith-mode privacy audit — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-040** — Faith-data export (own) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-041** — GDPR faith-data handling (sensitive category) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-042** — Faith-data explicit-consent records — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-043** — Faith-mode opt-out toggle — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-044** — Faith-mode notification preferences — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-045** — Faith-mode flag per tenant — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-046** — Per-tenant faith packs — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-047** — Market-specific faith configurations — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-048** — Faith-mode SLO: filter apply < 300ms — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-049** — Faith-mode load test — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-050** — Faith-mode DR plan — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-051** — Faith-mode incident runbook — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-052** — Faith-mode KPI dashboard — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-053** — Annual faith-programme review — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-054** — Faith-mode governance owner — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-055** — Faith-mode compliance calendar — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-056** — Faith-mode postmortem template — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-057** — Faith-mode alert-quality review — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-058** — Faith-mode pipeline monitoring — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-059** — Faith-mode budget planning — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-060** — Faith-mode doc freshness audit — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-061** — Faith-mode ethics review cadence — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-062** — Faith-mode innovation watch — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-063** — Faith-mode template library — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-064** — Faith-mode metric registry — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-065** — Faith-mode stakeholder readout — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-066** — Faith-mode change-control — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-067** — Faith-mode emergency-runbook index — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-068** — Faith-mode partner-terms register — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-069** — Faith-mode research cadence — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-070** — Faith-mode UX research cadence — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-071** — Faith-mode copy refresh cadence — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-072** — Faith-mode safety review cadence — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-073** — Faith-mode fairness audit (denomination parity) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-074** — Faith leader-advisory board charter — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-075** — Faith content-approval workflow — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-076** — Faith terminology-glossary maintenance — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-077** — Faith holiday-content scheduling calendar — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-078** — Faith greeting-send caps (no spam) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-079** — Faith-mode A/B test harness — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-080** — Faith-mode engagement analytics — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-081** — Faith-mode conversion analytics — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-082** — Faith-content moderation pack — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-083** — Faith-image guideline enforcement — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-084** — Faith-mode onboarding tour — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-085** — Faith-mode empty-state education — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-086** — Faith-mode support macros — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-087** — Faith-mode dispute resolution — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-088** — Faith-mode legal review (blasphemy laws per market) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-089** — Faith-mode moderator training (cultural) — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-090** — Faith-mode research partnerships — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-091** — Faith-mode publication policy — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-092** — Faith-mode data minimisation audit — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-093** — Faith-mode cost tracking — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-094** — Faith-mode forecasting — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-095** — Faith-mode vendor management — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-096** — Faith-mode security review — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-097** — Faith-mode innovation budget — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-098** — Faith-mode quarterly review cadence — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-099** — Faith-mode interfaith-council consultations — acceptance: faith-led features are member-controlled, respectful and market-aware
+- [ ] **F-WC59-100** — Faith-mode accessibility re-audit — acceptance: faith-led features are member-controlled, respectful and market-aware
+
+## F-WC60 — Life-Stage & Inclusive Matching
+
+- [ ] **F-WC60-001** — Silver-singles mode (50+) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-002** — Senior-friendly onboarding (F-WC54 tie-in) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-003** — Retirement-lifestyle profile fields — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-004** — Grandparent-status field (optional) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-005** — Widow/widower-sensitive onboarding — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-006** — Grief-aware matching guidance (F-WC7 copy) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-007** — Second-marriage mode — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-008** — Divorce-recovery resources (F-WC51) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-009** — Co-parenting profile fields — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-010** — Children-at-home schedule fields — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-011** — School-run-schedule compatibility note — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-012** — Parent verification option (honest badge) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-013** — Non-parent preference filter — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-014** — Want-children timeline questions (F-WC7) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-015** — Fertility-journey sensitivity policy — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-016** — Adoption-journey sensitivity content — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-017** — Empty-nest mode — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-018** — Career-returner mode (study/retraining) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-019** — Disability-inclusive matching fields — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-020** — Disability-disclosure controls (member-led) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-021** — Accessibility-needs preference fields (F-WC54) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-022** — Chronic-illness sensitivity content — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-023** — Neurodiversity-friendly UX mode — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-024** — ADHD-friendly UX (task chunking) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-025** — Autism-friendly UX (explicit cues) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-026** — Introvert-mode (slow-paced matching) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-027** — Slow-dating mode (limited daily intros) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-028** — Intentional-dating programme (guided) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-029** — Life-transition coaching tie-in (F-WC14) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-030** — Retirement-planning conversation guides — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-031** — Late-life companionship content — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-032** — Age-gap relationship guidance (consenting adults) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-033** — Age-preference fairness review — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-034** — Age-bias anti-discrimination audit (matching) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-035** — Life-stage-content review board — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-036** — Life-stage research cadence (gerontology input) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-037** — Life-stage copy sensitivity review — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-038** — Under-18 life-stage prohibition — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-039** — Life-stage-mode localisation (EN/SW/AR) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-040** — RTL life-stage UI — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-041** — Screen-reader life-stage flows — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-042** — Keyboard life-stage navigation — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-043** — High-contrast life-stage badges — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-044** — Life-stage privacy audit — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-045** — Life-stage-data export (own) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-046** — GDPR life-stage-data handling — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-047** — Life-stage opt-out toggle — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-048** — Life-stage notification preferences — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-049** — Life-stage flag per tenant — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-050** — Per-tenant life-stage packs — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-051** — Life-stage SLO: mode switch < 500ms — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-052** — Life-stage load test — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-053** — Life-stage DR plan — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-054** — Life-stage incident runbook — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-055** — Life-stage KPI dashboard — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-056** — Annual life-stage programme review — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-057** — Life-stage governance owner — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-058** — Life-stage compliance calendar — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-059** — Life-stage postmortem template — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-060** — Life-stage alert-quality review — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-061** — Life-stage pipeline monitoring — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-062** — Life-stage budget planning — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-063** — Life-stage doc freshness audit — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-064** — Life-stage ethics review cadence — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-065** — Life-stage innovation watch — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-066** — Life-stage template library — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-067** — Life-stage metric registry — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-068** — Life-stage stakeholder readout — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-069** — Life-stage change-control — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-070** — Life-stage emergency-runbook index — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-071** — Life-stage partner-terms register — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-072** — Life-stage UX research cadence — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-073** — Life-stage copy refresh cadence — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-074** — Life-stage safety review cadence — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-075** — Life-stage fairness audit (age-group parity) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-076** — Life-stage advisory-panel charter (50+, parents) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-077** — Life-stage content-approval workflow — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-078** — Life-stage terminology-glossary maintenance — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-079** — Life-stage content-scheduling calendar — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-080** — Life-stage A/B test harness — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-081** — Life-stage engagement analytics — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-082** — Life-stage conversion analytics — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-083** — Life-stage moderation pack — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-084** — Life-stage image-guideline enforcement — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-085** — Life-stage onboarding tour — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-086** — Life-stage empty-state education — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-087** — Life-stage support macros — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-088** — Life-stage dispute resolution — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-089** — Life-stage legal review (age-discrimination law) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-090** — Life-stage moderator training — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-091** — Life-stage research partnerships (gerontology) — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-092** — Life-stage publication policy — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-093** — Life-stage data minimisation audit — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-094** — Life-stage cost tracking — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-095** — Life-stage forecasting — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-096** — Life-stage vendor management — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-097** — Life-stage security review — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-098** — Life-stage innovation budget — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-099** — Life-stage quarterly business review — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
+- [ ] **F-WC60-100** — Life-stage accessibility re-audit — acceptance: life-stage modes are inclusive, evidence-aware and member-controlled
 

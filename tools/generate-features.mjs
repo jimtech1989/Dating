@@ -879,6 +879,8 @@ import { worldClassModules7 } from './features-wc-7.mjs';
 import { worldClassModules8 } from './features-wc-8.mjs';
 import { worldClassModules9 } from './features-wc-9.mjs';
 import { worldClassModules10 } from './features-wc-10.mjs';
+import { worldClassModules11 } from './features-wc-11.mjs';
+import { worldClassModules12 } from './features-wc-12.mjs';
 
 const allModules = [
     ...modules,
@@ -902,6 +904,8 @@ const allModules = [
     ...worldClassModules8,
     ...worldClassModules9,
     ...worldClassModules10,
+    ...worldClassModules11, // F-WC51…60 — batch 2 (1,000 more)
+    ...worldClassModules12,
 ];
 let total = 0;
 const lines = [];
