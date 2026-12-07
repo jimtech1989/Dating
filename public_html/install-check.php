@@ -161,16 +161,16 @@ echo <<<HTML
         (<strong>GitHub &rarr; Releases &rarr; <code>vendor-latest</code> &rarr;
         <code>vendor-no-dev.zip</code></strong>, also attached to every green
         CI run under Artifacts). Then in <strong>cPanel &rarr; File Manager</strong>
-        open <code>trustheart_app/</code>, click <em>Upload</em>, upload the zip,
-        right-click it and choose <em>Extract</em> so that
-        <code>trustheart_app/vendor/autoload.php</code> exists.</li>
+        open the <em>App root in use</em> folder shown above, click <em>Upload</em>,
+        upload the zip, right-click it and choose <em>Extract</em> so that
+        <code>{$baseShown}/vendor/autoload.php</code> exists.</li>
       <li><strong>cPanel &rarr; Terminal:</strong>
-        <pre>cd ~/trustheart_app
+        <pre>cd {$baseShown}
 composer install --no-dev --optimize-autoloader</pre></li>
       <li><strong>On your own computer (PHP 8.2+):</strong>
         run <code>composer install --no-dev --optimize-autoloader</code> inside
         <code>trustheart_app/</code>, then upload the generated
-        <code>vendor/</code> folder into <code>trustheart_app/</code> on the server.</li>
+        <code>vendor/</code> folder into <code>{$baseShown}/</code> on the server.</li>
     </ol>
     <div class="note">After <code>vendor/</code> is in place, open
       <a href="/install">/install</a> to run the 8-step installer (database,
