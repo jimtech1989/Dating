@@ -168,10 +168,27 @@ if ($bootError !== null) {
 $logCard = '';
 $logFile = $storageRoot.'/logs/laravel.log';
 if (is_file($logFile)) {
-    $logTail = substr((string) @file_get_contents($logFile), -3000);
-    if (trim($logTail) !== '') {
-        $logCard = '<div class="card"><h2>Latest application log (tail)</h2>'
-            .'<pre>'.htmlspecialchars($logTail, ENT_QUOTES).'</pre>'
+    $log = (string) @file_get_contents($logFile);
+
+    // The entry MESSAGE (timestamp + "production.ERROR: ...") is at the TOP of
+    // the entry while the trace floods the tail — show the message first so the
+    // root error is never lost again.
+    $message = '';
+    if (preg_match_all('/\[\d{4}-\d{2}-\d{2}[^\]]*\]\s+\w+\.(ERROR|CRITICAL|EMERGENCY|ALERT):/m', $log, $mm, PREG_OFFSET_CAPTURE)) {
+        $offset = end($mm[0])[1];
+        $chunk = substr($log, $offset, 3000);
+        $cut = strpos($chunk, ' {"exception"');
+        $message = trim($cut !== false ? substr($chunk, 0, $cut) : $chunk);
+    }
+
+    $logTail = substr($log, -3000);
+    if ($message !== '' || trim($logTail) !== '') {
+        $logCard = '<div class="card"><h2>Latest application error</h2>';
+        if ($message !== '') {
+            $logCard .= '<pre>'.htmlspecialchars($message, ENT_QUOTES).'</pre>';
+        }
+        $logCard .= '<details style="margin-top:10px"><summary style="cursor:pointer">Full log tail</summary>'
+            .'<pre style="margin-top:8px">'.htmlspecialchars($logTail, ENT_QUOTES).'</pre></details>'
             .'<div class="note">This log contains the ROOT error even when error rendering itself fails.</div></div>';
     }
 }

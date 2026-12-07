@@ -94,6 +94,19 @@ npm install && npx tailwindcss -c tools/tailwind.config.js \
 
 Deployment to cPanel: **[docs/DEPLOYMENT_CPANEL.md](docs/DEPLOYMENT_CPANEL.md)**.
 
+## Part 27 — Auto-migrate on deploy (no-SSH schema updates) ✅ (2026-12-07)
+
+Post-install there is no console on cPanel and the installer is locked — so
+fix migrations could never apply (the login-500 nullable fix never reached
+the live DB). The `AutoMigrate` global middleware now runs `migrate --force
+--isolated` behind a lock whenever the migrations table lags the migration
+files: every deploy self-heals the schema on the first request. Failures are
+reported to laravel.log, never blocking the response.
+
+The install-check page now extracts the **error message** from the last log
+entry (the tail alone only ever showed the stack, hiding the root cause) and
+collapses the raw tail behind a disclosure.
+
 ## Part 26 — Fluid mobile UI + /admin/login + login-500 fix ✅ (2026-12-07)
 
 - **Login 500 fix:** failed logins recorded `login_history.user_id = NULL`

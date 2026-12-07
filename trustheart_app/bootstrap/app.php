@@ -41,6 +41,7 @@ $app = Application::configure(basePath: dirname(__DIR__))
         $middleware->prepend(BlockExploitProbes::class);
         $middleware->prepend(SecurityHeaders::class);
         $middleware->append(InputSanitizer::class);
+        $middleware->append(\App\Http\Middleware\AutoMigrate::class);
 
         $middleware->web(append: [
             ResolveTenant::class,
