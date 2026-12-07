@@ -94,6 +94,31 @@ npm install && npx tailwindcss -c tools/tailwind.config.js \
 
 Deployment to cPanel: **[docs/DEPLOYMENT_CPANEL.md](docs/DEPLOYMENT_CPANEL.md)**.
 
+## Part 16 — Repository Check Configuration (CI) ✅ (2026-12-07)
+
+Root cause of "failed check configurations": the repository had **zero** CI
+infrastructure — no workflows, no check runs, no `phpunit.xml`.
+
+- `.github/workflows/ci.yml` — 5 blocking check jobs: **PHP syntax lint**
+  (tools/lint-php.mjs over 425 files), **Feature catalog sync** (regenerate
+  FEATURES.md + `git diff --exit-code`), **Repository audit**
+  (tools/audit-repo.mjs: 10 checks — catalog integrity, generator sync, route/
+  controller/view resolution, admin menu, factory + HasFactory wiring, composer
+  deps), **Composer configuration**, and **Pest tests** (Mira fixtures +
+  security hardening, sqlite :memory:). Triggers: push, PR, manual.
+- `trustheart_app/phpunit.xml` — testing env (sqlite :memory:, array cache/
+  session, sync queue) enabling `php artisan test` in CI.
+- `tools/audit-repo.mjs` — deterministic committed repo audit, exit-code driven.
+- CI-driven fixes surfaced by the new checks: upgraded platform to **Laravel 12**
+  (11.x is EOL and permanently blocked by Composer 2.9+ security-advisory
+  gating); broadcasting `reverb` connection missing key/secret/app_id crashed
+  boot without .env; duplicate legacy `gifts` table vs the catalogue schema;
+  missing `password_histories` migration; `purchases.receipt_number` schema/
+  service mismatch; fixture/factory alignment (PackageType/TransactionStatus
+  enums, MessageGate moderation-flag shape).
+
+Final state: **all 5 checks green on GitHub** (`CI` run on `arena/1f62081f-dating`).
+
 ## Part 15 — Mira Test Fixtures (deterministic Pest data)
 
 - **`tests/Fixtures/MiraFixtureSet.php`** — one-call deterministic fixture ecosystem (`MiraFixtureSet::install(): MiraFixtureBag`): 8 fixed personas on the reserved `mira.test` domain (alice verified subscriber, bob matched + wallet holder, carol unverified/sparse, david banned, erin shadow-banned, farida support tickets, grace verification + appeal, host event owner) + package, purchase→transaction→subscription chain, mutual match, conversation with a flagged scam message, verification ×3, appeals ×2, support tickets (one SLA-breaching), event + RSVP, wallet + ledger, gift + send, loyalty ledger, moderation case, story.
