@@ -153,8 +153,12 @@ class InstallController extends Controller
         ]);
         DB::purge('mariadb');
 
-        Artisan::call('migrate', ['--force' => true]);
-        Artisan::call('db:seed', ['--force' => true]);
+        if (Artisan::call('migrate', ['--force' => true]) !== 0) {
+            throw new \RuntimeException("Database migration failed:\n".trim(Artisan::output()));
+        }
+        if (Artisan::call('db:seed', ['--force' => true]) !== 0) {
+            throw new \RuntimeException("Database seeding failed:\n".trim(Artisan::output()));
+        }
 
         // 4. Admin account
         $admin = User::query()->updateOrCreate(

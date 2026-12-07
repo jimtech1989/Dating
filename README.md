@@ -94,6 +94,22 @@ npm install && npx tailwindcss -c tools/tailwind.config.js \
 
 Deployment to cPanel: **[docs/DEPLOYMENT_CPANEL.md](docs/DEPLOYMENT_CPANEL.md)**.
 
+## Part 23 — Fresh-install schema + retry-safe installer ✅ (2026-12-07)
+
+Field-debugging round 3 (the installer now reaches its final step): `db:seed`
+crashed with "Table '...' .countries' doesn't exist" — `CountrySeeder` existed
+but **no migration ever created `countries`**. Fixes:
+
+- New migration `2024_03_04_000001_create_countries_table` (ISO-2/3, dial
+  code, currency, locale, timezone, region/sub-region, enabled).
+- `InstallController::finish()` now checks the `migrate` / `db:seed` return
+  codes and surfaces the captured console output as the exception message.
+- Pre-install mode is now keyed **only on install.lock** (not on .env
+  presence): after a failed finish() the .env + key already exist, and
+  turning pre-install mode off would drop the installer's session state and
+  hide debug traces. A constant bootstrap key keeps cookies decryptable
+  across retries; the real key takes over at lock time.
+
 ## Part 22 — Autoloader repair: shared vendor can now load the app ✅ (2026-12-07)
 
 Field-debugging via the new log-tail card found the true root of the masked

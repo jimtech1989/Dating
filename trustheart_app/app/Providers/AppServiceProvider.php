@@ -63,13 +63,15 @@ class AppServiceProvider extends ServiceProvider
     }
 
     /**
-     * Pre-install mode: with no .env, the database-backed session/cache defaults
-     * and the missing APP_KEY would 500 every request — including the /install
-     * wizard itself. Until storage/app/install.lock exists, force self-contained
-     * runtime settings so the installer can boot on a virgin server. The
+     * Pre-install mode: before install.lock exists, the database-backed
+     * session/cache defaults and a missing APP_KEY would 500 every request —
+     * including the /install wizard itself. Until storage/app/install.lock
+     * exists, force self-contained runtime settings so the installer can boot
+     * on a virgin server and RETRY after a failure without losing its session
+     * state (a constant key keeps cookies decryptable across retries). The
      * installer writes the real .env + APP_KEY at finish; those take over from
-     * the next request. (The bootstrap key protects nothing — there is no user
-     * data yet — it only keeps cookie encryption functional during setup.)
+     * the first post-lock request. (The bootstrap key protects nothing — there
+     * is no user data yet — it only keeps cookie encryption functional.)
      */
     protected function applyPreInstallOverrides(): void
     {
@@ -83,13 +85,13 @@ class AppServiceProvider extends ServiceProvider
             return;
         }
 
-        if (is_file(trustheart_env_path()) && config('app.key')) {
-            return;
-        }
-
+        // NOTE: pre-install mode stays active until install.lock exists — even
+        // when .env already holds a real APP_KEY (e.g. a failed install retry).
+        // The constant key keeps session cookies decryptable across retries,
+        // and finish() replaces it with the real key before locking.
         config([
             // aes-256-cbc requires a key of EXACTLY 32 bytes — pad precisely.
-            'app.key' => config('app.key') ?: 'base64:'.base64_encode(str_pad('trustheart-pre-install', 32, '#')),
+            'app.key' => 'base64:'.base64_encode(str_pad('trustheart-pre-install', 32, '#')),
             'app.debug' => true,
             'session.driver' => 'file',
             'cache.default' => 'array',

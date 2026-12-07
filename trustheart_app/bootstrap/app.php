@@ -85,7 +85,7 @@ $app->useEnvironmentPath(dirname(trustheart_env_path()));
 // provider registration ("Target class [view] does not exist" while rendering
 // the real error). Until the installer finishes, drop them every request —
 // they are regenerated on the next composer run.
-if (! file_exists(trustheart_install_lock()) && ! is_file(trustheart_env_path())) {
+if (! file_exists(trustheart_install_lock())) {
     foreach (['packages.php', 'services.php', 'config.php', 'routes-v7.php', 'routes.php'] as $stale) {
         $stalePath = __DIR__.'/cache/'.$stale;
         if (is_file($stalePath)) {
