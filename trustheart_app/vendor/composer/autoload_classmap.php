@@ -53,6 +53,7 @@ return array(
     'App\\Http\\Controllers\\VerificationController' => $baseDir . '/app/Http/Controllers/VerificationController.php',
     'App\\Http\\Controllers\\WebhookController' => $baseDir . '/app/Http/Controllers/WebhookController.php',
     'App\\Http\\Middleware\\AdminAccess' => $baseDir . '/app/Http/Middleware/AdminAccess.php',
+    'App\\Http\\Middleware\\AutoMigrate' => $baseDir . '/app/Http/Middleware/AutoMigrate.php',
     'App\\Http\\Middleware\\BlockExploitProbes' => $baseDir . '/app/Http/Middleware/BlockExploitProbes.php',
     'App\\Http\\Middleware\\EnsureInstalled' => $baseDir . '/app/Http/Middleware/EnsureInstalled.php',
     'App\\Http\\Middleware\\EnsureTwoFactorPassed' => $baseDir . '/app/Http/Middleware/EnsureTwoFactorPassed.php',

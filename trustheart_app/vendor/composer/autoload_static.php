@@ -731,6 +731,7 @@ class ComposerStaticInitf5b028a2f8eaa414cba6b5ccaf8291bb
         'App\\Http\\Controllers\\VerificationController' => __DIR__ . '/../..' . '/app/Http/Controllers/VerificationController.php',
         'App\\Http\\Controllers\\WebhookController' => __DIR__ . '/../..' . '/app/Http/Controllers/WebhookController.php',
         'App\\Http\\Middleware\\AdminAccess' => __DIR__ . '/../..' . '/app/Http/Middleware/AdminAccess.php',
+        'App\\Http\\Middleware\\AutoMigrate' => __DIR__ . '/../..' . '/app/Http/Middleware/AutoMigrate.php',
         'App\\Http\\Middleware\\BlockExploitProbes' => __DIR__ . '/../..' . '/app/Http/Middleware/BlockExploitProbes.php',
         'App\\Http\\Middleware\\EnsureInstalled' => __DIR__ . '/../..' . '/app/Http/Middleware/EnsureInstalled.php',
         'App\\Http\\Middleware\\EnsureTwoFactorPassed' => __DIR__ . '/../..' . '/app/Http/Middleware/EnsureTwoFactorPassed.php',
