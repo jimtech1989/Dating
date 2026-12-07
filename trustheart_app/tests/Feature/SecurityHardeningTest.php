@@ -107,7 +107,7 @@ it('ships security configuration defaults', function () {
 
 it('registers the sensitive rate limiters', function () {
     foreach (['login', 'register', 'reset', 'otp', 'checkout', 'messages', 'search', 'api'] as $limiter) {
-        expect(\Illuminate\Support\Facades\RateLimiter::for($limiter))->not->toBeNull();
+        expect(\Illuminate\Support\Facades\RateLimiter::limiter($limiter))->not->toBeNull();
     }
 });
 
