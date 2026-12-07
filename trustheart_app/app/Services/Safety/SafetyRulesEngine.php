@@ -21,19 +21,35 @@ class SafetyRulesEngine
     /** @var array<string, mixed>|null */
     protected ?array $rules = null;
 
-    /** Default rule set — also the config fallback (F-SAFE2-004 categories). */
+    /** Default rule set — also the config fallback (F-SCAM-001…050 / F-SAFE2-004). */
     public const DEFAULT_RULES = [
         'version' => '2026-01-01',
         'categories' => [
             'money' => [
                 'weight' => 40,
                 'phrases' => [
-                    'send me money', 'western union', 'moneygram', 'wire transfer',
-                    'send money', 'send cash', 'pay my', 'bank transfer',
-                    'need money urgently', 'stranded', 'customs fee',
+                    'send me money', 'send money', 'send cash', 'send airtime',
+                    'western union', 'moneygram', 'wire transfer', 'bank transfer',
+                    'pay my', 'need money urgently', 'stranded', 'customs fee',
+                    'visa fee', 'hospital bill', 'flight ticket', 'toll fee',
                     'mpesa number', 'till number', 'paybill', 'paypal.me',
+                    'send m-pesa', 'send mpesa', 'airtime',
                 ],
-                'patterns' => ['/M-?PESA\s*(NUMBER|NO\.?|:)\s*\d/i', '/\b\d{6,}\b(?=.*(?:send|deposit|pay))/i'],
+                'patterns' => [
+                    '/M-?PESA\s*(NUMBER|NO\.?|:)\s*\d/i',
+                    '/\b\d{6,}\b(?=.*(?:send|deposit|pay))/i',
+                    '/send (me )?(some )?(money|cash|airtime)/i',
+                ],
+            ],
+            'advance_fee' => [
+                'weight' => 45,
+                'phrases' => [
+                    'foreign prince', 'inheritance', 'lottery win', 'oil rig',
+                    'military deployment', 'un worker', 'doctor abroad', 'model agency',
+                    'loan offer', 'double your money', 'guaranteed returns',
+                    'investment opportunity', 'trading platform',
+                ],
+                'patterns' => [],
             ],
             'gift_cards' => [
                 'weight' => 35,
@@ -42,23 +58,41 @@ class SafetyRulesEngine
             ],
             'crypto' => [
                 'weight' => 35,
-                'phrases' => ['bitcoin wallet', 'crypto investment', 'forex trading', 'investment opportunity', 'trading platform', 'loan offer', 'lottery win', 'inheritance'],
+                'phrases' => ['bitcoin', 'crypto wallet', 'crypto investment', 'forex trading', 'usdt'],
                 'patterns' => ['/\b(USDT|BTC|ETH)\b.*\b(wallet|invest|send)\b/i'],
             ],
             'romance_scam' => [
                 'weight' => 30,
-                'phrases' => ['sugar mummy', 'sugar daddy', 'love you forever baby', 'i love you so much dear', 'god brought you to me', 'my love my heart'],
-                'patterns' => [],
+                'phrases' => [
+                    'sugar mummy', 'sugar daddy', 'sugar baby', 'sponsor me',
+                    'age is just a number', 'my love', 'my dear', 'my heart',
+                    'god brought you to me', 'love you forever baby',
+                ],
+                'patterns' => ['/\bi love you\b/i'],
             ],
             'sextortion' => [
                 'weight' => 50,
-                'phrases' => ['nude', 'send nudes', 'explicit photo', 'video call nude', 'whatsapp me +', 'telegram me @'],
-                'patterns' => ['/wa\.me\/\d+/i', '/t\.me\/\w+/i'],
+                'phrases' => ['nude', 'send nudes', 'explicit photo', 'video call nude'],
+                'patterns' => [],
             ],
-            'external_contact' => [
-                'weight' => 15,
-                'phrases' => [],
-                'patterns' => ['/https?:\/\//i', '/www\./i', '/bit\.ly\//i'],
+            'offplatform' => [
+                'weight' => 25,
+                'phrases' => [
+                    'move to whatsapp', 'video call on whatsapp', 'whatsapp me',
+                    'move to telegram', 'telegram me', 'instagram dm',
+                    'off-platform', 'delete this app', "don't tell anyone", 'do not tell anyone',
+                ],
+                'patterns' => ['/wa\.me\/\d+/i', '/t\.me\/\w+/i', '/https?:\/\//i', '/www\./i', '/bit\.ly\//i'],
+            ],
+            'underage' => [
+                'weight' => 60,
+                'phrases' => ["i'm 17", 'i am 17', 'under 18', '17 years old', '16 years old'],
+                'patterns' => [],
+            ],
+            'unsafe_meeting' => [
+                'weight' => 20,
+                'phrases' => ['meet at my place first', 'send location', 'come over tonight', 'copy this link', 'click this link'],
+                'patterns' => [],
             ],
         ],
     ];

@@ -31,6 +31,18 @@ right, up, down on camera) — **no static selfie uploads are accepted anywhere*
 
 ## Changelog
 
+- **Parts 3–5 — Features 2001–5000**: 60 new modules (F-FRM, F-VAL, F-ERR,
+  F-AUD, F-TEM-E/S/P, F-CUR, F-ROUTE, F-RPT, F-SCAM, F-A11Y, F-CHAT3/4, F-MEDIA/2,
+  F-PROF2, F-GROW, F-ANLY, F-AISUP, F-TRUSTSELL, F-QA2, F-FLAG, F-DB, F-MIG,
+  F-API, F-MW, F-POL, F-EVT, F-JOB, F-CRON, F-NOT3, F-RPTADM, F-GDPR, F-SEO,
+  F-TEN, F-INS2, F-ANTI, F-MOD, F-PROV, F-COPY, F-NURTURE, F-SEC2, F-BK, F-DOC,
+  F-BRAND, F-PAGE/2, F-UI, F-MOB, F-FLT, F-GEN, F-KE, F-DIA, F-OBS, F-PRM,
+  F-MISC, F-SLA, F-FIN, F-GO). Deterministic core added: `AuditEvents`
+  registry (100 events), `CountryRouter` (country→SMS/payment/currency +
+  currency×gateway matrix), `FeatureFlags` (30 runtime flags/knobs), expanded
+  `SafetyRulesEngine` scam library (all 50 F-SCAM patterns, 8 categories),
+  branded error pages 404/419/429/500/503. FEATURES.md now records **8,113**
+  testable features. AI remains support-only throughout (F-CORE-001…030).
 - **Part 2 — "AI as Support Only"**: global + per-provider AI kill switches,
   rule-first safety engine (`SafetyRulesEngine`), rule-based compatibility
   scorer (`MatchScoreService`), AI-second-opinion message gate, deterministic

@@ -857,11 +857,14 @@ const adminModules = ['dashboard', 'users', 'verification queue', 'fraud console
 }
 
 // ---------------------------------------------------------------------------
-// Emit (Part 1 uses 4-digit IDs, Part 2 uses 3-digit IDs per spec)
+// Emit (Part 1 uses 4-digit IDs; Parts 2–5 use 3-digit IDs per spec)
 // ---------------------------------------------------------------------------
 import { part2Modules } from './features-part2.mjs';
+import { part3Modules } from './features-part3.mjs';
+import { part4Modules } from './features-part4.mjs';
+import { part5Modules } from './features-part5.mjs';
 
-const allModules = [...modules, ...part2Modules];
+const allModules = [...modules, ...part2Modules, ...part3Modules, ...part4Modules, ...part5Modules];
 let total = 0;
 const lines = [];
 lines.push('# TrustHeart (LoveConnect) — Feature Checklist');
@@ -872,6 +875,10 @@ lines.push('');
 lines.push('## Module index');
 lines.push('');
 for (const m of allModules) {
+    if (m.expected !== undefined && m.items.length !== m.expected) {
+        console.error(`COUNT MISMATCH ${m.code}: expected ${m.expected}, got ${m.items.length}`);
+        process.exitCode = 1;
+    }
     lines.push(`- \`${m.code}\` — ${m.name} (${m.items.length} items)`);
     total += m.items.length;
 }
@@ -885,7 +892,8 @@ for (const m of allModules) {
     const pad = m.pad ?? 4;
     m.items.forEach((item, i) => {
         const id = `${m.code}-${String(i + 1).padStart(pad, '0')}`;
-        lines.push(`- [ ] **${id}** — ${item}`);
+        const body = m.acc && !item.includes('— acceptance:') ? `${item} — acceptance: ${m.acc}` : item;
+        lines.push(`- [ ] **${id}** — ${body}`);
     });
     lines.push('');
 }

@@ -103,6 +103,21 @@ class PaymentManager
         }
     }
 
+    /**
+     * Currency × gateway matrix guard (F-CUR-001…050). Throws when the
+     * combination is unsupported so checkout can never quote an invalid pair.
+     */
+    public function supports(string $currency, string $gateway): bool
+    {
+        return app(\App\Services\Routing\CountryRouter::class)->supports($currency, $gateway);
+    }
+
+    /** @return list<string> */
+    public function gatewaysFor(string $currency): array
+    {
+        return app(\App\Services\Routing\CountryRouter::class)->gatewaysFor($currency);
+    }
+
     /** @return array<string, class-string<PaymentGateway>> */
     public function availableDrivers(): array
     {

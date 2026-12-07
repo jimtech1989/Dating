@@ -36,8 +36,68 @@
 - `F-LEG` — Legal & Compliance (30 items)
 - `F-OPS` — Operations & Deployment (20 items)
 - `F-QA` — Quality Assurance (20 items)
+- `F-FRM` — Screen-by-Screen Form Fields (§35) (100 items)
+- `F-VAL` — Validation Rules (§36) (100 items)
+- `F-ERR` — Error States & Empty States (§37) (50 items)
+- `F-AUD` — Audit Events (§38) (100 items)
+- `F-TEM-E` — Email Templates (§39) (60 items)
+- `F-TEM-S` — SMS Templates (§40) (25 items)
+- `F-TEM-P` — Push Notification Templates (§41) (10 items)
+- `F-CUR` — Currency × Payment Method Matrix (§42) (50 items)
+- `F-ROUTE` — Country × Provider Routing (§43) (50 items)
+- `F-RPT` — Report Types & Workflows (§44) (40 items)
+- `F-SCAM` — Scam-Phrase Categories (§45) (50 items)
+- `F-A11Y` — Accessibility States (§46) (30 items)
+- `F-CHAT3` — WhatsApp-Style Chat Extras (§47) (30 items)
+- `F-MEDIA` — Video & Voice (§48) (20 items)
+- `F-PROF2` — Profile & Social Extras (§49) (20 items)
+- `F-GROW` — Onboarding A/B & Growth (§50) (20 items)
+- `F-ANLY` — Analytics & Tracking (§51) (20 items)
+- `F-AISUP` — AI Support Tasks (Non-Structural) (§52) (30 items)
+- `F-TRUSTSELL` — Social Proof & Trust Sales (§53) (20 items)
+- `F-QA2` — Testing Deep (§54) (40 items)
+- `F-FLAG` — Feature Flag & Config (§55) (30 items)
+- `F-DB` — Database Schema (§56) (100 items)
+- `F-MIG` — Migrations & Seeders (§57) (30 items)
+- `F-API` — API Routes (§58) (50 items)
+- `F-MW` — Middleware (§59) (40 items)
+- `F-POL` — Policies (§60) (30 items)
+- `F-EVT` — Events & Listeners (§61) (50 items)
+- `F-JOB` — Jobs & Queues (§62) (50 items)
+- `F-CRON` — Scheduled Tasks (§63) (30 items)
+- `F-NOT3` — Notifications Deep (§64) (20 items)
+- `F-RPTADM` — Reporting & Analytics Admin (§65) (30 items)
+- `F-GDPR` — GDPR / DPA Deep (§66) (30 items)
+- `F-SEO` — Search Engine Extras (§67) (30 items)
+- `F-MEDIA2` — Media Pipeline (§68) (30 items)
+- `F-TEN` — Multi-Tenancy Ready (§69) (10 items)
+- `F-INS2` — Installer Deep (§70) (40 items)
+- `F-ANTI` — Chat & Notification Anti-Spam (§71) (30 items)
+- `F-MOD` — Moderation Console Deep (§72) (30 items)
+- `F-PROV` — Provider Health & Failover (§73) (20 items)
+- `F-COPY` — Trust Sales UX Copy (§74) (30 items)
+- `F-NURTURE` — Onboarding Emails & SMS Deep (§75) (20 items)
+- `F-CHAT4` — Chat Performance (§76) (20 items)
+- `F-SEC2` — Provider Keys & Secrets (§77) (20 items)
+- `F-BK` — Data Backup & Restore (§78) (20 items)
+- `F-DOC` — Developer Docs & Handover (§79) (30 items)
+- `F-BRAND` — Cosmetic & Brand (§80) (20 items)
+- `F-PAGE` — Page Inventory (§81) (100 items)
+- `F-PAGE2` — Admin Pages Part 2 (§82) (50 items)
+- `F-UI` — UI States Per Component (§83) (50 items)
+- `F-MOB` — Mobile UX (§84) (20 items)
+- `F-FLT` — Search & Filter Combos (§85) (30 items)
+- `F-GEN` — Gender & Orientation Matrix (§86) (20 items)
+- `F-KE` — Kenya-Specific (§87) (30 items)
+- `F-DIA` — Diaspora-Specific (§88) (30 items)
+- `F-OBS` — Reliability & Observability (§89) (20 items)
+- `F-PRM` — Prompt Operations (§90) (20 items)
+- `F-MISC` — Remaining UX & Micro-Features (§91) (40 items)
+- `F-SLA` — SLA & Support (§92) (20 items)
+- `F-FIN` — Final Compliance & Safety Checklist (§93) (30 items)
+- `F-GO` — Launch & Go-Live (§94) (30 items)
 
-**Total: 5918 testable features.**
+**Total: 8113 testable features.**
 
 ## F-INS — Installer Wizard
 
@@ -6049,4 +6109,2379 @@
 - [ ] **F-QA-018** — Test: installer self-lock + split-install guard — acceptance: guards verified
 - [ ] **F-QA-019** — Visual regression checklist (design match) — acceptance: checklist against reference
 - [ ] **F-QA-020** — Accessibility sweep (keyboard, contrast, labels) — acceptance: sweep recorded
+
+## F-FRM — Screen-by-Screen Form Fields (§35)
+
+- [ ] **F-FRM-001** — Landing page hero fields — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-002** — Registration email field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-003** — Registration password field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-004** — Registration confirm-password — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-005** — Registration DOB day — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-006** — DOB month — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-007** — DOB year — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-008** — DOB age validation — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-009** — Gender select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-010** — Pronouns field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-011** — Orientation select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-012** — Looking-for multi-select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-013** — Country select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-014** — City autocomplete — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-015** — Timezone field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-016** — Language select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-017** — Phone country-code select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-018** — Phone number field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-019** — OTP 6-digit input — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-020** — OTP resend button — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-021** — Profile display-name — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-022** — Bio textarea — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-023** — Height field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-024** — Education select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-025** — Occupation field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-026** — Religion select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-027** — Smoking select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-028** — Drinking select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-029** — Kids select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-030** — Pets select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-031** — Languages multi-select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-032** — Interests tag input — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-033** — Photo upload input — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-034** — Photo crop control — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-035** — Primary-photo radio — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-036** — Relationship intent select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-037** — Distance radius slider — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-038** — Age-min slider — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-039** — Age-max slider — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-040** — Verified-only checkbox — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-041** — Online-now checkbox — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-042** — Search text input — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-043** — Saved-search name field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-044** — Message compose textarea — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-045** — Message attachment input — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-046** — Voice-note record button — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-047** — Emoji picker button — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-048** — Report category select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-049** — Report description textarea — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-050** — Block confirmation checkbox — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-051** — Package select radio — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-052** — Coupon code field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-053** — Currency switcher select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-054** — Card number field (hosted) — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-055** — Card expiry field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-056** — Card CVC field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-057** — M-Pesa phone field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-058** — M-Pesa amount display — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-059** — PayPal redirect button — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-060** — Notification preference toggles — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-061** — Language preference select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-062** — Theme preference select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-063** — Deletion confirmation text input — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-064** — Data-export reason textarea — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-065** — 2FA code input — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-066** — Recovery code input — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-067** — Password-change current field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-068** — Password-change new field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-069** — Email-change new field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-070** — Phone-change new field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-071** — Admin user-search field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-072** — Admin ban-reason textarea — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-073** — Admin verification notes — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-074** — Admin refund-amount field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-075** — Admin credit-grant field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-076** — Admin coupon code field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-077** — Admin package price field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-078** — Admin SMS composer textarea — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-079** — Admin email subject field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-080** — Admin email body editor — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-081** — Admin CMS title field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-082** — Admin CMS body editor — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-083** — Admin template name field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-084** — Admin provider key field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-085** — Admin provider toggle — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-086** — Installer DB host field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-087** — Installer DB name field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-088** — Installer DB user field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-089** — Installer DB pass field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-090** — Installer admin email field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-091** — Installer admin password field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-092** — Installer app URL field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-093** — Installer timezone select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-094** — Installer currency select — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-095** — Installer gateway key fields — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-096** — Installer AI key fields — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-097** — Installer SMS key fields — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-098** — Contact-form name field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-099** — Contact-form email field — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+- [ ] **F-FRM-100** — Contact-form message textarea — acceptance: field rendered on its screen with label, hint, validation and accessible error state
+
+## F-VAL — Validation Rules (§36)
+
+- [ ] **F-VAL-001** — Email RFC validation — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-002** — Email disposable-domain block — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-003** — Email uniqueness — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-004** — Password min 12 chars — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-005** — Password complexity — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-006** — Password HIBP check — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-007** — Password match confirm — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-008** — DOB valid date — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-009** — Age ≥ 18 — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-010** — Age ≤ 120 — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-011** — Gender required — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-012** — Orientation required — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-013** — Country ISO-valid — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-014** — City max length — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-015** — Phone E.164 valid — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-016** — Phone country match — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-017** — OTP numeric 6-digit — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-018** — OTP expiry — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-019** — OTP attempt limit — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-020** — Bio max 500 chars — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-021** — Bio banned-words — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-022** — Display-name min 2 — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-023** — Display-name max 30 — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-024** — Display-name no URLs — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-025** — Display-name profanity — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-026** — Height range — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-027** — Occupation max length — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-028** — Interests max tags — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-029** — Photo MIME jpeg/png/webp — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-030** — Photo max 8MB — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-031** — Photo min dimensions — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-032** — Photo NSFW flag — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-033** — Photo duplicate hash — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-034** — Min 3 photos to complete — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-035** — Distance radius range — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-036** — Age-min ≤ age-max — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-037** — Search query max length — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-038** — Message max 2000 chars — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-039** — Message spam regex — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-040** — Message URL count — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-041** — Message money-request regex — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-042** — Attachment MIME whitelist — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-043** — Attachment max 20MB — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-044** — Voice note max duration — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-045** — Report description min 10 chars — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-046** — Coupon code format — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-047** — Coupon expiry check — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-048** — Coupon max uses — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-049** — Coupon per-user limit — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-050** — Package exists — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-051** — Currency supported — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-052** — Amount > 0 — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-053** — M-Pesa phone format — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-054** — Card Luhn (gateway) — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-055** — Admin reason required for ban — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-056** — Admin reason required for refund — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-057** — Admin credit positive — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-058** — Admin package price positive — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-059** — SMS message length limits — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-060** — Email subject max length — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-061** — Email body HTML sanitized — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-062** — CSV import header validation — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-063** — CSV row validation — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-064** — Provider key format — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-065** — DB connection live — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-066** — App URL valid HTTPS — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-067** — Timezone valid — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-068** — Contact email valid — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-069** — Contact message max — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-070** — CSRF token present — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-071** — Rate-limit check — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-072** — Honeypot empty — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-073** — Turnstile valid — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-074** — Idempotency key present — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-075** — Webhook signature valid — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-076** — IP allowlisted (admin) — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-077** — File size total quota — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-078** — Storage quota check — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-079** — Password not reused — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-080** — Account not locked — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-081** — Account not banned — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-082** — Account email verified (where required) — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-083** — Account phone verified (where required) — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-084** — Face-verified (where required) — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-085** — Blocklist not triggered — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-086** — Location allowed country — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-087** — Sanctioned-country block — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-088** — Minimum profile completeness — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-089** — Chat credits sufficient — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-090** — Subscription active — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-091** — Referral code valid — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-092** — Date not in future (DOB) — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-093** — Unicode normalization — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-094** — XSS sanitization — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-095** — SQL parameter binding — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-096** — Duplicate email alias detection — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-097** — Duplicate phone detection — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-098** — Duplicate face hash detection — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-099** — Device fingerprint duplicate limit — acceptance: rule enforced server-side with a friendly, localised error message
+- [ ] **F-VAL-100** — IP registration limit — acceptance: rule enforced server-side with a friendly, localised error message
+
+## F-ERR — Error States & Empty States (§37)
+
+- [ ] **F-ERR-001** — 404 page styled — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-002** — 500 page styled — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-003** — 503 maintenance styled — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-004** — 419 session-expired — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-005** — 429 rate-limit page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-006** — Validation error summary — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-007** — Field-level error messages — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-008** — Network-offline banner — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-009** — WebSocket reconnect banner — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-010** — Payment failure page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-011** — Payment timeout page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-012** — M-Pesa cancel page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-013** — M-Pesa timeout page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-014** — Verification failure page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-015** — Camera-permission-denied page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-016** — Browser-unsupported page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-017** — Empty inbox state — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-018** — Empty matches state — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-019** — Empty search state — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-020** — Empty notifications state — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-021** — Empty credits state — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-022** — Empty saved-searches state — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-023** — Empty photos state — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-024** — Empty reviews state (admin) — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-025** — Empty reports state (admin) — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-026** — Empty queue state — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-027** — Installer failure page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-028** — DB-connection-failed page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-029** — Provider-down banner — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-030** — Upload-failed inline — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-031** — Message-send-failed inline — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-032** — Blocked-user notice — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-033** — Account-suspended notice — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-034** — Account-shadow-banned notice — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-035** — Unverified-restriction modal — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-036** — 18+ gate page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-037** — Geo-blocked page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-038** — Installer-already-installed page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-039** — Session-conflict page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-040** — CSRF-mismatch friendly page — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-041** — Duplicate-account warning — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-042** — Insufficient-credits modal — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-043** — Premium-required modal — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-044** — Verified-only-to-message modal — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-045** — Trial-expired modal — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-046** — Coupon-invalid inline — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-047** — Coupon-expired inline — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-048** — Unsupported-currency notice — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-049** — Idempotency-conflict notice — acceptance: state page/modal exists with brand styling and a clear recovery action
+- [ ] **F-ERR-050** — Provider-timeout notice — acceptance: state page/modal exists with brand styling and a clear recovery action
+
+## F-AUD — Audit Events (§38)
+
+- [ ] **F-AUD-001** — User registered — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-002** — Email verified — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-003** — Phone verified — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-004** — Login success — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-005** — Login failure — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-006** — Logout — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-007** — Password changed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-008** — Email changed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-009** — Phone changed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-010** — 2FA enabled — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-011** — 2FA disabled — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-012** — Recovery code used — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-013** — Device trusted — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-014** — Device revoked — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-015** — Face verification submitted — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-016** — Face verification passed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-017** — Face verification failed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-018** — Face re-verification triggered — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-019** — ID verification submitted — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-020** — Profile updated — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-021** — Photo uploaded — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-022** — Photo deleted — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-023** — Photo flagged — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-024** — Profile viewed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-025** — Search performed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-026** — Match created — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-027** — Match removed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-028** — Message sent — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-029** — Message edited — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-030** — Message deleted — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-031** — Message reported — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-032** — User blocked — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-033** — User unblocked — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-034** — User reported — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-035** — Report reviewed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-036** — Report actioned — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-037** — Report dismissed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-038** — Strike issued — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-039** — Shadow-ban issued — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-040** — Hard-ban issued — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-041** — Ban appealed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-042** — Ban upheld — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-043** — Ban reversed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-044** — Package purchased — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-045** — Subscription started — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-046** — Subscription renewed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-047** — Subscription cancelled — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-048** — Refund issued — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-049** — Credit granted — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-050** — Credit consumed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-051** — Coupon redeemed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-052** — Referral credited — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-053** — Payment initiated — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-054** — Payment succeeded — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-055** — Payment failed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-056** — Webhook received — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-057** — Webhook signature failed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-058** — Currency converted — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-059** — FX rate updated — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-060** — SMS sent — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-061** — SMS failed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-062** — Email sent — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-063** — Email failed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-064** — Push sent — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-065** — AI provider called — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-066** — AI provider failed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-067** — AI provider disabled — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-068** — AI global kill switch — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-069** — Admin login — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-070** — Admin login failure — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-071** — Admin impersonation — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-072** — Admin user edited — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-073** — Admin user banned — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-074** — Admin user unbanned — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-075** — Admin refund — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-076** — Admin credit grant — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-077** — Admin coupon created — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-078** — Admin package created — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-079** — Admin CMS updated — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-080** — Admin template updated — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-081** — Admin provider toggled — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-082** — Admin feature-flag toggled — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-083** — Admin maintenance mode — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-084** — Admin export performed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-085** — Admin bulk SMS sent — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-086** — Admin bulk email sent — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-087** — Data export requested — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-088** — Data deletion requested — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-089** — Data deletion completed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-090** — Consent given — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-091** — Consent withdrawn — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-092** — Installer run — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-093** — Installer completed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-094** — Installer locked — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-095** — Backup created — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-096** — Restore performed — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-097** — Queue retry — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-098** — Cron run — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-099** — Scheduler failure — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+- [ ] **F-AUD-100** — Security header violation — acceptance: audit row written with actor, subject, action key and context (AuditEvents registry)
+
+## F-TEM-E — Email Templates (§39)
+
+- [ ] **F-TEM-E-001** — Welcome — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-002** — Verify-email — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-003** — Verify-email reminder — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-004** — Password-reset — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-005** — Password-changed notice — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-006** — Login-new-device — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-007** — Login-new-country — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-008** — 2FA-enabled — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-009** — 2FA-disabled — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-010** — OTP fallback — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-011** — Verification-success — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-012** — Verification-failure — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-013** — Re-verification reminder — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-014** — Profile-incomplete nudge — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-015** — First-match — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-016** — New-match — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-017** — New-message digest — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-018** — Unread-message reminder — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-019** — Like-received — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-020** — Super-like-received — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-021** — Who-liked-you — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-022** — Profile-viewed (premium) — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-023** — Saved-search-new-results — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-024** — Subscription-confirmation — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-025** — Subscription-renewed — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-026** — Subscription-payment-failed — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-027** — Subscription-cancelled — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-028** — Payment-receipt — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-029** — Refund-confirmation — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-030** — Credit-granted — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-031** — Coupon-applied — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-032** — Referral-joined — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-033** — Referral-credited — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-034** — Abandoned-checkout — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-035** — Report-received — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-036** — Report-resolved — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-037** — Account-strike — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-038** — Account-suspended — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-039** — Account-banned — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-040** — Ban-appeal-received — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-041** — Ban-appeal-decision — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-042** — Account-reinstated — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-043** — Data-export-ready — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-044** — Data-deletion-confirmed — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-045** — Consent-withdrawn — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-046** — Broadcast-newsletter — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-047** — Trust-tips — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-048** — Scam-alert — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-049** — Re-engagement — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-050** — Birthday-greeting — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-051** — Account-deletion-scheduled — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-052** — Payment-disputed — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-053** — Verification-needed-to-chat — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-054** — Installer-test — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-055** — Admin-alert-provider-down — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-056** — Admin-alert-queue-failures — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-057** — Admin-alert-fraud-spike — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-058** — Admin-alert-cron-fail — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-059** — Admin-daily-report — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+- [ ] **F-TEM-E-060** — Admin-weekly-report — acceptance: template exists in EN+SW, fires at its trigger event, and lands in email_logs
+
+## F-TEM-S — SMS Templates (§40)
+
+- [ ] **F-TEM-S-001** — OTP — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-002** — Phone-verified — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-003** — Login-alert — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-004** — Password-changed — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-005** — Verification-success — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-006** — Payment-success — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-007** — Payment-failed — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-008** — Subscription-renewed — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-009** — Subscription-expiring — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-010** — Refund — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-011** — Credit-low — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-012** — New-match — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-013** — New-message — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-014** — Report-received — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-015** — Account-strike — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-016** — Account-suspended — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-017** — Ban-notice — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-018** — Appeal-decision — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-019** — Broadcast-general — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-020** — Broadcast-promo — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-021** — Trust-tip — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-022** — Scam-alert — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-023** — Installer-test — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-024** — Admin-alert — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+- [ ] **F-TEM-S-025** — Opt-out-confirmation — acceptance: SMS template exists in EN+SW, GSM-7 length-safe, and lands in sms_logs
+
+## F-TEM-P — Push Notification Templates (§41)
+
+- [ ] **F-TEM-P-001** — New-match — acceptance: push template exists with deep link and per-user preference gate
+- [ ] **F-TEM-P-002** — New-message — acceptance: push template exists with deep link and per-user preference gate
+- [ ] **F-TEM-P-003** — Like-received — acceptance: push template exists with deep link and per-user preference gate
+- [ ] **F-TEM-P-004** — Super-like — acceptance: push template exists with deep link and per-user preference gate
+- [ ] **F-TEM-P-005** — Subscription-expiring — acceptance: push template exists with deep link and per-user preference gate
+- [ ] **F-TEM-P-006** — Payment-failed — acceptance: push template exists with deep link and per-user preference gate
+- [ ] **F-TEM-P-007** — Verification-needed — acceptance: push template exists with deep link and per-user preference gate
+- [ ] **F-TEM-P-008** — Verification-approved — acceptance: push template exists with deep link and per-user preference gate
+- [ ] **F-TEM-P-009** — Report-status — acceptance: push template exists with deep link and per-user preference gate
+- [ ] **F-TEM-P-010** — Broadcast — acceptance: push template exists with deep link and per-user preference gate
+
+## F-CUR — Currency × Payment Method Matrix (§42)
+
+- [ ] **F-CUR-001** — KES × M-Pesa — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-002** — KES × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-003** — KES × Paystack — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-004** — KES × Pesapal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-005** — KES × SnapCashPay — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-006** — KES × PayPal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-007** — USD × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-008** — USD × PayPal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-009** — USD × Paystack — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-010** — USD × Pesapal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-011** — USD × SnapCashPay — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-012** — EUR × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-013** — EUR × PayPal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-014** — GBP × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-015** — GBP × PayPal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-016** — CAD × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-017** — CAD × PayPal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-018** — AUD × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-019** — AUD × PayPal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-020** — AED × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-021** — AED × PayPal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-022** — ZAR × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-023** — ZAR × Paystack — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-024** — NGN × Paystack — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-025** — NGN × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-026** — UGX × Pesapal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-027** — TZS × Pesapal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-028** — RWF × Pesapal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-029** — MWK × Pesapal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-030** — ZMW × Pesapal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-031** — INR × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-032** — INR × PayPal — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-033** — JPY × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-034** — CHF × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-035** — SEK × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-036** — NOK × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-037** — DKK × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-038** — PLN × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-039** — BRL × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-040** — MXN × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-041** — SGD × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-042** — HKD × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-043** — NZD × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-044** — SAR × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-045** — QAR × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-046** — KWD × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-047** — BHD × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-048** — OMR × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-049** — TRY × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+- [ ] **F-CUR-050** — ILS × Stripe — acceptance: combination supported end-to-end: quoted price, charge, FX snapshot, receipt and reconciliation
+
+## F-ROUTE — Country × Provider Routing (§43)
+
+- [ ] **F-ROUTE-001** — Kenya → Africa's Talking SMS — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-002** — Kenya → M-Pesa payment — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-003** — Kenya → KES display — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-004** — Nigeria → Termii SMS — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-005** — Nigeria → Paystack payment — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-006** — Nigeria → NGN display — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-007** — Ghana → Hubtel SMS — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-008** — Ghana → Paystack payment — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-009** — South Africa → BulkSMS — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-010** — South Africa → Stripe — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-011** — Uganda → Africa's Talking — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-012** — Uganda → Pesapal — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-013** — Tanzania → Africa's Talking — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-014** — Tanzania → Pesapal — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-015** — Rwanda → Africa's Talking — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-016** — Rwanda → Pesapal — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-017** — USA → Twilio SMS — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-018** — USA → Stripe payment — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-019** — USA → USD display — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-020** — UK → Vonage SMS — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-021** — UK → Stripe — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-022** — UK → GBP display — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-023** — Canada → Twilio — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-024** — Canada → Stripe — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-025** — Canada → CAD display — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-026** — Australia → Twilio — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-027** — Australia → Stripe — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-028** — Australia → AUD display — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-029** — UAE → Twilio — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-030** — UAE → Stripe — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-031** — UAE → AED display — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-032** — Saudi → Twilio — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-033** — Saudi → Stripe — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-034** — Saudi → SAR display — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-035** — Germany → Twilio — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-036** — Germany → Stripe — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-037** — Germany → EUR display — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-038** — France → Twilio — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-039** — France → Stripe — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-040** — France → EUR display — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-041** — Netherlands → Twilio — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-042** — Netherlands → Stripe — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-043** — Netherlands → EUR display — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-044** — Ireland → Twilio — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-045** — Ireland → Stripe — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-046** — Ireland → EUR display — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-047** — India → TextLocal — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-048** — India → Stripe — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-049** — India → INR display — acceptance: routing resolves per country via CountryRouter with documented fallback
+- [ ] **F-ROUTE-050** — Unknown → Stripe default — acceptance: routing resolves per country via CountryRouter with documented fallback
+
+## F-RPT — Report Types & Workflows (§44)
+
+- [ ] **F-RPT-001** — Fake profile report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-002** — Catfish report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-003** — Money request report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-004** — Sextortion report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-005** — Harassment report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-006** — Hate speech report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-007** — Spam report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-008** — Underage report (urgent) — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-009** — Non-consensual image report (urgent) — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-010** — Impersonation report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-011** — Stolen photo report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-012** — Off-platform payment report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-013** — Crypto scam report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-014** — Visa scam report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-015** — Romance scam report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-016** — Threat report (urgent) — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-017** — Drug solicitation report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-018** — Prostitution report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-019** — Extremism report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-020** — Self-harm concern report — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-021** — Urgent-queue routing — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-022** — SLA timer — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-023** — Reviewer assignment — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-024** — Reviewer notes — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-025** — Escalation — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-026** — Reporter acknowledgment — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-027** — Reporter status updates — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-028** — Reported-user notice (policy) — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-029** — Evidence attachment — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-030** — Message context capture — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-031** — Profile snapshot capture — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-032** — Actions: warn — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-033** — Actions: strike — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-034** — Actions: shadow-ban — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-035** — Actions: hard-ban — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-036** — Actions: no-action — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-037** — Actions: escalate-to-human — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-038** — Actions: legal-hold — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-039** — Appeal link in decision email — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+- [ ] **F-RPT-040** — Appeal review SLA — acceptance: report type/workflow step implemented with audit trail and SLA tracking
+
+## F-SCAM — Scam-Phrase Categories (§45)
+
+- [ ] **F-SCAM-001** — "Send me money" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-002** — "Send airtime" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-003** — "M-Pesa number" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-004** — "Western Union" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-005** — "MoneyGram" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-006** — "Bitcoin" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-007** — "Crypto wallet" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-008** — "USDT" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-009** — "Gift card" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-010** — "iTunes card" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-011** — "Steam card" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-012** — "Bank transfer" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-013** — "Customs fee" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-014** — "Visa fee" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-015** — "Hospital bill" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-016** — "Emergency" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-017** — "Stranded" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-018** — "Flight ticket" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-019** — "Toll fee" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-020** — "Investment opportunity" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-021** — "Guaranteed returns" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-022** — "Double your money" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-023** — "Foreign prince" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-024** — "Inheritance" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-025** — "Oil rig" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-026** — "Military deployment" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-027** — "UN worker" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-028** — "Doctor abroad" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-029** — "Model agency" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-030** — "Sugar daddy" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-031** — "Sugar mummy" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-032** — "Sponsor" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-033** — "Send nudes" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-034** — "Video call on WhatsApp" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-035** — "Move to WhatsApp" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-036** — "Move to Telegram" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-037** — "Instagram DM" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-038** — "Off-platform" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-039** — "Delete this app" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-040** — "Don't tell anyone" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-041** — "I love you" too early (pattern) — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-042** — "My love" too early — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-043** — "My dear" too early — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-044** — "Age is just a number" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-045** — "I'm 17" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-046** — "Under 18" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-047** — "Meet at my place first" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-048** — "Send location" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-049** — "Copy this link" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+- [ ] **F-SCAM-050** — "Click this link" — acceptance: phrase/pattern matched deterministically by SafetyRulesEngine with category weight (no AI required)
+
+## F-A11Y — Accessibility States (§46)
+
+- [ ] **F-A11Y-001** — Semantic HTML landmarks — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-002** — Skip-to-content link — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-003** — Keyboard navigation — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-004** — Focus visible styles — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-005** — Focus order logical — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-006** — ARIA labels on icons — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-007** — ARIA live regions for chat — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-008** — ARIA for form errors — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-009** — Form labels associated — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-010** — Error messages near fields — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-011** — Color contrast AA — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-012** — Color contrast AAA for text — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-013** — Reduced motion respect — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-014** — Dark mode contrast — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-015** — Screen-reader test VoiceOver — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-016** — Screen-reader test NVDA — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-017** — Screen-reader test TalkBack — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-018** — Verification audio guidance — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-019** — Verification text guidance — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-020** — Large-text mode — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-021** — High-contrast mode — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-022** — Dyslexia-friendly font toggle — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-023** — Captions on videos — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-024** — Alt text on images — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-025** — Alt text editable by user — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-026** — Photo-caption field — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-027** — Voice input support — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-028** — Touch target size — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-029** — Zoom to 200% usable — acceptance: accessibility criterion verified in the a11y sweep with evidence
+- [ ] **F-A11Y-030** — Reflow at 320px width — acceptance: accessibility criterion verified in the a11y sweep with evidence
+
+## F-CHAT3 — WhatsApp-Style Chat Extras (§47)
+
+- [ ] **F-CHAT3-001** — Message delivery ticks (sent/delivered/read) — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-002** — Reply-to-message swiping — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-003** — Long-press context menu — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-004** — Swipe-to-archive — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-005** — Swipe-to-delete — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-006** — Swipe-to-mute — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-007** — Chat wallpaper options — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-008** — Font size per-chat — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-009** — Contact info sheet — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-010** — Media gallery per-chat — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-011** — Search-in-chat — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-012** — Jump-to-message — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-013** — Message forwarding — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-014** — Multi-select messages — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-015** — Copy-message — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-016** — Share-message externally — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-017** — Share-location option — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-018** — Live-location temporary share — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-019** — Contact card share — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-020** — Poll creation — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-021** — Poll voting — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-022** — Event creation in chat — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-023** — Event RSVP — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-024** — Chat lock/biometric — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-025** — Disappearing messages — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-026** — Disappearing timer options — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-027** — Screenshot detection — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-028** — Chat backup (self) — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-029** — Chat restore — acceptance: chat extra works on mobile and desktop without breaking send flow
+- [ ] **F-CHAT3-030** — Draft messages — acceptance: chat extra works on mobile and desktop without breaking send flow
+
+## F-MEDIA — Video & Voice (§48)
+
+- [ ] **F-MEDIA-001** — Voice call signaling — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-002** — Video call signaling — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-003** — WebRTC TURN/STUN config — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-004** — Call accept/decline UI — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-005** — Call history — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-006** — Call duration display — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-007** — Call quality indicator — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-008** — Call recording consent — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-009** — Call report abuse — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-010** — Voice message record — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-011** — Voice message playback — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-012** — Voice message waveform — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-013** — Voice message speed — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-014** — Video note record — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-015** — Video note playback — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-016** — In-call mute — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-017** — In-call camera toggle — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-018** — In-call screen share (opt) — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-019** — In-call blur background — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+- [ ] **F-MEDIA-020** — In-call end call — acceptance: call/media feature works with consent capture and a graceful no-WebRTC fallback
+
+## F-PROF2 — Profile & Social Extras (§49)
+
+- [ ] **F-PROF2-001** — Profile themes (premium) — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-002** — Profile music (premium) — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-003** — Profile highlights — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-004** — Profile story (24h) — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-005** — Profile posts feed — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-006** — Profile likes — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-007** — Profile comments — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-008** — Profile shares — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-009** — Profile verification badge display — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-010** — Profile online-now indicator — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-011** — Profile last-active indicator — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-012** — Profile photo lightbox — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-013** — Profile photo zoom — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-014** — Profile photo swipe — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-015** — Profile report button — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-016** — Profile block button — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-017** — Profile share button — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-018** — Profile QR code share — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-019** — Profile URL slug — acceptance: profile extra renders and respects privacy/visibility settings
+- [ ] **F-PROF2-020** — Profile SEO meta — acceptance: profile extra renders and respects privacy/visibility settings
+
+## F-GROW — Onboarding A/B & Growth (§50)
+
+- [ ] **F-GROW-001** — A/B framework (database-driven) — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-002** — Experiment assignment — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-003** — Experiment results dashboard — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-004** — Signup-conversion tracking — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-005** — Verification-conversion tracking — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-006** — Upgrade-conversion tracking — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-007** — Referral program — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-008** — Referral link tracking — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-009** — Referral reward tiers — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-010** — Invite-friends email — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-011** — Invite-friends SMS — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-012** — Social share buttons — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-013** — SEO landing pages per country — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-014** — SEO landing pages per city — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-015** — Blog module — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-016** — FAQ module — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-017** — Testimonials module — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-018** — Success-stories module — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-019** — Newsletter signup — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+- [ ] **F-GROW-020** — Exit-intent survey — acceptance: growth feature tracks conversion, is toggleable, and never blocks core flows
+
+## F-ANLY — Analytics & Tracking (§51)
+
+- [ ] **F-ANLY-001** — Self-hosted analytics (privacy) — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-002** — Optional GA4 integration — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-003** — Optional Meta Pixel — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-004** — Optional TikTok Pixel — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-005** — Event tracking schema — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-006** — Funnel tracking — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-007** — Retention cohort tracking — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-008** — DAU/MAU — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-009** — Conversion funnels — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-010** — Revenue analytics — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-011** — LTV estimation — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-012** — Churn analytics — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-013** — Provider cost analytics — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-014** — SMS cost analytics — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-015** — Email deliverability analytics — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-016** — Consent-gated tracking — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-017** — Tracking opt-out toggle — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-018** — Tracking data retention policy — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-019** — IP anonymization — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+- [ ] **F-ANLY-020** — Cookie consent enforcement — acceptance: analytics event recorded consent-gated with IP anonymisation and opt-out
+
+## F-AISUP — AI Support Tasks (Non-Structural) (§52)
+
+- [ ] **F-AISUP-001** — Moderation second-opinion — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-002** — Scam-phrase confidence score — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-003** — Translation assist (opt-in) — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-004** — Profile-text spelling assist — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-005** — Bio-suggestion assist — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-006** — Photo-caption suggestion — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-007** — Recommendation re-ranking assist — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-008** — Chat-starter suggestion — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-009** — Voice transcription (opt-in) — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-010** — Voice-message summary — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-011** — Search query suggestion — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-012** — Onboarding guidance chatbot — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-013** — Help-center search assist — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-014** — Verification liveness scoring assist — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-015** — Face-match scoring assist — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-016** — Fraud score enrichment — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-017** — Photo NSFW detection assist — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-018** — Duplicate-photo detection assist — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-019** — Sentiment flag (harassment) — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-020** — Report severity suggestion — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-021** — Admin-queue triage suggestion — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-022** — Translate report for reviewer — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-023** — Translate appeal for reviewer — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-024** — Summarize user history (admin) — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-025** — Summarize chat thread (admin, consent) — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-026** — Draft admin reply — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-027** — Draft trust-tip content — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-028** — Draft blog outline — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-029** — Generate FAQ suggestions — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+- [ ] **F-AISUP-030** — All AI tasks have disable toggle + non-AI fallback — acceptance: AI assist has a disable toggle AND a non-AI fallback (F-CORE-030); site works with it off
+
+## F-TRUSTSELL — Social Proof & Trust Sales (§53)
+
+- [ ] **F-TRUSTSELL-001** — Trust Center homepage — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-002** — "How we verify" explainer page — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-003** — "Live face check" video explainer — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-004** — Security badges above fold — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-005** — SSL/HTTPS badge — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-006** — "Verified members only" messaging — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-007** — Verification statistics (aggregate) — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-008** — Scam-prevention statistics — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-009** — Moderation-team page — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-010** — Report-easy CTA — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-011** — Safety pledge copy — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-012** — Data-protection badges (GDPR, DPA) — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-013** — Secure-payment badges — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-014** — Payment-provider logos — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-015** — M-Pesa official logo (with permission) — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-016** — Press mentions page (CMS) — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-017** — Testimonials page (CMS) — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-018** — Success stories with verified badges — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-019** — FAQ trust section — acceptance: trust content live on site, CMS-managed, and design-matched
+- [ ] **F-TRUSTSELL-020** — Public incident report (transparency) — acceptance: trust content live on site, CMS-managed, and design-matched
+
+## F-QA2 — Testing Deep (§54)
+
+- [ ] **F-QA2-001** — Unit: currency conversion — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-002** — Unit: age calc — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-003** — Unit: distance calc — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-004** — Unit: phone normalization — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-005** — Unit: scam-regex — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-006** — Unit: coupon validation — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-007** — Unit: referral credit — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-008** — Feature: registration end-to-end — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-009** — Feature: verification state machine — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-010** — Feature: chat credit gating — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-011** — Feature: M-Pesa STK success — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-012** — Feature: M-Pesa STK failure — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-013** — Feature: M-Pesa callback idempotency — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-014** — Feature: Stripe webhook — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-015** — Feature: PayPal webhook — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-016** — Feature: Paystack webhook — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-017** — Feature: Pesapal IPN — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-018** — Feature: SnapCashPay webhook — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-019** — Feature: report flow — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-020** — Feature: ban flow — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-021** — Feature: appeal flow — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-022** — Feature: block flow — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-023** — Feature: search filters — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-024** — Feature: saved search alerts — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-025** — Feature: notification fallback — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-026** — Feature: SMS failover — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-027** — Feature: email failover — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-028** — Feature: AI failover — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-029** — Feature: installer success path — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-030** — Feature: installer failure path — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-031** — Browser: onboarding mobile — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-032** — Browser: onboarding desktop — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-033** — Browser: chat mobile — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-034** — Browser: chat desktop — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-035** — Browser: verification mocked camera — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-036** — Browser: payment mock — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-037** — Load: 1000 concurrent chat — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-038** — Load: search under load — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-039** — Load: payment burst — acceptance: automated test (or recorded manual/load run) green in CI checklist
+- [ ] **F-QA2-040** — Security: OWASP scan — acceptance: automated test (or recorded manual/load run) green in CI checklist
+
+## F-FLAG — Feature Flag & Config (§55)
+
+- [ ] **F-FLAG-001** — Global AI toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-002** — Global payments toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-003** — Global SMS toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-004** — Global email toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-005** — Global chat toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-006** — Global verification enforcement toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-007** — Country availability toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-008** — Premium-tier toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-009** — Boost toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-010** — Video call toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-011** — Voice call toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-012** — Stories toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-013** — Posts toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-014** — Referral program toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-015** — A/B experiment toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-016** — Maintenance mode toggle — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-017** — Registration open/closed — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-018** — Invite-only mode — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-019** — Verified-only mode — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-020** — Kenya-only mode — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-021** — Diaspora-only mode — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-022** — Rate-limit config — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-023** — Verification threshold config — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-024** — AI latency budget config — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-025** — AI cost cap config — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-026** — Free-message quota config — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-027** — Credit consumption rate config — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-028** — FX refresh interval config — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-029** — Backup schedule config — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+- [ ] **F-FLAG-030** — Provider fallback order config — acceptance: flag/setting configurable at runtime via FeatureFlags/Settings and gates its behaviour
+
+## F-DB — Database Schema (§56)
+
+- [ ] **F-DB-001** — users — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-002** — profiles — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-003** — profile_photos — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-004** — profile_interests — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-005** — profile_languages — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-006** — verification_attempts — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-007** — verification_frames — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-008** — face_hashes — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-009** — id_documents — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-010** — devices — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-011** — sessions — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-012** — login_history — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-013** — trusted_devices — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-014** — 2fa_secrets — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-015** — recovery_codes — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-016** — consents — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-017** — data_requests — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-018** — deletion_requests — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-019** — blocks — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-020** — matches — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-021** — likes — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-022** — super_likes — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-023** — profile_views — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-024** — conversations — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-025** — conversation_participants — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-026** — messages — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-027** — message_reactions — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-028** — message_attachments — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-029** — message_edits — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-030** — message_deletions — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-031** — voice_notes — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-032** — calls — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-033** — call_events — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-034** — packages — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-035** — package_versions — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-036** — subscriptions — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-037** — subscription_events — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-038** — credits — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-039** — credit_transactions — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-040** — coupons — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-041** — coupon_redemptions — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-042** — referrals — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-043** — referral_rewards — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-044** — transactions — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-045** — payment_methods — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-046** — payment_attempts — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-047** — webhook_events — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-048** — invoices — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-049** — refunds — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-050** — disputes — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-051** — currency_rates — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-052** — countries — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-053** — cities — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-054** — timezones — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-055** — locales — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-056** — translation_keys — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-057** — translations — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-058** — notifications — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-059** — notification_preferences — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-060** — email_logs — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-061** — sms_logs — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-062** — push_logs — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-063** — email_templates — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-064** — sms_templates — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-065** — push_templates — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-066** — reports — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-067** — report_evidence — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-068** — report_actions — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-069** — strikes — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-070** — bans — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-071** — ban_appeals — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-072** — shadow_bans — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-073** — scam_phrases — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-074** — moderation_rules — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-075** — moderation_rule_versions — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-076** — moderation_queue — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-077** — moderation_notes — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-078** — ai_providers — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-079** — ai_usage_logs — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-080** — ai_fallbacks — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-081** — sms_providers — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-082** — sms_routes — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-083** — email_providers — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-084** — payment_providers — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-085** — payment_provider_countries — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-086** — feature_flags — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-087** — feature_flag_overrides — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-088** — experiments — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-089** — experiment_assignments — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-090** — audit_logs — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-091** — admin_users — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-092** — admin_notes — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-093** — admin_tags — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-094** — admin_actions — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-095** — cms_pages — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-096** — cms_revisions — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-097** — blog_posts — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-098** — faqs — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-099** — testimonials — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+- [ ] **F-DB-100** — success_stories — acceptance: table exists with columns, indexes on FKs/hot filters, and model casts documented
+
+## F-MIG — Migrations & Seeders (§57)
+
+- [ ] **F-MIG-001** — users migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-002** — profiles migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-003** — photos migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-004** — verification migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-005** — payments migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-006** — subscriptions migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-007** — credits migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-008** — coupons migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-009** — transactions migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-010** — webhooks migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-011** — chat migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-012** — calls migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-013** — reports migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-014** — bans migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-015** — appeals migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-016** — moderation migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-017** — ai migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-018** — sms migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-019** — email migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-020** — audit migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-021** — cms migration — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-022** — countries seeder — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-023** — currencies seeder — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-024** — scam_phrases seeder — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-025** — moderation_rules seeder — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-026** — packages seeder — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-027** — email_templates seeder — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-028** — sms_templates seeder — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-029** — ai_providers seeder — acceptance: migration/seeder runs clean up and down with deterministic data
+- [ ] **F-MIG-030** — sms_providers seeder — acceptance: migration/seeder runs clean up and down with deterministic data
+
+## F-API — API Routes (§58)
+
+- [ ] **F-API-001** — POST /api/auth/register — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-002** — POST /api/auth/login — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-003** — POST /api/auth/refresh — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-004** — POST /api/auth/logout — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-005** — GET /api/me — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-006** — PATCH /api/me — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-007** — POST /api/me/photos — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-008** — DELETE /api/me/photos/{id} — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-009** — POST /api/me/verify-face — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-010** — GET /api/me/verification-status — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-011** — POST /api/me/devices — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-012** — DELETE /api/me/devices/{id} — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-013** — GET /api/discover — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-014** — POST /api/likes — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-015** — POST /api/super-likes — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-016** — POST /api/matches/{id}/unmatch — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-017** — GET /api/matches — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-018** — GET /api/conversations — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-019** — POST /api/conversations — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-020** — GET /api/conversations/{id}/messages — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-021** — POST /api/conversations/{id}/messages — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-022** — PATCH /api/messages/{id} — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-023** — DELETE /api/messages/{id} — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-024** — POST /api/messages/{id}/reactions — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-025** — POST /api/conversations/{id}/read — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-026** — POST /api/reports — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-027** — POST /api/blocks — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-028** — DELETE /api/blocks/{id} — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-029** — GET /api/packages — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-030** — POST /api/checkout/stripe — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-031** — POST /api/checkout/paypal — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-032** — POST /api/checkout/mpesa — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-033** — POST /api/checkout/paystack — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-034** — POST /api/checkout/pesapal — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-035** — POST /api/checkout/snapcash — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-036** — POST /api/webhooks/stripe — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-037** — POST /api/webhooks/paypal — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-038** — POST /api/webhooks/mpesa — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-039** — POST /api/webhooks/paystack — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-040** — POST /api/webhooks/pesapal — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-041** — POST /api/webhooks/snapcash — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-042** — GET /api/me/credits — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-043** — GET /api/me/subscriptions — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-044** — POST /api/me/data-export — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-045** — POST /api/me/delete — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-046** — GET /api/countries — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-047** — GET /api/currencies — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-048** — GET /api/faqs — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-049** — POST /api/contact — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+- [ ] **F-API-050** — GET /api/health — acceptance: endpoint responds per OpenAPI contract with Sanctum auth, validation and rate limit
+
+## F-MW — Middleware (§59)
+
+- [ ] **F-MW-001** — Auth — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-002** — Guest — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-003** — Verified email — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-004** — Verified phone — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-005** — Face-verified — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-006** — Age 18+ — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-007** — Country allowlist — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-008** — Shadow-ban hide — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-009** — Hard-ban block — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-010** — Rate-limit auth — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-011** — Rate-limit chat — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-012** — Rate-limit search — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-013** — Rate-limit report — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-014** — Rate-limit payment — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-015** — CSRF — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-016** — Turnstile — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-017** — Admin role — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-018** — Admin 2FA — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-019** — Admin IP allowlist — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-020** — Installer-lock — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-021** — Maintenance allowlist — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-022** — Locale detect — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-023** — Currency detect — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-024** — Timezone detect — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-025** — Security headers — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-026** — Signed URL — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-027** — Idempotency — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-028** — Webhook signature — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-029** — Feature-flag check — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-030** — Subscription active — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-031** — Credits sufficient — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-032** — Verified-only messaging — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-033** — Blocklist check — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-034** — Session idle timeout — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-035** — Force password change — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-036** — Force verification — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-037** — Force consent — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-038** — Force profile complete — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-039** — Geo-block — acceptance: middleware enforced on matching routes with a friendly redirect/403
+- [ ] **F-MW-040** — API throttle — acceptance: middleware enforced on matching routes with a friendly redirect/403
+
+## F-POL — Policies (§60)
+
+- [ ] **F-POL-001** — UserPolicy view — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-002** — UserPolicy update — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-003** — UserPolicy delete — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-004** — ProfilePolicy view — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-005** — ProfilePolicy update — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-006** — PhotoPolicy update — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-007** — PhotoPolicy delete — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-008** — MessagePolicy view — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-009** — MessagePolicy create — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-010** — MessagePolicy update — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-011** — MessagePolicy delete — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-012** — ConversationPolicy view — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-013** — ConversationPolicy create — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-014** — ReportPolicy view — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-015** — ReportPolicy create — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-016** — ReportPolicy manage — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-017** — BanPolicy manage — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-018** — AppealPolicy create — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-019** — AppealPolicy manage — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-020** — PackagePolicy manage — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-021** — CouponPolicy manage — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-022** — TransactionPolicy view — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-023** — RefundPolicy manage — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-024** — ProviderPolicy manage — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-025** — FeatureFlagPolicy manage — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-026** — CmsPagePolicy manage — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-027** — AuditLogPolicy view — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-028** — ExportPolicy create — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-029** — DeletionPolicy create — acceptance: policy gates the action with deny-by-default and is covered by a test
+- [ ] **F-POL-030** — InstallerPolicy — acceptance: policy gates the action with deny-by-default and is covered by a test
+
+## F-EVT — Events & Listeners (§61)
+
+- [ ] **F-EVT-001** — UserRegistered — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-002** — UserVerifiedEmail — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-003** — UserVerifiedPhone — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-004** — UserFaceVerified — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-005** — UserFaceVerificationFailed — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-006** — UserLoggedIn — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-007** — UserLoggedInNewDevice — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-008** — UserPasswordChanged — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-009** — UserProfileUpdated — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-010** — UserPhotoUploaded — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-011** — MatchCreated — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-012** — MatchRemoved — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-013** — LikeSent — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-014** — SuperLikeSent — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-015** — MessageSent — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-016** — MessageRead — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-017** — MessageReported — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-018** — UserBlocked — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-019** — ReportCreated — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-020** — ReportActioned — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-021** — StrikeIssued — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-022** — UserBanned — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-023** — UserShadowBanned — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-024** — BanAppealed — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-025** — BanReversed — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-026** — PaymentInitiated — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-027** — PaymentSucceeded — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-028** — PaymentFailed — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-029** — SubscriptionStarted — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-030** — SubscriptionCancelled — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-031** — RefundIssued — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-032** — CreditsConsumed — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-033** — CreditsGranted — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-034** — CouponRedeemed — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-035** — ReferralCredited — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-036** — SmsSendRequested — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-037** — SmsDelivered — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-038** — SmsFailed — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-039** — EmailSendRequested — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-040** — EmailDelivered — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-041** — EmailBounced — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-042** — PushSendRequested — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-043** — AiCallFailed — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-044** — ProviderDisabled — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-045** — DataExportRequested — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-046** — DataDeletionRequested — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-047** — AdminActionPerformed — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-048** — FeatureFlagChanged — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-049** — QueueJobFailed — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+- [ ] **F-EVT-050** — SchedulerFailed — acceptance: event dispatched at its trigger and listeners run queued/idempotently
+
+## F-JOB — Jobs & Queues (§62)
+
+- [ ] **F-JOB-001** — SendEmailJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-002** — SendSmsJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-003** — SendPushJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-004** — SendBulkEmailJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-005** — SendBulkSmsJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-006** — ProcessPhotoUploadJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-007** — ProcessPhotoVariantsJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-008** — ProcessPhotoNsfwJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-009** — ProcessPhotoDuplicateHashJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-010** — ProcessVerificationFramesJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-011** — ProcessIdOcrJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-012** — ProcessScamScanJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-013** — ProcessTranslationJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-014** — ProcessAiModerationJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-015** — ProcessFraudScoreJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-016** — ProcessPaymentWebhookJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-017** — ProcessMpesaCallbackJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-018** — ProcessStripeWebhookJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-019** — ProcessPaypalWebhookJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-020** — ProcessPaystackWebhookJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-021** — ProcessPesapalIpnJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-022** — ProcessSnapcashWebhookJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-023** — SendReceiptJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-024** — SendInvoiceJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-025** — GenerateReportPdfJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-026** — ExportUserDataJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-027** — DeleteUserDataJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-028** — SyncCurrencyRatesJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-029** — RecalculateMatchScoresJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-030** — SendSavedSearchAlertsJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-031** — SendNotificationDigestJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-032** — SendReengagementJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-033** — VerifyDnsJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-034** — RotateSecretsJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-035** — BackupDatabaseJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-036** — PruneOldLogsJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-037** — PruneOldSessionsJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-038** — PruneOldNotificationsJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-039** — PruneOldVerificationFramesJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-040** — PruneOldAuditLogsJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-041** — HealthCheckProvidersJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-042** — RetryFailedWebhooksJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-043** — ReconcilePaymentsJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-044** — ReconcileSubscriptionsJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-045** — DetectDuplicateAccountsJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-046** — DetectPhotoReuseJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-047** — DetectFaceReuseJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-048** — FlagInactiveUsersJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-049** — SendAdminDailyReportJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+- [ ] **F-JOB-050** — SendAdminWeeklyReportJob — acceptance: job queued (not inline), idempotent, retry-safe, with failure logging
+
+## F-CRON — Scheduled Tasks (§63)
+
+- [ ] **F-CRON-001** — Every minute: queue health check — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-002** — Every minute: retry webhooks — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-003** — Every 5 min: provider health check — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-004** — Every 10 min: currency rate sync — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-005** — Every 15 min: new-match digest — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-006** — Every 30 min: unread-message digest — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-007** — Every hour: saved-search alerts — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-008** — Every hour: session cleanup — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-009** — Every hour: queue restart — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-010** — Every 6 hours: photo-hash recompute — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-011** — Every 6 hours: face-hash recompute — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-012** — Every 12 hours: duplicate-account scan — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-013** — Every 12 hours: photo-reuse scan — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-014** — Daily: admin report — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-015** — Daily: payment reconciliation — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-016** — Daily: subscription reconciliation — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-017** — Daily: re-verification reminders — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-018** — Daily: re-engagement emails — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-019** — Daily: prune old logs — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-020** — Daily: backup DB — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-021** — Daily: backup files — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-022** — Daily: verify backups — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-023** — Daily: send scam-awareness tips — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-024** — Daily: flag inactive users — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-025** — Weekly: admin report — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-026** — Weekly: backup rotate — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-027** — Weekly: secret rotation check — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-028** — Weekly: dependency audit — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-029** — Monthly: retention purge — acceptance: task scheduled on its cadence with logging and failure alerting
+- [ ] **F-CRON-030** — Monthly: financial export — acceptance: task scheduled on its cadence with logging and failure alerting
+
+## F-NOT3 — Notifications Deep (§64)
+
+- [ ] **F-NOT3-001** — In-app notification center — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-002** — Mark one read — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-003** — Mark all read — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-004** — Filter by type — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-005** — Clear all — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-006** — Pagination — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-007** — Real-time push via Reverb — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-008** — Badge counts — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-009** — Mute type — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-010** — Snooze type — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-011** — Notification preference per channel — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-012** — Notification preference per type — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-013** — Notification audit log — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-014** — Admin broadcast in-app — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-015** — Admin broadcast scheduling — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-016** — A/B test notification copy — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-017** — Send-time optimization — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-018** — Quiet hours respects timezone — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-019** — Push permission prompt — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+- [ ] **F-NOT3-020** — Push token refresh handling — acceptance: notification behaviour works with per-channel/per-type preferences and audit
+
+## F-RPTADM — Reporting & Analytics Admin (§65)
+
+- [ ] **F-RPTADM-001** — Revenue by day — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-002** — Revenue by country — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-003** — Revenue by gateway — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-004** — Revenue by package — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-005** — Signups by day — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-006** — Signups by country — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-007** — Verification rate — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-008** — Verification failure rate — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-009** — Churn by tier — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-010** — LTV estimates — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-011** — Messages per user — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-012** — Credits consumed — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-013** — Reports per day — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-014** — Report-action rate — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-015** — Fraud blocks per day — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-016** — SMS cost — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-017** — Email cost — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-018** — AI cost — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-019** — Payment failure rate — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-020** — Refund rate — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-021** — Chargeback rate — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-022** — Provider uptime — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-023** — Provider latency — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-024** — Queue backlog — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-025** — Cron success rate — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-026** — Error rate — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-027** — Active users DAU/MAU — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-028** — Retention D1/D7/D30 — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-029** — Funnel completion — acceptance: admin metric computed from real data with CSV export
+- [ ] **F-RPTADM-030** — CSV export all — acceptance: admin metric computed from real data with CSV export
+
+## F-GDPR — GDPR / DPA Deep (§66)
+
+- [ ] **F-GDPR-001** — Right to access flow — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-002** — Right to rectification flow — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-003** — Right to erasure flow — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-004** — Right to restrict processing — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-005** — Right to data portability — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-006** — Right to object — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-007** — Automated-decision transparency notice — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-008** — Biometric consent separate — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-009** — Biometric consent withdrawal — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-010** — Processor list page — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-011** — Data-retention per category — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-012** — Data-minimization review — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-013** — Privacy-impact assessment doc — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-014** — Breach response plan — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-015** — Breach 72h notification workflow — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-016** — Consent log — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-017** — Consent version log — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-018** — DPO contact — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-019** — Supervisory-authority contact — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-020** — Kenya ODPC contact — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-021** — Data-transfer mechanism doc (SCCs) — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-022** — Third-country transfer map — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-023** — Anonymization of analytics — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-024** — Pseudonymization of logs — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-025** — Encryption-at-rest evidence — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-026** — Access log for PII — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-027** — Deletion certificate — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-028** — Export format JSON/CSV — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-029** — Export bundle ZIP — acceptance: right honoured end-to-end with consent/audit evidence
+- [ ] **F-GDPR-030** — Export delivery secure link — acceptance: right honoured end-to-end with consent/audit evidence
+
+## F-SEO — Search Engine Extras (§67)
+
+- [ ] **F-SEO-001** — Meta title per page — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-002** — Meta description per page — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-003** — OG tags per page — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-004** — Twitter card tags — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-005** — Canonical URLs — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-006** — Sitemap XML generated — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-007** — Robots.txt — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-008** — Structured data JSON-LD — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-009** — Breadcrumbs — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-010** — Hreflang tags EN/SW — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-011** — Country landing pages — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-012** — City landing pages — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-013** — Blog CMS — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-014** — Blog categories — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-015** — Blog tags — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-016** — Blog RSS feed — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-017** — FAQ schema — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-018** — Review schema — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-019** — 301 redirect manager — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-020** — 404 log viewer — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-021** — 404 → 301 suggestions — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-022** — Broken-link scan — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-023** — Image alt text audit — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-024** — Core Web Vitals page — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-025** — Google Search Console verification — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-026** — Bing verification — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-027** — Yandex verification — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-028** — Slug editable — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-029** — Slug history redirects — acceptance: markup/URL generated per page and validated (rich-results friendly)
+- [ ] **F-SEO-030** — Sitemap auto-ping — acceptance: markup/URL generated per page and validated (rich-results friendly)
+
+## F-MEDIA2 — Media Pipeline (§68)
+
+- [ ] **F-MEDIA2-001** — Image upload temp storage — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-002** — MIME sniffing — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-003** — Extension whitelist — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-004** — Virus scan optional — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-005** — EXIF strip — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-006** — GPS strip — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-007** — Orientation correct — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-008** — Resize to max 2000px — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-009** — Generate thumb 200px — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-010** — Generate medium 800px — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-011** — WebP variant — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-012** — AVIF variant — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-013** — Blur placeholder generate — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-014** — CDN push — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-015** — Signed URL access — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-016** — Private storage above webroot — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-017** — Storage quota per user — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-018** — Storage quota per tier — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-019** — Video upload limits — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-020** — Video transcode optional — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-021** — Video thumbnails — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-022** — Audio upload limits — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-023** — Audio transcode optional — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-024** — Attachment virus scan — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-025** — Attachment MIME whitelist — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-026** — Attachment auto-expire — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-027** — Delete from CDN on remove — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-028** — Delete from storage on remove — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-029** — Audit media accesses — acceptance: pipeline step applied on upload with audit and secure storage
+- [ ] **F-MEDIA2-030** — Retention purge job — acceptance: pipeline step applied on upload with audit and secure storage
+
+## F-TEN — Multi-Tenancy Ready (§69)
+
+- [ ] **F-TEN-001** — Single-tenant default — acceptance: country scoping applied at data and UI level with a single-tenant default
+- [ ] **F-TEN-002** — Country-based content separation — acceptance: country scoping applied at data and UI level with a single-tenant default
+- [ ] **F-TEN-003** — Country-based provider routing — acceptance: country scoping applied at data and UI level with a single-tenant default
+- [ ] **F-TEN-004** — Country-based pricing — acceptance: country scoping applied at data and UI level with a single-tenant default
+- [ ] **F-TEN-005** — Country-based legal docs (opt) — acceptance: country scoping applied at data and UI level with a single-tenant default
+- [ ] **F-TEN-006** — Country-based feature flags — acceptance: country scoping applied at data and UI level with a single-tenant default
+- [ ] **F-TEN-007** — Country-based moderation queue — acceptance: country scoping applied at data and UI level with a single-tenant default
+- [ ] **F-TEN-008** — Country-based admin scope — acceptance: country scoping applied at data and UI level with a single-tenant default
+- [ ] **F-TEN-009** — Country-based analytics — acceptance: country scoping applied at data and UI level with a single-tenant default
+- [ ] **F-TEN-010** — Country-based email templates (opt) — acceptance: country scoping applied at data and UI level with a single-tenant default
+
+## F-INS2 — Installer Deep (§70)
+
+- [ ] **F-INS2-001** — Layout validator checks storage above webroot — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-002** — Layout validator checks vendor above webroot — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-003** — Layout validator checks .env above webroot — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-004** — Layout validator checks public_html/index.php — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-005** — Layout validator checks autoload path — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-006** — Permissions checker per folder — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-007** — Fix-permissions instructions page — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-008** — DB connection test with details — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-009** — Migration run output live — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-010** — Migration failure with rollback — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-011** — Seeder optional checkboxes — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-012** — Admin creation with strength check — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-013** — APP_KEY generation — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-014** — APP_URL validation — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-015** — Reverb config step — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-016** — Queue driver config step — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-017** — Redis config step — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-018** — Storage link creation — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-019** — Storage link existence validation — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-020** — Cron docs generation — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-021** — Queue-worker docs generation — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-022** — Supervisor docs (if VPS) — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-023** — Gateway key testing per gateway — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-024** — AI key testing per provider — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-025** — SMS key testing per provider — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-026** — Email key testing per provider — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-027** — Test email delivery — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-028** — Test SMS delivery — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-029** — Test push delivery — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-030** — .env write confirmation — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-031** — .env backup if exists — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-032** — install.lock write — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-033** — Installer route disabled after lock — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-034** — CLI installer for locked re-run — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-035** — Safe re-run detection — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-036** — Environment detection (local/staging/prod) — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-037** — Production safety warnings — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-038** — Debug mode default off in prod — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-039** — Log channel configuration — acceptance: installer step validates, reports clearly, and self-locks correctly
+- [ ] **F-INS2-040** — Health check post-install — acceptance: installer step validates, reports clearly, and self-locks correctly
+
+## F-ANTI — Chat & Notification Anti-Spam (§71)
+
+- [ ] **F-ANTI-001** — Messages-per-minute limit — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-002** — Messages-per-recipient limit — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-003** — New-recipient limit per day — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-004** — Link-only message block — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-005** — Link-per-message limit — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-006** — Phone number detection — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-007** — Email-address detection — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-008** — Social-handle detection — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-009** — Crypto-wallet detection — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-010** — Bank-account detection — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-011** — M-Pesa number detection — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-012** — URL shortener block — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-013** — Repeated-message detection — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-014** — Copy-paste mass-send detection — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-015** — Generic greeting bot pattern — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-016** — Rapid profile-view pattern — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-017** — Rapid-like pattern — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-018** — New-account gating — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-019** — Unverified-account gating — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-020** — IP-change pattern — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-021** — Device-change pattern — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-022** — Duplicate-device pattern — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-023** — IP-velocity check — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-024** — Chat-rate summary email to user — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-025** — User self-lock cool-down — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-026** — Admin spam-flag queue — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-027** — Auto-disable suspicious — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-028** — Strike for spam — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-029** — Whitelist trusted accounts — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+- [ ] **F-ANTI-030** — Log all anti-spam triggers — acceptance: anti-spam rule triggers deterministically, logs the trigger, and degrades gracefully
+
+## F-MOD — Moderation Console Deep (§72)
+
+- [ ] **F-MOD-001** — Unified moderation queue — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-002** — Filters by type/severity/country — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-003** — Sort by SLA — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-004** — Auto-assign round-robin — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-005** — Auto-assign by language — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-006** — Auto-assign by country — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-007** — Bulk actions — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-008** — Side-by-side profile view — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-009** — Side-by-side chat view — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-010** — Evidence thumbnails — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-011** — Evidence full-screen — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-012** — Message-jump from report — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-013** — Prior-reports view for user — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-014** — Prior-actions view for user — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-015** — Notes composer — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-016** — Internal notes — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-017** — Reviewer checklist — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-018** — Decision form — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-019** — Decision templates — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-020** — Decision history — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-021** — Overturn previous decision — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-022** — Escalate to senior — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-023** — Legal-hold flag — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-024** — Notify reporter — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-025** — Notify reported user — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-026** — Ban + reason — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-027** — Shadow-ban toggle — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-028** — Strike + reason — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-029** — Warning + reason — acceptance: moderation console action works end-to-end with audit and reporter feedback
+- [ ] **F-MOD-030** — Download evidence ZIP (audited) — acceptance: moderation console action works end-to-end with audit and reporter feedback
+
+## F-PROV — Provider Health & Failover (§73)
+
+- [ ] **F-PROV-001** — Health-check per AI provider — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-002** — Health-check per SMS provider — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-003** — Health-check per email provider — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-004** — Health-check per payment gateway — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-005** — Latency measurement — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-006** — Error-rate measurement — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-007** — Auto-disable failing provider — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-008** — Auto-failover to next in chain — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-009** — Alert admin on failure — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-010** — Alert admin on recovery — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-011** — Dashboard per provider — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-012** — Per-country provider status — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-013** — Test-send button per provider — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-014** — Test-charge button per gateway (sandbox) — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-015** — Failover audit log — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-016** — Circuit-breaker pattern — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-017** — Retry-backoff config — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-018** — Timeout config per provider — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-019** — Quota-tracking per provider — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+- [ ] **F-PROV-020** — Cost-tracking per provider — acceptance: health/failover behaviour verified with circuit-breaker and audit log
+
+## F-COPY — Trust Sales UX Copy (§74)
+
+- [ ] **F-COPY-001** — Landing hero headline — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-002** — Landing hero subhead — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-003** — Landing CTA button text — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-004** — Verification explainer headline — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-005** — Verification explainer body — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-006** — "Why we verify" FAQ — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-007** — "How liveness works" FAQ — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-008** — "How we protect you" FAQ — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-009** — "How to report" FAQ — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-010** — "How to block" FAQ — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-011** — "How to cancel" FAQ — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-012** — "How refunds work" FAQ — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-013** — "How pricing works" FAQ — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-014** — "How currency works" FAQ — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-015** — "Is my data safe" FAQ — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-016** — "Who sees my photos" FAQ — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-017** — "What is biometric data" FAQ — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-018** — "Is 2FA available" FAQ — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-019** — Pricing page headline — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-020** — Pricing page hero — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-021** — Pricing KES table — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-022** — Pricing USD table — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-023** — Pricing conversion notice — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-024** — Trust badges bar — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-025** — Footer safety links — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-026** — Footer legal links — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-027** — Footer provider logos — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-028** — Checkout trust microcopy — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-029** — Verification badge tooltip — acceptance: copy rendered on its page per design, localised EN/SW
+- [ ] **F-COPY-030** — Report success copy — acceptance: copy rendered on its page per design, localised EN/SW
+
+## F-NURTURE — Onboarding Emails & SMS Deep (§75)
+
+- [ ] **F-NURTURE-001** — Day-0 welcome — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-002** — Day-1 verification reminder — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-003** — Day-2 profile-photo tips — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-004** — Day-3 first-match push — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-005** — Day-5 trust-tips email — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-006** — Day-7 upgrade-offer email — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-007** — Day-10 re-engagement if inactive — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-008** — Day-14 survey email — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-009** — Day-30 loyalty offer — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-010** — Day-60 win-back — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-011** — Day-90 win-back — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-012** — New-match SMS — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-013** — New-message SMS — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-014** — Verification-needed SMS — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-015** — Subscription-expiring SMS — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-016** — Birthday greeting — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-017** — Anniversary of signup — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-018** — Seasonal campaigns — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-019** — Country-targeted campaigns — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+- [ ] **F-NURTURE-020** — Referral reminder — acceptance: message scheduled at its milestone, consent-respecting, frequency-capped
+
+## F-CHAT4 — Chat Performance (§76)
+
+- [ ] **F-CHAT4-001** — Message pagination cursor — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-002** — Virtualized list — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-003** — Debounced scroll — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-004** — Optimistic send — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-005** — Retry on failure — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-006** — Offline queue — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-007** — Background sync — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-008** — Push-to-foreground sync — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-009** — Typing throttle 2s — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-010** — Presence heartbeat 30s — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-011** — Presence-away 5min — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-012** — Reconnect backoff — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-013** — Channel authorization — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-014** — Message size limit enforced — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-015** — Attachment progress — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-016** — Attachment resume — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-017** — Attachment thumbnail prefetch — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-018** — Image lazy-load — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-019** — Conversation list lazy-load — acceptance: performance target met in chat under the load checklist
+- [ ] **F-CHAT4-020** — Cursor-based search — acceptance: performance target met in chat under the load checklist
+
+## F-SEC2 — Provider Keys & Secrets (§77)
+
+- [ ] **F-SEC2-001** — Provider keys encrypted (Laravel Crypt) — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-002** — Keys never logged — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-003** — Keys masked in UI — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-004** — Key rotation from admin — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-005** — Rotation audit log — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-006** — Rotation reminder — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-007** — Key test on save — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-008** — Key test on rotation — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-009** — Key scopes documented — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-010** — Key sharing warnings — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-011** — Separate keys per environment — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-012** — Dev sandbox keys — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-013** — Production live keys — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-014** — Sandbox/live toggle — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-015** — Sandbox badge in UI — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-016** — Live-charge warning — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-017** — Webhook secret rotation — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-018** — Webhook secret verification — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-019** — APP_KEY rotation runbook — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+- [ ] **F-SEC2-020** — Passphrase-protected backups — acceptance: key handling verified: encrypted at rest, masked in UI, rotation audited
+
+## F-BK — Data Backup & Restore (§78)
+
+- [ ] **F-BK-001** — Daily DB backup — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-002** — Daily file backup — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-003** — Encrypted backups — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-004** — Off-site backup — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-005** — Backup retention 30 days — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-006** — Weekly archive 90 days — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-007** — Monthly archive 1 year — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-008** — Backup verification job — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-009** — Restore test monthly — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-010** — Restore UI in admin — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-011** — Restore dry-run — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-012** — Restore from off-site — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-013** — Backup status dashboard — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-014** — Backup failure alert — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-015** — Manual backup button — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-016** — Backup download (encrypted) — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-017** — Restore audit log — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-018** — Media backup — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-019** — Log backup — acceptance: backup/restore path tested with verification job and audit log
+- [ ] **F-BK-020** — Backup key management — acceptance: backup/restore path tested with verification job and audit log
+
+## F-DOC — Developer Docs & Handover (§79)
+
+- [ ] **F-DOC-001** — README — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-002** — Architecture overview — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-003** — Folder structure doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-004** — public_html deployment doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-005** — Environment variables doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-006** — Provider integration doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-007** — AI provider config doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-008** — SMS provider config doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-009** — Email provider config doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-010** — Payment gateway config doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-011** — Webhook setup doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-012** — Cron setup doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-013** — Queue setup doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-014** — Reverb setup doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-015** — Media storage doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-016** — Backup/restore doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-017** — Installer doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-018** — Feature flag doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-019** — Moderation console doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-020** — Fraud console doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-021** — API doc (OpenAPI) — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-022** — Webhooks doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-023** — GDPR doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-024** — Kenya DPA doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-025** — Testing doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-026** — Deployment checklist — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-027** — Rollback checklist — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-028** — On-call runbook — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-029** — Incident response doc — acceptance: doc exists, accurate, and linked from README/docs index
+- [ ] **F-DOC-030** — Changelog — acceptance: doc exists, accurate, and linked from README/docs index
+
+## F-BRAND — Cosmetic & Brand (§80)
+
+- [ ] **F-BRAND-001** — Logo SVG — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-002** — Favicon set — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-003** — Apple touch icon — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-004** — PWA manifest — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-005** — PWA service worker — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-006** — Install banner — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-007** — Splash screen — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-008** — Email logo — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-009** — Email footer brand — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-010** — Email color palette — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-011** — Social OG image — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-012** — Social card design — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-013** — Loading spinner — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-014** — Skeleton loaders — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-015** — Empty-state illustrations (realistic photo style, not cartoon) — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-016** — Error-state illustrations — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-017** — Success illustrations — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-018** — Badge icons — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-019** — Trust badge icons — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+- [ ] **F-BRAND-020** — Country flags set — acceptance: asset exists in brand style (photoreal imagery, no cartoons) and is referenced correctly
+
+## F-PAGE — Page Inventory (§81)
+
+- [ ] **F-PAGE-001** — Home/landing — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-002** — About — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-003** — How it works — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-004** — Pricing — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-005** — Trust Center — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-006** — Verification explainer — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-007** — Safety — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-008** — Scam awareness — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-009** — Blog index — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-010** — Blog post — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-011** — Blog category — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-012** — Blog tag — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-013** — FAQ — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-014** — Contact — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-015** — Testimonials — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-016** — Success stories — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-017** — ToS — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-018** — Privacy Policy — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-019** — Cookie Policy — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-020** — Community guidelines — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-021** — Refund policy — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-022** — Chargeback policy — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-023** — Accessibility statement — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-024** — Security disclosure — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-025** — DPA contact — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-026** — Abuse contact — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-027** — Processors list — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-028** — Sign up — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-029** — Log in — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-030** — Forgot password — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-031** — Reset password — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-032** — Verify email — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-033** — Verify phone — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-034** — 2FA challenge — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-035** — Onboarding step 1 — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-036** — Onboarding step 2 — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-037** — Onboarding step 3 — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-038** — Onboarding step 4 — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-039** — Onboarding step 5 — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-040** — Verification intro — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-041** — Verification camera — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-042** — Verification processing — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-043** — Verification result — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-044** — Discover swipe — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-045** — Discover grid — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-046** — Discover list — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-047** — Discover filters — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-048** — Discover saved-searches — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-049** — Profile self — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-050** — Profile other — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-051** — Profile edit — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-052** — Photo manager — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-053** — Verification status — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-054** — Matches — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-055** — Likes — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-056** — Who-liked-you — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-057** — Inbox — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-058** — Conversation — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-059** — Chat search — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-060** — Notifications — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-061** — Settings — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-062** — Account settings — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-063** — Privacy settings — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-064** — Notification settings — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-065** — Language settings — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-066** — Blocked list — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-067** — Data export — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-068** — Delete account — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-069** — Packages — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-070** — Checkout — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-071** — Payment success — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-072** — Payment failed — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-073** — Subscription manage — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-074** — Credits history — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-075** — Invoices — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-076** — Referrals — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-077** — Report user — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-078** — Block user — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-079** — Report status — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-080** — Appeal ban — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-081** — Admin login — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-082** — Admin dashboard — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-083** — Admin users — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-084** — Admin user 360 — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-085** — Admin verification queue — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-086** — Admin fraud console — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-087** — Admin reports queue — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-088** — Admin appeals queue — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-089** — Admin moderation rules — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-090** — Admin scam phrases — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-091** — Admin packages — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-092** — Admin coupons — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-093** — Admin transactions — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-094** — Admin refunds — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-095** — Admin providers — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-096** — Admin AI providers — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-097** — Admin SMS providers — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-098** — Admin email providers — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-099** — Admin payment providers — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+- [ ] **F-PAGE-100** — Admin feature flags — acceptance: page route + view exist, design-matched to the reference, and smoke-tested
+
+## F-PAGE2 — Admin Pages Part 2 (§82)
+
+- [ ] **F-PAGE2-001** — Admin experiments — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-002** — Admin CMS pages — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-003** — Admin CMS revisions — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-004** — Admin blog posts — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-005** — Admin FAQs — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-006** — Admin testimonials — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-007** — Admin email templates — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-008** — Admin SMS templates — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-009** — Admin push templates — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-010** — Admin bulk email — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-011** — Admin bulk SMS — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-012** — Admin notification broadcasts — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-013** — Admin audit log — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-014** — Admin admin actions — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-015** — Admin roles — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-016** — Admin permissions — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-017** — Admin queue dashboard — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-018** — Admin failed jobs — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-019** — Admin scheduler monitor — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-020** — Admin cron docs — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-021** — Admin storage monitor — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-022** — Admin DB monitor — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-023** — Admin logs viewer — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-024** — Admin backup page — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-025** — Admin restore page — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-026** — Admin provider health — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-027** — Admin cost dashboard — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-028** — Admin revenue dashboard — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-029** — Admin analytics dashboard — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-030** — Admin reports dashboard — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-031** — Admin install status — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-032** — Admin env overview — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-033** — Admin country settings — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-034** — Admin currency settings — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-035** — Admin FX rates — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-036** — Admin timezone settings — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-037** — Admin locale settings — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-038** — Admin translation editor — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-039** — Admin SEO settings — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-040** — Admin redirects — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-041** — Admin 404 log — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-042** — Admin sitemap ping — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-043** — Admin cookie consent log — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-044** — Admin GDPR requests — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-045** — Admin deletion requests — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-046** — Admin export requests — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-047** — Admin consent log — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-048** — Admin install lock — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-049** — Admin system health — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+- [ ] **F-PAGE2-050** — Admin support tickets (opt) — acceptance: admin page exists with RBAC gate, audit trail and CSV export where applicable
+
+## F-UI — UI States Per Component (§83)
+
+- [ ] **F-UI-001** — Buttons: default — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-002** — Buttons: hover — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-003** — Buttons: active — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-004** — Buttons: disabled — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-005** — Buttons: loading — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-006** — Buttons: destructive — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-007** — Inputs: default — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-008** — Inputs: focus — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-009** — Inputs: error — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-010** — Inputs: disabled — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-011** — Inputs: read-only — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-012** — Inputs: with-icon — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-013** — Select: default — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-014** — Select: open — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-015** — Select: search — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-016** — Select: empty — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-017** — Checkbox states — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-018** — Radio states — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-019** — Toggle states — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-020** — Textarea counter — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-021** — Card default — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-022** — Card hover — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-023** — Card skeleton — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-024** — Card error — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-025** — Modal default — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-026** — Modal confirm — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-027** — Modal destructive — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-028** — Modal loading — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-029** — Toast success — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-030** — Toast error — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-031** — Toast info — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-032** — Toast warning — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-033** — Banner info — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-034** — Banner warning — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-035** — Banner error — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-036** — Badge default — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-037** — Badge verified — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-038** — Badge premium — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-039** — Badge online — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-040** — Avatar with fallback — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-041** — Avatar verified overlay — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-042** — Tabs — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-043** — Accordion — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-044** — Stepper — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-045** — Pagination — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-046** — Breadcrumbs — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-047** — Empty state — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-048** — Error state — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-049** — Loading spinner — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+- [ ] **F-UI-050** — Skeleton screens — acceptance: component state implemented in the design system (tokens, no ad-hoc CSS)
+
+## F-MOB — Mobile UX (§84)
+
+- [ ] **F-MOB-001** — Bottom tab nav — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-002** — Swipe gestures — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-003** — Pull-to-refresh — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-004** — Safe-area insets — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-005** — Keyboard avoidance — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-006** — Sticky header — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-007** — Back gesture — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-008** — Deep links — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-009** — Universal links — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-010** — Share sheet — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-011** — Native camera for photos — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-012** — Native camera for verification — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-013** — Push notifications — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-014** — Install prompt — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-015** — Offline page — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-016** — Low-data mode — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-017** — Haptic feedback — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-018** — Long-press menus — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-019** — Swipe-between-tabs — acceptance: mobile behaviour verified on a small viewport (320–430px)
+- [ ] **F-MOB-020** — Auto-play suppress data — acceptance: mobile behaviour verified on a small viewport (320–430px)
+
+## F-FLT — Search & Filter Combos (§85)
+
+- [ ] **F-FLT-001** — Age + country — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-002** — Age + city — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-003** — Age + distance — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-004** — Age + verified — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-005** — Age + online — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-006** — Distance + verified — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-007** — Distance + online — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-008** — Distance + intent — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-009** — Intent + verified — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-010** — Intent + online — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-011** — Language + country — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-012** — Language + verified — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-013** — Interests + country — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-014** — Interests + age — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-015** — Education + country — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-016** — Education + age — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-017** — Lifestyle + country — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-018** — Lifestyle + age — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-019** — Kids + intent — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-020** — Religion + country — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-021** — Diaspora-only + country — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-022** — Same-country + verified — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-023** — Cross-country + verified — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-024** — New-users-only — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-025** — Recently-active-only — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-026** — Has-photos-only — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-027** — Face-verified-only — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-028** — ID-verified-only — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-029** — Premium-only — acceptance: filter combo returns correct, deduplicated, block-respecting results
+- [ ] **F-FLT-030** — Any-combo cache — acceptance: filter combo returns correct, deduplicated, block-respecting results
+
+## F-GEN — Gender & Orientation Matrix (§86)
+
+- [ ] **F-GEN-001** — Man ↔ Woman — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-002** — Man ↔ Man — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-003** — Woman ↔ Woman — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-004** — Non-binary ↔ any — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-005** — Bi preference — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-006** — Pan preference — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-007** — Queer preference — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-008** — Custom-identity preference — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-009** — Prefer-not-to-say — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-010** — Mutual-interest matching rule — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-011** — One-way-visible toggle — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-012** — Orientation privacy — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-013** — Gender privacy — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-014** — Pronoun display — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-015** — Pronoun filter (opt) — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-016** — Inclusive-language strings — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-017** — Country-specific inclusion rules — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-018** — Trans-inclusive onboarding — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-019** — Verification inclusive flow — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+- [ ] **F-GEN-020** — Support resources link — acceptance: matrix behaviour inclusive, mutual-interest respecting, and tested
+
+## F-KE — Kenya-Specific (§87)
+
+- [ ] **F-KE-001** — Swahili UI complete — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-002** — Kenyan county list — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-003** — Kenyan city list — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-004** — Kenyan phone validation — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-005** — Kenyan timezone default — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-006** — M-Pesa primary checkout — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-007** — M-Pesa STK UX copy — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-008** — M-Pesa failure copy — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-009** — KES display default — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-010** — KES rounding — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-011** — Kenyan holidays in campaigns — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-012** — Kenyan scam patterns (M-Pesa-specific) — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-013** — Kenyan support email — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-014** — Kenyan WhatsApp support link — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-015** — Kenyan bank transfer option — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-016** — Kenyan ID format validation — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-017** — Kenyan passport format validation — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-018** — Kenyan DPA notice — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-019** — Kenyan data-residency option — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-020** — Kenyan content moderation language (Swahili + Sheng) — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-021** — Kenyan city landing pages — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-022** — Kenyan referral campaign — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-023** — Kenyan SMS sender-ID registration — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-024** — Kenyan payment receipts with M-Pesa code — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-025** — Kenyan VAT placeholder — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-026** — Kenyan support hours — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-027** — Kenyan press page — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-028** — Kenyan partnership page — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-029** — Kenyan success stories — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+- [ ] **F-KE-030** — Kenyan legal contact — acceptance: Kenya-specific behaviour implemented and covered by a routing/locale test
+
+## F-DIA — Diaspora-Specific (§88)
+
+- [ ] **F-DIA-001** — Diaspora country selection — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-002** — Diaspora city selection — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-003** — Time-zone overlap filter — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-004** — Distance-open preference — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-005** — Long-distance intent — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-006** — Visa-status-neutral policy — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-007** — Green-card-scam detection phrases — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-008** — Visa-scam detection phrases — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-009** — Money-transfer scam detection — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-010** — Remittance-scam detection — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-011** — US holiday campaigns — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-012** — UK holiday campaigns — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-013** — Canada holiday campaigns — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-014** — Gulf holiday campaigns — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-015** — Local-currency display default — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-016** — Local payment default — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-017** — USD/EUR/GBP/CAD/AUD/AED display — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-018** — Diaspora support email — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-019** — Diaspora onboarding copy — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-020** — Diaspora landing pages per country — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-021** — Diaspora testimonials — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-022** — Diaspora content moderation language — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-023** — Diaspora timezone-aware reminders — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-024** — Diaspora payment retry UX — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-025** — Diaspora fraud patterns — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-026** — Diaspora account-recovery options (SMS to international) — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-027** — Diaspora verification international ID — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-028** — Diaspora referral program — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-029** — Diaspora press page — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+- [ ] **F-DIA-030** — Diaspora legal contact — acceptance: diaspora-specific behaviour implemented with timezone/currency awareness
+
+## F-OBS — Reliability & Observability (§89)
+
+- [ ] **F-OBS-001** — Request logging — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-002** — Slow-request logging — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-003** — Error aggregation — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-004** — Error alerting — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-005** — Health endpoint — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-006** — Health UI for admin — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-007** — Queue latency monitor — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-008** — Provider latency monitor — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-009** — DB latency monitor — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-010** — Cache hit-rate monitor — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-011** — External provider error-rate monitor — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-012** — Uptime check external — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-013** — Uptime status page (public, opt) — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-014** — Incident banner toggle — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-015** — Maintenance-mode scheduler — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-016** — Rate-limit breach logging — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-017** — Security event log — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-018** — Log retention policy — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-019** — Log redaction for PII — acceptance: observability signal collected, retained per policy, and alertable
+- [ ] **F-OBS-020** — Log export to external service (opt) — acceptance: observability signal collected, retained per policy, and alertable
+
+## F-PRM — Prompt Operations (§90)
+
+- [ ] **F-PRM-001** — Fallback content when AI disabled for every AI-supported feature — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-002** — UI copy clarifies "AI helps, humans decide" for moderation — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-003** — UI copy clarifies "AI assists verification" — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-004** — UI copy clarifies "AI translates" — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-005** — AI provider budget cap — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-006** — AI provider rate limiter — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-007** — AI provider response sanitizer — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-008** — AI provider prompt-injection defense (strip user text) — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-009** — AI provider PII redaction — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-010** — AI provider opt-out control for users — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-011** — AI provider log retention policy — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-012** — AI provider kill switch tested weekly — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-013** — AI provider contract notes page — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-014** — AI provider data-processing notes — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-015** — AI provider cost-per-call display — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-016** — AI provider monthly spend — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-017** — AI provider quota exhaustion alert — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-018** — AI provider graceful-degradation banner (admin) — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-019** — AI provider confidence threshold config — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+- [ ] **F-PRM-020** — AI provider output-fallback path tests — acceptance: prompt-ops control implemented per F-CORE rules with tested fallback
+
+## F-MISC — Remaining UX & Micro-Features (§91)
+
+- [ ] **F-MISC-001** — Copy-link share — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-002** — QR share — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-003** — Print profile — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-004** — Keyboard shortcuts — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-005** — Command palette — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-006** — Dark mode — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-007** — System theme sync — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-008** — Font-size preference — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-009** — Contrast preference — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-010** — Motion-reduction preference — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-011** — Language switcher — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-012** — Currency switcher — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-013** — Timezone switcher — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-014** — Cookie banner — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-015** — Cookie preferences page — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-016** — Consent re-prompt on version change — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-017** — Footer version — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-018** — Footer build date — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-019** — Footer support link — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-020** — Footer status link — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-021** — Footer social links — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-022** — Footer app-store links (if PWA) — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-023** — Scroll-to-top button — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-024** — Page-progress bar — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-025** — Autosave indicator — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-026** — Unsaved-changes warning — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-027** — Keyboard focus trap in modals — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-028** — ESC closes modal — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-029** — Click-outside closes — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-030** — Toast queue — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-031** — Toast auto-dismiss — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-032** — Toast persist option — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-033** — Network-offline banner — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-034** — Slow-network skeleton — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-035** — Retry button on error — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-036** — Error-code display — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-037** — Error-report mailto link — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-038** — Support-chat link — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-039** — Help center link — acceptance: micro-feature works unobtrusively and respects user preferences
+- [ ] **F-MISC-040** — Inline help tooltips — acceptance: micro-feature works unobtrusively and respects user preferences
+
+## F-SLA — SLA & Support (§92)
+
+- [ ] **F-SLA-001** — Report response SLA — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-002** — Urgent report SLA — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-003** — Appeal SLA — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-004** — Data-export SLA — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-005** — Data-deletion SLA — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-006** — Verification manual-review SLA — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-007** — Support-email SLA — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-008** — Support-hours display — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-009** — Support-hours auto-responder — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-010** — SLA breach alert — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-011** — SLA dashboard — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-012** — SLA weekly report — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-013** — Escalation matrix — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-014** — On-call rotation doc — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-015** — Critical-incident playbook — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-016** — Communication templates — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-017** — Status page update procedure — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-018** — Post-incident review template — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-019** — Support macros — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+- [ ] **F-SLA-020** — Support CSAT survey — acceptance: SLA tracked with timer, breach alerting and weekly reporting
+
+## F-FIN — Final Compliance & Safety Checklist (§93)
+
+- [ ] **F-FIN-001** — Age gate before signup — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-002** — Age verified against DOB — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-003** — Age verified against face estimation flag — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-004** — All AI-assisted features have humans-in-the-loop — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-005** — All moderation decisions auditable — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-006** — All bans appealable — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-007** — All appeals auditable — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-008** — All payments reconcilable — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-009** — All refunds auditable — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-010** — All provider toggles auditable — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-011** — All AI calls logged with user consent — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-012** — All PII encrypted at rest — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-013** — All PII access logged — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-014** — All exports tracked — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-015** — All deletions tracked — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-016** — Consent recorded — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-017** — Consent withdrawable — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-018** — Biometric consent separate — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-019** — Biometric retention minimal — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-020** — Scam phrase library reviewed monthly — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-021** — Moderation rules reviewed monthly — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-022** — Provider contracts reviewed quarterly — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-023** — Dependency audit monthly — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-024** — Penetration test annually — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-025** — Security training annually — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-026** — Trust Center updated quarterly — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-027** — Privacy policy updated quarterly — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-028** — ToS updated quarterly — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-029** — Legal counsel review quarterly — acceptance: compliance item evidenced, scheduled for review, and signed off
+- [ ] **F-FIN-030** — Public transparency report annually — acceptance: compliance item evidenced, scheduled for review, and signed off
+
+## F-GO — Launch & Go-Live (§94)
+
+- [ ] **F-GO-001** — Domain configured — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-002** — SSL configured — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-003** — HTTPS forced — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-004** — Production .env — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-005** — APP_DEBUG off — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-006** — APP_ENV production — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-007** — Database migrated — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-008** — Seeders run — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-009** — Admin created — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-010** — Providers configured — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-011** — Gateway sandbox tests pass — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-012** — Gateway live tests pass — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-013** — SMS live tests pass — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-014** — Email live tests pass — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-015** — AI live tests pass — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-016** — Cron configured — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-017** — Queue worker configured — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-018** — Reverb configured — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-019** — Storage symlink created — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-020** — Backups running — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-021** — Monitoring running — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-022** — Error tracking running — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-023** — Uptime monitoring running — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-024** — Trust pages live — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-025** — Legal pages live — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-026** — Support channels live — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-027** — Moderation team trained — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-028** — Fraud team trained — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-029** — Go-live checklist signed — acceptance: launch step verified against the go-live checklist and signed off
+- [ ] **F-GO-030** — Soft launch → public launch plan — acceptance: launch step verified against the go-live checklist and signed off
 
