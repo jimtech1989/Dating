@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <title>@yield('title', 'Admin Console') — {{ config('app.name', 'AMOUR.COM') }}</title>
-    <link rel="stylesheet" href="{{ asset('css/app.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/app.css') }}?v={{ @filemtime(public_path('css/app.css')) ?: '20261207' }}">
 </head>
 <body class="admin-body">
 <aside class="admin-sidebar">
@@ -81,6 +81,7 @@
 
 <main class="admin-main">
     <header class="admin-topbar">
+        <button type="button" class="admin-nav-toggle" onclick="document.body.classList.toggle('admin-nav-open')" aria-label="Toggle navigation">☰ {{ __('Menu') }}</button>
         <div>
             <h1>@yield('title', 'Admin Console')</h1>
             <p class="admin-subtitle">@yield('subtitle', 'Platform operations')</p>
@@ -104,5 +105,6 @@
 
     <footer class="admin-footer">© {{ date('Y') }} AMOUR.COM</footer>
 </main>
+<button type="button" class="admin-nav-backdrop" aria-label="Close navigation" onclick="document.body.classList.remove('admin-nav-open')"></button>
 </body>
 </html>
