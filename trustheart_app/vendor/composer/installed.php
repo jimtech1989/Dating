@@ -3,7 +3,7 @@
         'name' => 'amourcom/amour-platform',
         'pretty_version' => 'dev-arena/1f62081f-dating',
         'version' => 'dev-arena/1f62081f-dating',
-        'reference' => '41aa201d89f86b198e0c70cf238214844b994018',
+        'reference' => '6b80fa48b9af79ffb285cfe57f28abc5fec54742',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'amourcom/amour-platform' => array(
             'pretty_version' => 'dev-arena/1f62081f-dating',
             'version' => 'dev-arena/1f62081f-dating',
-            'reference' => '41aa201d89f86b198e0c70cf238214844b994018',
+            'reference' => '6b80fa48b9af79ffb285cfe57f28abc5fec54742',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

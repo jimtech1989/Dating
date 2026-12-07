@@ -709,6 +709,7 @@ class ComposerStaticInitf5b028a2f8eaa414cba6b5ccaf8291bb
         'App\\Http\\Controllers\\Admin\\SettingsController' => __DIR__ . '/../..' . '/app/Http/Controllers/Admin/SettingsController.php',
         'App\\Http\\Controllers\\Admin\\SupportDeskController' => __DIR__ . '/../..' . '/app/Http/Controllers/Admin/SupportDeskController.php',
         'App\\Http\\Controllers\\Admin\\TenantAdminController' => __DIR__ . '/../..' . '/app/Http/Controllers/Admin/TenantAdminController.php',
+        'App\\Http\\Controllers\\Admin\\ThemeController' => __DIR__ . '/../..' . '/app/Http/Controllers/Admin/ThemeController.php',
         'App\\Http\\Controllers\\Admin\\TriggerAdminController' => __DIR__ . '/../..' . '/app/Http/Controllers/Admin/TriggerAdminController.php',
         'App\\Http\\Controllers\\Admin\\UsersController' => __DIR__ . '/../..' . '/app/Http/Controllers/Admin/UsersController.php',
         'App\\Http\\Controllers\\Admin\\VerificationReviewController' => __DIR__ . '/../..' . '/app/Http/Controllers/Admin/VerificationReviewController.php',

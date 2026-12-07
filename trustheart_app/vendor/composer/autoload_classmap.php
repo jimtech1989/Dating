@@ -31,6 +31,7 @@ return array(
     'App\\Http\\Controllers\\Admin\\SettingsController' => $baseDir . '/app/Http/Controllers/Admin/SettingsController.php',
     'App\\Http\\Controllers\\Admin\\SupportDeskController' => $baseDir . '/app/Http/Controllers/Admin/SupportDeskController.php',
     'App\\Http\\Controllers\\Admin\\TenantAdminController' => $baseDir . '/app/Http/Controllers/Admin/TenantAdminController.php',
+    'App\\Http\\Controllers\\Admin\\ThemeController' => $baseDir . '/app/Http/Controllers/Admin/ThemeController.php',
     'App\\Http\\Controllers\\Admin\\TriggerAdminController' => $baseDir . '/app/Http/Controllers/Admin/TriggerAdminController.php',
     'App\\Http\\Controllers\\Admin\\UsersController' => $baseDir . '/app/Http/Controllers/Admin/UsersController.php',
     'App\\Http\\Controllers\\Admin\\VerificationReviewController' => $baseDir . '/app/Http/Controllers/Admin/VerificationReviewController.php',
