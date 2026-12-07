@@ -151,37 +151,43 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Resolve credentials (presence check, common naming variants, masked)
+      - name: Resolve credentials (HOSTINGER_* variants, presence report, masked)
         env:
-          H1: ${{ vars.FTP_HOST || secrets.FTP_HOST }}
-          H2: ${{ vars.FTP_SERVER || secrets.FTP_SERVER }}
-          H3: ${{ vars.FTP_ADDRESS || secrets.FTP_ADDRESS }}
-          H4: ${{ vars.HOSTINGER_FTP_HOST || secrets.HOSTINGER_FTP_HOST }}
-          U1: ${{ vars.FTP_USER || secrets.FTP_USER }}
-          U2: ${{ vars.FTP_USERNAME || secrets.FTP_USERNAME }}
-          U3: ${{ vars.FTP_LOGIN || secrets.FTP_LOGIN }}
-          U4: ${{ vars.HOSTINGER_FTP_USER || secrets.HOSTINGER_FTP_USER }}
-          P1: ${{ vars.FTP_PASSWORD || secrets.FTP_PASSWORD }}
-          P2: ${{ vars.FTP_PASS || secrets.FTP_PASS }}
-          P3: ${{ vars.HOSTINGER_FTP_PASSWORD || secrets.HOSTINGER_FTP_PASSWORD }}
-          PORT: ${{ vars.FTP_PORT || secrets.FTP_PORT }}
-          ROOT: ${{ vars.FTP_ROOT || secrets.FTP_ROOT }}
+          H1: ${{ vars.HOSTINGER_FTP_HOST || secrets.HOSTINGER_FTP_HOST }}
+          H2: ${{ vars.HOSTINGER_FTP_HOSTNAME || secrets.HOSTINGER_FTP_HOSTNAME }}
+          H3: ${{ vars.HOSTINGER_FTP_SERVER || secrets.HOSTINGER_FTP_SERVER }}
+          H4: ${{ vars.HOSTINGER_HOST || secrets.HOSTINGER_HOST }}
+          H5: ${{ vars.HOSTINGER_SERVER || secrets.HOSTINGER_SERVER }}
+          H6: ${{ vars.FTP_HOST || secrets.FTP_HOST }}
+          U1: ${{ vars.HOSTINGER_FTP_USERNAME || secrets.HOSTINGER_FTP_USERNAME }}
+          U2: ${{ vars.HOSTINGER_FTP_USER || secrets.HOSTINGER_FTP_USER }}
+          U3: ${{ vars.HOSTINGER_USERNAME || secrets.HOSTINGER_USERNAME }}
+          U4: ${{ vars.FTP_USER || secrets.FTP_USER }}
+          P1: ${{ vars.HOSTINGER_FTP_PASSWORD || secrets.HOSTINGER_FTP_PASSWORD }}
+          P2: ${{ vars.HOSTINGER_FTP_PASS || secrets.HOSTINGER_FTP_PASS }}
+          P3: ${{ vars.HOSTINGER_PASSWORD || secrets.HOSTINGER_PASSWORD }}
+          P4: ${{ vars.FTP_PASSWORD || secrets.FTP_PASSWORD }}
+          PORT: ${{ vars.HOSTINGER_FTP_PORT || vars.FTP_PORT || secrets.HOSTINGER_FTP_PORT || secrets.FTP_PORT }}
+          ROOT: ${{ vars.HOSTINGER_FTP_ROOT || vars.HOSTINGER_FTP_BASE || vars.FTP_ROOT || secrets.HOSTINGER_FTP_ROOT || secrets.FTP_ROOT }}
         run: |
-          for v in "$H1" "$H2" "$H3" "$H4" "$U1" "$U2" "$U3" "$U4" "$P1" "$P2" "$P3" "$PORT" "$ROOT"; do
+          for v in "$H1" "$H2" "$H3" "$H4" "$H5" "$H6" "$U1" "$U2" "$U3" "$U4" "$P1" "$P2" "$P3" "$P4" "$PORT" "$ROOT"; do
             [ -n "$v" ] && echo "::add-mask::$v"
           done
-          # Presence-only report — values are masked and never printed.
-          for pair in "FTP_HOST=$H1" "FTP_SERVER=$H2" "FTP_ADDRESS=$H3" "HOSTINGER_FTP_HOST=$H4" \
-                      "FTP_USER=$U1" "FTP_USERNAME=$U2" "FTP_LOGIN=$U3" "HOSTINGER_FTP_USER=$U4" \
-                      "FTP_PASSWORD=$P1" "FTP_PASS=$P2" "HOSTINGER_FTP_PASSWORD=$P3" \
-                      "FTP_PORT=$PORT" "FTP_ROOT=$ROOT"; do
+          # Single-annotation presence report (GitHub caps annotations per step).
+          set=""
+          unset=""
+          for pair in "HOSTINGER_FTP_HOST=$H1" "HOSTINGER_FTP_HOSTNAME=$H2" "HOSTINGER_FTP_SERVER=$H3" "HOSTINGER_HOST=$H4" "HOSTINGER_SERVER=$H5" "FTP_HOST=$H6" "HOSTINGER_FTP_USERNAME=$U1" "HOSTINGER_FTP_USER=$U2" "HOSTINGER_USERNAME=$U3" "FTP_USER=$U4" "HOSTINGER_FTP_PASSWORD=$P1" "HOSTINGER_FTP_PASS=$P2" "HOSTINGER_PASSWORD=$P3" "FTP_PASSWORD=$P4" "PORT=$PORT" "ROOT=$ROOT"; do
             k="${pair%%=*}"
-            if [ -n "${pair#*=}" ]; then echo "::notice::$k is SET"; else echo "::notice::$k is (not set)"; fi
+            if [ -n "${pair#*=}" ]; then set="$set $k"; else unset="$unset $k"; fi
           done
+          echo "::notice::CREDS presence — SET:${set:- none} | NOT SET:$unset"
+          HOST="${H1:-${H2:-${H3:-${H4:-${H5:-$H6}}}}}"
+          USER="${U1:-${U2:-${U3:-$U4}}}"
+          PASS="${P1:-${P2:-${P3:-$P4}}}"
           {
-            echo "FTP_HOST=${H1:-${H2:-${H3:-$H4}}}"
-            echo "FTP_USER=${U1:-${U2:-${U3:-$U4}}}"
-            echo "FTP_PASSWORD=${P1:-${P2:-$P3}}"
+            echo "FTP_HOST=${HOST:-ftp.pal.2bd.net}"
+            echo "FTP_USER=$USER"
+            echo "FTP_PASSWORD=$PASS"
             echo "FTP_PORT=${PORT:-21}"
             echo "FTP_ROOT=$ROOT"
           } >> "$GITHUB_ENV"

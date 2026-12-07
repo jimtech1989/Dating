@@ -38,6 +38,8 @@ ROOT_CANDIDATES = [
     '',
 ]
 
+HOST_FALLBACKS = ['ftp.pal.2bd.net', 'pal.2bd.net', 'ftp.pal.2bd.net']
+
 SAFE_ENV_KEYS = {
     'APP_NAME', 'APP_ENV', 'APP_URL', 'APP_LOCALE', 'APP_TIMEZONE',
     'DB_HOST', 'DB_PORT', 'DB_DATABASE', 'DB_CONNECTION',
@@ -58,17 +60,22 @@ def log(msg: str = '') -> None:
 
 def connect():
     last = None
-    for tls in (True, False):
-        try:
-            ftp = ftplib.FTP_TLS() if tls else ftplib.FTP()
-            ftp.connect(HOST, PORT, timeout=25)
-            ftp.login(USER, PASSWORD)
-            if tls:
-                ftp.prot_p()
-            ftp.set_pasv(True)
-            return ftp, ('explicit FTPS' if tls else 'plain FTP')
-        except Exception as e:  # noqa: BLE001 — try the next mode
-            last = e
+    hosts = []
+    for h in [HOST] + HOST_FALLBACKS:
+        if h and h not in hosts:
+            hosts.append(h)
+    for host in hosts:
+        for tls in (True, False):
+            try:
+                ftp = ftplib.FTP_TLS() if tls else ftplib.FTP()
+                ftp.connect(host, PORT, timeout=25)
+                ftp.login(USER, PASSWORD)
+                if tls:
+                    ftp.prot_p()
+                ftp.set_pasv(True)
+                return ftp, f'{"explicit FTPS" if tls else "plain FTP"} @ {host}'
+            except Exception as e:  # noqa: BLE001 — try the next mode/host
+                last = e
     raise last
 
 
@@ -104,12 +111,12 @@ def exists(ftp, path) -> bool:
 
 
 def main() -> int:
-    if not (HOST and USER and PASSWORD):
+    if not (USER and PASSWORD):
         log('FTP credentials missing. Expected repository variables/secrets named:')
-        log('  FTP_HOST (or FTP_SERVER / FTP_ADDRESS)')
-        log('  FTP_USER (or FTP_USERNAME / FTP_LOGIN)')
-        log('  FTP_PASSWORD (or FTP_PASS)')
-        log('  optional: FTP_PORT (default 21), FTP_ROOT (remote base path)')
+        log('  HOSTINGER_FTP_USERNAME (or HOSTINGER_FTP_USER / FTP_USER)')
+        log('  HOSTINGER_FTP_PASSWORD (or HOSTINGER_FTP_PASS / FTP_PASSWORD)')
+        log('  optional: HOSTINGER_FTP_HOST (defaults to ftp.pal.2bd.net),')
+        log('            HOSTINGER_FTP_PORT (default 21), HOSTINGER_FTP_ROOT')
         return 2
 
     log(f'== Live diagnostics for {HOST} ==')
