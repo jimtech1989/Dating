@@ -23,6 +23,13 @@ class Package extends Model
         'is_featured',
         'sort_order',
         'gateway_plans',
+        'code',
+        'billing_interval',
+        'price_usd',
+        'price_gbp',
+        'price_eur',
+        'trial_days',
+        'free_daily_messages',
     ];
 
     protected function casts(): array
@@ -31,6 +38,10 @@ class Package extends Model
             'type' => PackageType::class,
             'features' => 'array',
             'gateway_plans' => 'array',
+            'price_kes' => 'decimal:2',
+            'price_usd' => 'decimal:2',
+            'price_gbp' => 'decimal:2',
+            'price_eur' => 'decimal:2',
             'price_kes' => 'decimal:2',
             'is_active' => 'boolean',
             'is_featured' => 'boolean',

@@ -94,6 +94,28 @@ npm install && npx tailwindcss -c tools/tailwind.config.js \
 
 Deployment to cPanel: **[docs/DEPLOYMENT_CPANEL.md](docs/DEPLOYMENT_CPANEL.md)**.
 
+## Part 24 — One-and-for-all schema completeness ✅ (2026-12-07)
+
+"Check the codes and ensure all tables and columns needed are in the migrations
+once and for all": a systematic audit (tools/schema_audit.py) cross-checks every
+migration against every model ($fillable/$casts), seeder and factory. Gaps
+fixed:
+
+- **messages.ulid** — Message fillable + creating hook write a ULID; no
+  migration had the column. Added (char 26, unique).
+- **packages** — PackageCatalogSeeder's multi-currency catalogue columns
+  (code, billing_interval, price_usd/gbp/eur, trial_days, free_daily_messages)
+  added to the schema + Package model.
+- **Media** model now pins `protected $table = 'media'` (inflector derives
+  "medias").
+- **TenantSeeder / PackageCatalogSeeder** were written for a different column
+  shape (host/brand_name/tagline/locale/region/active) — rewritten onto the
+  real schema (domain/slug/status/branding/default_locale/default_currency).
+- **tests/Feature/DatabaseSeederTest.php** — CI now runs the complete
+  DatabaseSeeder and every factory against the migrated schema on every push;
+  any future drift breaks CI before it can break an install.
+- `tools/schema_audit.py` ships in the repo (run it after any schema change).
+
 ## Part 23 — Fresh-install schema + retry-safe installer ✅ (2026-12-07)
 
 Field-debugging round 3 (the installer now reaches its final step): `db:seed`

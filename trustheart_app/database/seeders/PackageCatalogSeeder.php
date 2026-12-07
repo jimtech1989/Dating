@@ -25,11 +25,14 @@ class PackageCatalogSeeder extends Seeder
             ['vip', 'VIP', 'year', 365, [45000, 379, 299, 329], 999999, 0],
         ];
 
-        foreach ($plans as [$code, $name, $interval, $days, $prices, $messages, $trial]) {
+        foreach ($plans as $i => [$code, $name, $interval, $days, $prices, $messages, $trial]) {
             Package::query()->updateOrCreate(
-                ['code' => $code],
+                ['slug' => $code],
                 [
+                    'code' => $code,
+                    'slug' => $code,
                     'name' => $name,
+                    'type' => 'subscription',
                     'billing_interval' => $interval,
                     'duration_days' => $days,
                     'price_kes' => $prices[0],
@@ -47,7 +50,9 @@ class PackageCatalogSeeder extends Seeder
                         $trial > 0 ? $trial.'-day free trial' : null,
                     ])),
                     'trial_days' => $trial,
-                    'active' => true,
+                    'is_active' => true,
+                    'is_featured' => in_array($code, ['monthly', 'premium', 'vip'], true),
+                    'sort_order' => $i + 1,
                 ]
             );
         }
@@ -60,21 +65,32 @@ class PackageCatalogSeeder extends Seeder
             ['credits-500', '500 Credits Bundle', 'once', 365, [3900, 32, 25, 29], 0],
         ];
 
-        foreach ($offers as [$code, $name, $interval, $days, $prices, $messages]) {
+        foreach ($offers as $i => [$code, $name, $interval, $days, $prices, $messages]) {
+            $type = match (true) {
+                str_starts_with($code, 'credits-') => 'credits',
+                $code === 'day-pass' => 'day_pass',
+                $code === 'week-pass' => 'week_pass',
+                default => 'subscription',
+            };
             Package::query()->updateOrCreate(
-                ['code' => $code],
+                ['slug' => $code],
                 [
+                    'code' => $code,
+                    'slug' => $code,
                     'name' => $name,
+                    'type' => $type,
                     'billing_interval' => $interval,
                     'duration_days' => $days,
                     'price_kes' => $prices[0],
                     'price_usd' => $prices[1],
                     'price_gbp' => $prices[2],
                     'price_eur' => $prices[3],
+                    'credits' => $type === 'credits' ? (int) substr($code, 7) : 0,
                     'free_daily_messages' => $messages,
                     'features' => ['Pay once, no renewal', 'Transparent pricing'],
                     'trial_days' => 0,
-                    'active' => true,
+                    'is_active' => true,
+                    'sort_order' => 100 + $i,
                 ]
             );
         }

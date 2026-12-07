@@ -14,6 +14,9 @@ class Media extends Model
 {
     use SoftDeletes;
 
+    /** Mass noun — the plural inflector would derive "medias". */
+    protected $table = 'media';
+
     protected $fillable = [
         'tenant_id', 'disk', 'path', 'original_name', 'mime', 'size',
         'width', 'height', 'alt_text', 'caption', 'credit', 'variants', 'tags',

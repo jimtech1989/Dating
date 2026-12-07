@@ -7,7 +7,9 @@ use Illuminate\Database\Seeder;
 
 /**
  * Tenant seed (F-TEN2-001…060): AMOUR.COM main + flagship tenant domains.
- * Idempotent — updateOrCreate by host.
+ * Idempotent — updateOrCreate by domain. Maps the product row shape
+ * (host/brand_name/tagline/locale/region/currency) onto the tenants schema
+ * (domain/slug/default_locale/default_currency/status/branding/settings).
  */
 class TenantSeeder extends Seeder
 {
@@ -25,18 +27,21 @@ class TenantSeeder extends Seeder
     {
         foreach (self::ROWS as $row) {
             Tenant::query()->updateOrCreate(
-                ['host' => $row['host']],
+                ['domain' => $row['host']],
                 [
                     'name' => $row['name'],
-                    'brand_name' => $row['brand_name'],
-                    'tagline' => $row['tagline'],
-                    'locale' => $row['locale'],
+                    'slug' => str_replace('.', '-', $row['host']),
+                    'default_locale' => $row['locale'],
+                    'default_currency' => $row['currency'],
+                    'timezone' => 'UTC',
                     'rtl' => $row['rtl'] ?? false,
-                    'region' => $row['region'],
-                    'base_currency' => $row['currency'],
-                    'settings' => [],
-                    'branding' => [],
-                    'active' => true,
+                    'is_main' => $row['is_main'] ?? false,
+                    'status' => 'active',
+                    'branding' => [
+                        'brand_name' => $row['brand_name'],
+                        'tagline' => $row['tagline'],
+                    ],
+                    'settings' => ['region' => $row['region']],
                 ]
             );
         }
