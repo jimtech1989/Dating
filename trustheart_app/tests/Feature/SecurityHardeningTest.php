@@ -44,8 +44,15 @@ it('blocks bad scanner user agents with 403', function () {
     $request = \Illuminate\Http\Request::create('/', 'GET');
     $request->headers->set('User-Agent', 'sqlmap/1.0');
 
-    expect(fn () => $middleware->handle($request, fn ($r) => new \Illuminate\Http\Response('ok')))
-        ->toThrow(\Symfony\Component\HttpKernel\Exception\AccessDeniedHttpException::class);
+    $thrown = null;
+    try {
+        $middleware->handle($request, fn ($r) => new \Illuminate\Http\Response('ok'));
+    } catch (\Symfony\Component\HttpKernel\Exception\HttpException $e) {
+        $thrown = $e;
+    }
+
+    expect($thrown)->not->toBeNull()
+        ->and($thrown->getStatusCode())->toBe(403);
 });
 
 it('strips script vectors from request input', function () {
@@ -70,13 +77,12 @@ it('strips script vectors from request input', function () {
 });
 
 it('never allows messages to be deleted (forever retention F-CHAT5)', function () {
-    $message = new Message(['body' => 'hello']);
+    $message = Message::factory()->create();
 
-    // Model-level guard returns false from deleting → deletion aborts.
-    $reflection = new ReflectionMethod(Message::class, 'booted');
-    $reflection->invoke(null);
+    // Model-level deleting guard aborts the delete — the row must survive.
+    $message->delete();
 
-    expect(Message::dispatchesEvents())->toBeTrue();
+    expect(Message::query()->whereKey($message->id)->exists())->toBeTrue();
 });
 
 it('scores hardening audit with actionable findings', function () {

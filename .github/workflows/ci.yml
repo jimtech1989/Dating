@@ -111,7 +111,9 @@ jobs:
             python3 -c "
           import re
           log = open('/tmp/test-out.txt', errors='replace').read()
-          log = re.sub(r'\x1b\[[0-9;]*m', '', log).replace('\n', '%0A')[:60000]
+          log = re.sub(r'\x1b\[[0-9;]*m', '', log)
+          lines = [l for l in log.split('\n') if not re.match(r'^\s*(\S*\s*)?\d+▕', l)]
+          log = '\n'.join(lines).replace('\n', '%0A')[:30000]
           print('::error::FULL_OUTPUT%0A' + log)
           "
             exit "$code"

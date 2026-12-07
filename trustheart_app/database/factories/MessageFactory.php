@@ -38,7 +38,7 @@ class MessageFactory extends Factory
     public function flagged(): static
     {
         return $this->state(fn () => [
-            'moderation_flags' => ['external_link', 'possible_scam'],
+            'moderation_flags' => ['rules' => ['categories' => ['scam'], 'score' => 80, 'external_link' => true], 'spam_heuristics' => ['suspicious_link'], 'ai_second_opinion' => null],
             'scam_flagged' => true,
         ]);
     }

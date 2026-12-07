@@ -63,7 +63,7 @@ it('flags the scam message but never deletes it (F-CHAT5 retention)', function (
     $flagged = $mira->messages[2];
 
     expect($flagged->scam_flagged)->toBeTrue()
-        ->and($flagged->moderation_flags)->toHaveKey('external_link');
+        ->and($flagged->moderation_flags['rules']['external_link'])->toBeTrue();
 
     // Forever-retention guard: model deletion must not remove the row.
     $flagged->delete();
@@ -73,7 +73,7 @@ it('flags the scam message but never deletes it (F-CHAT5 retention)', function (
 it('links purchase, transaction and active subscription for alice', function () {
     $mira = MiraFixtureSet::install();
 
-    expect($mira->transaction->status)->toBe('succeeded')
+    expect($mira->transaction->status)->toBe(\App\Enums\TransactionStatus::Completed)
         ->and($mira->transaction->purchase_id)->toBe($mira->purchase->id)
         ->and($mira->subscription->status)->toBe('active')
         ->and($mira->subscription->user_id)->toBe($mira->user('alice')->id)
