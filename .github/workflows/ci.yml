@@ -21,6 +21,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install lint dependencies (php-parser)
+        working-directory: tools
+        run: npm ci
       - name: Lint every PHP + Blade file
         run: node tools/lint-php.mjs
 
