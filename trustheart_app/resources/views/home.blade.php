@@ -131,8 +131,10 @@
 
     <div class="hero-wave" aria-hidden="true">
         <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
-            <path fill="#E4293F" d="M0,60 C180,110 420,20 720,55 C1020,90 1260,95 1440,45 L1440,110 L0,110 Z"></path>
-            <path fill="#FBE3E7" d="M0,85 C240,120 520,55 780,75 C1040,95 1260,105 1440,75 L1440,110 L0,110 Z"></path>
+            <rect width="1440" height="110" fill="#E4293F"></rect>
+            <path fill="none" stroke="#ffffff" stroke-width="3" d="M0,36 C180,78 420,8 720,36 C1020,64 1260,72 1440,30"></path>
+            <path fill="none" stroke="#ffffff" stroke-width="2" opacity="0.7" d="M0,52 C180,94 420,24 720,52 C1020,80 1260,88 1440,46"></path>
+            <path fill="#FBE3E7" d="M0,92 C240,110 520,74 780,86 C1040,98 1260,102 1440,86 L1440,110 L0,110 Z"></path>
         </svg>
     </div>
 </section>
@@ -230,47 +232,43 @@
 {{-- ===================== ABOUT ===================== --}}
 <section class="about-section">
     <div class="container-wide about-grid">
-        <div class="about-photo-card">
-            <img src="{{ asset('images/about-couple.jpg') }}" alt="A couple who met on LoveConnect" loading="lazy">
-            <svg class="about-float-heart about-float-heart-1" width="34" height="32" viewBox="0 0 32 30" aria-hidden="true"><path fill="#F3A3B0" d="M16 29S1.5 19.9 1.5 10.6C1.5 5.3 5.6 1.5 10.4 1.5c2.7 0 5 1.3 6.6 3.4h-1.2c1.6-2.1 3.9-3.4 6.6-3.4 4.8 0 8.9 3.8 8.9 9.1C31.3 19.9 16 29 16 29z"/></svg>
-            <svg class="about-float-heart about-float-heart-2" width="22" height="20" viewBox="0 0 32 30" aria-hidden="true"><path fill="#E4293F" d="M16 29S1.5 19.9 1.5 10.6C1.5 5.3 5.6 1.5 10.4 1.5c2.7 0 5 1.3 6.6 3.4h-1.2c1.6-2.1 3.9-3.4 6.6-3.4 4.8 0 8.9 3.8 8.9 9.1C31.3 19.9 16 29 16 29z"/></svg>
-        </div>
-
-        <div class="about-cards">
-            <div class="about-card">
+        <div class="about-split-card">
+            <div class="about-photo-card">
+                <img src="{{ asset('images/about-couple.jpg') }}" alt="A couple who met on LoveConnect" loading="lazy">
+                <svg class="about-float-heart about-float-heart-1" width="34" height="32" viewBox="0 0 32 30" aria-hidden="true"><path fill="#F3A3B0" d="M16 29S1.5 19.9 1.5 10.6C1.5 5.3 5.6 1.5 10.4 1.5c2.7 0 5 1.3 6.6 3.4h-1.2c1.6-2.1 3.9-3.4 6.6-3.4 4.8 0 8.9 3.8 8.9 9.1C31.3 19.9 16 29 16 29z"/></svg>
+                <svg class="about-float-heart about-float-heart-2" width="22" height="20" viewBox="0 0 32 30" aria-hidden="true"><path fill="#E4293F" d="M16 29S1.5 19.9 1.5 10.6C1.5 5.3 5.6 1.5 10.4 1.5c2.7 0 5 1.3 6.6 3.4h-1.2c1.6-2.1 3.9-3.4 6.6-3.4 4.8 0 8.9 3.8 8.9 9.1C31.3 19.9 16 29 16 29z"/></svg>
+            </div>
+            <div class="about-copy">
                 <h2 class="about-card-title">
-                    <svg width="22" height="20" viewBox="0 0 32 30" aria-hidden="true"><path fill="#E4293F" d="M16 29S1.5 19.9 1.5 10.6C1.5 5.3 5.6 1.5 10.4 1.5c2.7 0 5 1.3 6.6 3.4h-1.2c1.6-2.1 3.9-3.4 6.6-3.4 4.8 0 8.9 3.8 8.9 9.1C31.3 19.9 16 29 16 29z"/></svg>
                     About <span class="text-red">LoveConnect</span>
                 </h2>
                 <p>
-                    We are Kenya's trusted dating platform, helping thousands of singles find meaningful
+                    We are Kenya's leading dating platform, helping thousands of singles find meaningful
                     relationships. Whether you are looking for love, friendship or marriage, LoveConnect is
                     the perfect place to connect with like-minded people.
                 </p>
-                <a href="{{ route('about') }}" class="btn btn-red">Learn More →</a>
-            </div>
-
-            <div class="about-card">
-                <h2 class="about-card-title">
-                    <svg width="22" height="20" viewBox="0 0 32 30" aria-hidden="true"><path fill="#E4293F" d="M16 29S1.5 19.9 1.5 10.6C1.5 5.3 5.6 1.5 10.4 1.5c2.7 0 5 1.3 6.6 3.4h-1.2c1.6-2.1 3.9-3.4 6.6-3.4 4.8 0 8.9 3.8 8.9 9.1C31.3 19.9 16 29 16 29z"/></svg>
-                    Why Choose LoveConnect?
-                </h2>
-                <ul class="why-list">
-                    <li><span class="why-check">✓</span> Large and active community</li>
-                    <li><span class="why-check">✓</span> Verified profiles for your safety</li>
-                    <li><span class="why-check">✓</span> Advanced matching technology</li>
-                    <li><span class="why-check">✓</span> Easy and secure communication</li>
-                    <li><span class="why-check">✓</span> Real stories of love and success</li>
-                </ul>
+                <div><a href="{{ route('about') }}" class="btn btn-red">Learn More →</a></div>
             </div>
         </div>
 
-        <div class="about-heart-art" aria-hidden="true">
-            <svg viewBox="0 0 200 190" width="100%" height="100%">
-                <path fill="none" stroke="#B3122B" stroke-width="4" d="M100 175S18 122 18 72a34 34 0 0 1 82-16 34 34 0 0 1 82 16c0 50-82 103-82 103z"/>
-                <path fill="#E4293F" opacity=".85" d="M55 44a7 7 0 1 1 12 6 7 7 0 0 1-12-6zM150 150a5 5 0 1 1 9 5 5 5 0 0 1-9-5z"/>
-            </svg>
-            <p class="about-heart-script">Love is<br>better together</p>
+        <div class="about-card">
+            <h2 class="about-card-title">Why Choose LoveConnect?</h2>
+            <ul class="why-list">
+                <li><span class="why-check">✓</span> Large and active community</li>
+                <li><span class="why-check">✓</span> Verified profiles for your safety</li>
+                <li><span class="why-check">✓</span> Advanced matching technology</li>
+                <li><span class="why-check">✓</span> Easy and secure communication</li>
+                <li><span class="why-check">✓</span> Real stories of love and success</li>
+            </ul>
+            <div class="why-heart-wrap">
+                <div class="about-heart-art" aria-hidden="true">
+                    <svg viewBox="0 0 200 190" width="100%" height="100%">
+                        <path fill="none" stroke="#B3122B" stroke-width="4" d="M100 175S18 122 18 72a34 34 0 0 1 82-16 34 34 0 0 1 82 16c0 50-82 103-82 103z"/>
+                        <path fill="#E4293F" opacity=".85" d="M55 44a7 7 0 1 1 12 6 7 7 0 0 1-12-6zM150 150a5 5 0 1 1 9 5 5 5 0 0 1-9-5z"/>
+                    </svg>
+                    <p class="about-heart-script">Love is<br>better together</p>
+                </div>
+            </div>
         </div>
     </div>
 </section>
@@ -313,62 +311,73 @@
     </div>
 </section>
 
-{{-- ===================== SUCCESS STORIES + BLOG ===================== --}}
+{{-- ===================== BLOG + NEWSLETTER (mockup row) ===================== --}}
 <section class="stories-blog-section">
     <div class="container-wide stories-blog-grid">
-        <div class="stories-col">
-            <div class="section-heading-row">
-                <svg class="heading-heart" width="28" height="26" viewBox="0 0 32 30" aria-hidden="true"><path fill="#E4293F" d="M16 29S1.5 19.9 1.5 10.6C1.5 5.3 5.6 1.5 10.4 1.5c2.7 0 5 1.3 6.6 3.4h-1.2c1.6-2.1 3.9-3.4 6.6-3.4 4.8 0 8.9 3.8 8.9 9.1C31.3 19.9 16 29 16 29z"/></svg>
-                <h2 class="section-title section-title-sm">Our Success Stories</h2>
-                <svg class="heading-heart" width="28" height="26" viewBox="0 0 32 30" aria-hidden="true"><path fill="#E4293F" d="M16 29S1.5 19.9 1.5 10.6C1.5 5.3 5.6 1.5 10.4 1.5c2.7 0 5 1.3 6.6 3.4h-1.2c1.6-2.1 3.9-3.4 6.6-3.4 4.8 0 8.9 3.8 8.9 9.1C31.3 19.9 16 29 16 29z"/></svg>
-            </div>
-
-            <div class="story-grid">
-                <a href="{{ route('stories') }}" class="story-card">
-                    <img src="{{ asset('images/story-soulmates.jpg') }}" alt="From strangers to soulmates" loading="lazy">
-                    <span class="story-caption">From strangers<br>to soulmates <span class="text-red">❤</span></span>
-                </a>
-                <a href="{{ route('stories') }}" class="story-card">
-                    <img src="{{ asset('images/story-wedding.jpg') }}" alt="A wedding born online" loading="lazy">
-                    <span class="story-caption">A wedding<br>born online <span class="text-red">❤</span></span>
-                </a>
-                <a href="{{ route('stories') }}" class="story-card">
-                    <img src="{{ asset('images/story-distance.jpg') }}" alt="True love knows no distance" loading="lazy">
-                    <span class="story-caption">True love<br>knows no distance <span class="text-red">❤</span></span>
-                </a>
-            </div>
-
-            <div class="stories-cta">
-                <a href="{{ route('stories') }}" class="btn btn-red">Read More Stories →</a>
-            </div>
-        </div>
-
         <div class="blog-col">
-            <h2 class="blog-heading">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="#E4293F" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v14l-4-2-4 2-4-2-4 2V5a2 2 0 0 1 2-2zm2 4v2h10V7zm0 4v2h7v-2z"/></svg>
-                Dating Advice &amp; Blog
-            </h2>
+            <div class="blog-heading-row">
+                <div>
+                    <h2 class="blog-heading">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="#E4293F" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v14l-4-2-4 2-4-2-4 2V5a2 2 0 0 1 2-2zm2 4v2h10V7zm0 4v2h7v-2z"/></svg>
+                        Dating Advice &amp; Blog
+                    </h2>
+                    <p class="blog-heading-sub">Tips and insights for a successful love life.</p>
+                </div>
+                <a href="{{ route('blog') }}" class="btn btn-red btn-sm">View All Articles →</a>
+            </div>
             <div class="blog-grid">
                 <article class="blog-card">
-                    <img src="{{ asset('images/blog-online-date.jpg') }}" alt="10 Tips for a Successful Online Date" loading="lazy">
-                    <h3>10 Tips for a Successful<br>Online Date</h3>
+                    <div class="blog-card-img">
+                        <img src="{{ asset('images/blog-online-date.jpg') }}" alt="10 Tips for a Successful Online Date" loading="lazy">
+                        <span class="blog-card-heart">♡</span>
+                    </div>
+                    <h3>10 Tips for a Successful Online Date</h3>
                     <p class="blog-date">
                         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg>
                         Dec 1, 2026
                     </p>
-                    <a href="{{ route('blog') }}" class="link-red-bold">Read More →</a>
                 </article>
                 <article class="blog-card">
-                    <img src="{{ asset('images/blog-true-love.jpg') }}" alt="Signs You've Found True Love" loading="lazy">
-                    <h3>Signs You've Found<br>True Love</h3>
+                    <div class="blog-card-img">
+                        <img src="{{ asset('images/blog-true-love.jpg') }}" alt="Signs You've Found True Love" loading="lazy">
+                        <span class="blog-card-heart">♡</span>
+                    </div>
+                    <h3>Signs You've Found True Love</h3>
                     <p class="blog-date">
                         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg>
                         Nov 25, 2026
                     </p>
-                    <a href="{{ route('blog') }}" class="link-red-bold">Read More →</a>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-card-img">
+                        <img src="{{ asset('images/story-distance.jpg') }}" alt="Building a Lasting Relationship" loading="lazy">
+                        <span class="blog-card-heart">♡</span>
+                    </div>
+                    <h3>Building a Lasting Relationship</h3>
+                    <p class="blog-date">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg>
+                        Nov 18, 2026
+                    </p>
                 </article>
             </div>
         </div>
+
+        <aside class="newsletter-panel" aria-label="Newsletter">
+            <span class="newsletter-panel-heart nph-1">❤</span>
+            <span class="newsletter-panel-heart nph-2">❤</span>
+            <span class="newsletter-panel-heart nph-3">❤</span>
+            <h2 class="newsletter-title">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" style="display:inline;vertical-align:-4px"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m2 7 10 6L22 7"/></svg>
+                Subscribe to Our Newsletter
+            </h2>
+            <p class="newsletter-sub">Get the latest dating tips, success stories and special offers.</p>
+            <form class="newsletter-panel-form" method="POST" action="{{ route('newsletter') }}">
+                @csrf
+                <input type="email" name="email" required placeholder="Enter your email address" class="newsletter-panel-input" aria-label="Email address">
+                <button type="submit" class="btn btn-white">Subscribe</button>
+            </form>
+            <p class="newsletter-panel-script">Stay connected<br>with LoveConnect!</p>
+        </aside>
     </div>
 </section>
 

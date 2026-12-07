@@ -177,6 +177,7 @@ Route::prefix('webhooks')->name('webhooks.')->group(function () {
 // ---------------------------------------------------------------------------
 Route::prefix('admin')->name('admin.')->middleware(['installed', 'admin.access'])->group(function () {
     Route::get('/', [AdminDashboardController::class, 'index'])->name('dashboard');
+    Route::post('/appearance/theme', [\App\Http\Controllers\Admin\ThemeController::class, 'update'])->name('theme');
     Route::get('/users', [AdminUsersController::class, 'index'])->name('users');
     Route::get('/users/{user}', [AdminUsersController::class, 'show'])->name('users.show');
     Route::post('/users/{user}/ban', [AdminUsersController::class, 'ban'])->name('users.ban');

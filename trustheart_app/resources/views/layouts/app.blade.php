@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" data-theme="{{ $lcTheme ?? 'love' }}">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -53,6 +53,9 @@
         </button>
 
         <div class="header-actions">
+            <button class="header-search" type="button" aria-label="Search" onclick="window.location='{{ route('discover') }}'">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            </button>
             @auth
                 <a href="{{ route('discover') }}" class="btn btn-outline-red btn-sm">Dashboard</a>
                 <form method="POST" action="{{ route('logout') }}" class="inline-block">@csrf
@@ -76,6 +79,7 @@
 @yield('content')
 </main>
 
+@unless (request()->routeIs('home'))
 {{-- ===================== Newsletter strip ===================== --}}
 <section class="newsletter-strip">
     <div class="container-wide newsletter-inner">
@@ -99,11 +103,17 @@
         </div>
     </div>
 </section>
+@endunless
 
 {{-- ===================== Footer ===================== --}}
 <footer class="site-footer">
     <div class="footer-wave" aria-hidden="true">
-        <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="#ffffff" d="M0,40 C240,80 480,0 720,25 C960,50 1200,60 1440,20 L1440,0 L0,0 Z"></path></svg>
+        <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+            <rect width="1440" height="70" fill="#E4293F"></rect>
+            <path fill="none" stroke="#ffffff" stroke-width="3" d="M0,34 C240,64 480,4 720,24 C960,44 1200,54 1440,14"></path>
+            <path fill="none" stroke="#ffffff" stroke-width="2" opacity="0.7" d="M0,50 C240,80 480,20 720,40 C960,60 1200,70 1440,30"></path>
+            <path fill="#22293A" d="M0,58 C240,70 480,50 720,55 C960,60 1200,64 1440,50 L1440,70 L0,70 Z"></path>
+        </svg>
     </div>
     <div class="container-wide footer-grid">
         <div class="footer-col footer-brand-col">
@@ -153,12 +163,28 @@
             <form class="footer-form" method="POST" action="{{ route('newsletter') }}">
                 @csrf
                 <input type="email" name="email" required placeholder="Your email address" class="footer-input" aria-label="Email address">
-                <button type="submit" class="btn btn-white">Subscribe</button>
+                <button type="submit" class="btn btn-red">Subscribe</button>
             </form>
+            <div class="footer-follow">
+                <p class="footer-follow-title">Follow Us:</p>
+                <div class="footer-socials" aria-label="Follow LoveConnect">
+                    <a href="#" class="social-btn" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.3-.04-1.27-.12-2.42-.12-2.4 0-4.05 1.47-4.05 4.17V9.9H7.5V13h2.73v8z"/></svg></a>
+                    <a href="#" class="social-btn" aria-label="X"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3h3.2l-7 8 8.2 10h-6.4l-5-6.1L4.7 21H1.5l7.5-8.6L1.2 3h6.6l4.5 5.6zm-1.1 16h1.8L7.7 4.8H5.8z"/></svg></a>
+                    <a href="#" class="social-btn" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+                    <a href="#" class="social-btn" aria-label="YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.5s-.2-1.6-.9-2.3c-.9-.9-1.8-.9-2.3-1C16.6 4 12 4 12 4s-4.6 0-7.8.2c-.5.1-1.5.1-2.3 1-.7.7-.9 2.3-.9 2.3S.8 9.4.8 11.3v1.4c0 1.9.2 3.8.2 3.8s.2 1.6.9 2.3c.9.9 2 .9 2.5 1 1.8.2 7.6.2 7.6.2s4.6 0 7.8-.2c.5-.1 1.5-.1 2.3-1 .7-.7.9-2.3.9-2.3s.2-1.9.2-3.8v-1.4c0-1.9-.2-3.8-.2-3.8zM9.8 15.1V8.9l6 3.1z"/></svg></a>
+                    <a href="#" class="social-btn" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 8.5H3.4V21h3.1zM4.9 3.2A1.8 1.8 0 1 0 5 6.8a1.8 1.8 0 0 0 0-3.6zM21 13.9c0-3.4-1.8-5.6-4.6-5.6-1.7 0-2.7.9-3.2 1.8h-.1V8.5H10V21h3.1v-6.2c0-1.6.6-2.8 2.1-2.8 1.4 0 2 .9 2 2.8V21H21z"/></svg></a>
+                </div>
+            </div>
         </div>
 
-        <div class="footer-col footer-script-col">
-            <p class="footer-script">Love is just<br>a click away...</p>
+        <div class="footer-col footer-neon-col footer-script-col">
+            <div class="footer-neon" aria-hidden="true">
+                <svg width="180" height="150" viewBox="0 0 180 150">
+                    <path fill="none" stroke="#ffffff" stroke-width="3" d="M90 132S38 98 38 62a24 24 0 0 1 52-11 24 24 0 0 1 52 11c0 36-52 70-52 70z"/>
+                    <path fill="none" stroke="#E4293F" stroke-width="3" d="M96 112S56 86 56 58a19 19 0 0 1 40-9 19 19 0 0 1 40 9c0 28-40 54-40 54z"/>
+                    <path fill="none" stroke="#ffffff" stroke-width="2" opacity="0.7" d="M84 142S44 116 44 86a16 16 0 0 1 34-8 16 16 0 0 1 34 8c0 30-28 56-28 56z"/>
+                </svg>
+            </div>
         </div>
     </div>
 

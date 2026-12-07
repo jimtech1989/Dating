@@ -36,6 +36,9 @@ class AppServiceProvider extends ServiceProvider
     {
         $this->applyPreInstallOverrides();
 
+        // Active UI theme (admin-switchable) for every blade layout.
+        \Illuminate\Support\Facades\View::share('lcTheme', \App\Http\Controllers\Admin\ThemeController::active());
+
         // Split-webroot safety: if .env requests the reverb broadcaster but no Reverb
         // server is configured (typical cPanel install), fall back to the log driver so
         // broadcast events (chat/presence) can never fatal on a missing connection.
