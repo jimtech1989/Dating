@@ -11,7 +11,8 @@
     ],
     "license": "proprietary",
     "require": {
-        "php": "^8.2",
+        "bacon/bacon-qr-code": "^3.0",
+        "barryvdh/laravel-dompdf": "^3.0",
         "ext-bcmath": "*",
         "ext-curl": "*",
         "ext-exif": "*",
@@ -22,8 +23,6 @@
         "ext-openssl": "*",
         "ext-pdo_mysql": "*",
         "ext-zip": "*",
-        "barryvdh/laravel-dompdf": "^3.0",
-        "bacon/bacon-qr-code": "^3.0",
         "geoip2/geoip2": "^3.0",
         "guzzlehttp/guzzle": "^7.8",
         "laravel/framework": "^11.0",
@@ -31,10 +30,12 @@
         "laravel/sanctum": "^4.0",
         "laravel/tinker": "^2.9",
         "livewire/livewire": "^3.5",
+        "maxmind-db/reader": "^1.12",
+        "php": "^8.2",
         "pragmarx/google2fa": "^9.0",
+        "predis/predis": "^2.2",
         "spatie/laravel-medialibrary": "^11.0",
-        "spatie/laravel-permission": "^6.0",
-        "predis/predis": "^2.2"
+        "spatie/laravel-permission": "^6.0"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",

@@ -159,7 +159,10 @@ admin.alert|Admin Alert
 system.backup_completed|Backup Completed
 system.backup_failed|Backup Failed
 system.storage_low|Storage Low
-system.provider_degraded|Provider Degraded';
+system.provider_degraded|Provider Degraded
+security.password_breach_detected|Password Breach Detected
+moderation.appeal_reminder|Appeal Status Reminder
+subscription.winback_offer|Win-back Offer';
 
     public function run(): void
     {
